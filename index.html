@@ -2,9 +2,9 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>Hongsgear CPA | 港之傑會計師事務所</title>
+        <title>Leonard K. L. Heung &amp; Co. | 香國樑律師行</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Hongsgear CPA — Trusted accounting, tax, and advisory services for individuals and businesses in Hong Kong.">
+        <meta name="description" content="Leonard K. L. Heung &amp; Co. 香國樑律師行 — Trusted legal services for individuals and businesses in Hong Kong.">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -41,6 +41,29 @@
                 justify-content: center;
                 gap: 40px;
             }
+            /* Practice area cards */
+            .practice-card {
+                border-left: 3px solid #4a7c9e;
+                padding-left: 16px;
+                margin-bottom: 24px;
+                text-align: left;
+            }
+            .practice-card h5 {
+                margin-bottom: 4px;
+            }
+            .practice-card p {
+                margin-bottom: 0;
+                font-size: 0.9em;
+            }
+            /* Disclaimer bar */
+            .disclaimer-bar {
+                background: #f5f5f5;
+                border-top: 1px solid #e0e0e0;
+                padding: 12px 0;
+                font-size: 0.75em;
+                color: #888;
+                text-align: center;
+            }
         </style>
     </head>
     <body class=" ">
@@ -52,9 +75,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="Hongsgear CPA" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="Hongsgear CPA" src="img/logo-light.png" />
-                                <span class="firm-name" data-en="Hongsgear CPA" data-zh="港之傑會計師事務所">Hongsgear CPA</span>
+                                <img class="logo logo-dark" alt="Leonard K. L. Heung &amp; Co." src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="Leonard K. L. Heung &amp; Co." src="img/logo-light.png" />
+                                <span class="firm-name" data-en="Heung &amp; Co." data-zh="香國樑律師行">Heung &amp; Co.</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -72,9 +95,9 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="Hongsgear CPA" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="Hongsgear CPA" src="img/logo-light.png" />
-                                    <span class="firm-name" data-en="Hongsgear CPA" data-zh="港之傑會計師事務所">Hongsgear CPA</span>
+                                    <img class="logo logo-dark" alt="Leonard K. L. Heung &amp; Co." src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="Leonard K. L. Heung &amp; Co." src="img/logo-light.png" />
+                                    <span class="firm-name" data-en="Heung &amp; Co." data-zh="香國樑律師行">Heung &amp; Co.</span>
                                 </a>
                             </div>
                         </div>
@@ -82,9 +105,9 @@
                             <div class="bar__module">
                                 <ul class="menu-horizontal text-left">
                                     <li><a href="#about" data-en="About" data-zh="關於我們">About</a></li>
-                                    <li><a href="#services" data-en="Services" data-zh="服務項目">Services</a></li>
-                                    <li><a href="#team" data-en="Our Team" data-zh="團隊介紹">Our Team</a></li>
-                                    <li><a href="#testimonials" data-en="Client Stories" data-zh="客戶見證">Client Stories</a></li>
+                                    <li><a href="#practice" data-en="Practice Areas" data-zh="執業範疇">Practice Areas</a></li>
+                                    <li><a href="#team" data-en="Our Solicitors" data-zh="律師團隊">Our Solicitors</a></li>
+                                    <li><a href="#why-us" data-en="Why Us" data-zh="為何選擇我們">Why Us</a></li>
                                     <li><a href="#contact" data-en="Contact" data-zh="聯絡我們">Contact</a></li>
                                 </ul>
                             </div>
@@ -92,7 +115,7 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">中文</span>
                                 </button>
-                                <a href="tel:+85239570719"
+                                <a href="tel:+85225262175"
                                     class="btn btn--sm btn--primary type--uppercase">
                                     <span class="btn__text" data-en="📞 Call Us" data-zh="📞 立即致電">📞 Call Us</span>
                                 </a>
@@ -111,21 +134,21 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-en="Your finances, handled with precision." data-zh="專業精準，為您的財務保駕護航。">Your finances, handled with precision.</h1>
-                                <p class="lead" data-en="Hongsgear CPA delivers trusted accounting, tax, and business advisory services — helping individuals and businesses in Hong Kong make confident financial decisions." data-zh="港之傑會計師事務所提供值得信賴的會計、稅務及商業顧問服務，協助香港個人及企業做出正確的財務決策。">
-                                    Hongsgear CPA delivers trusted accounting, tax, and business advisory services — helping individuals and businesses in Hong Kong make confident financial decisions.
+                                <h1 data-en="Legal expertise you can trust." data-zh="值得信賴的法律專業。">Legal expertise you can trust.</h1>
+                                <p class="lead" data-en="Leonard K. L. Heung &amp; Co. is a Hong Kong law firm providing comprehensive legal services to individuals, families, and businesses — with clarity, integrity, and dedication." data-zh="香國樑律師行是一間香港律師事務所，以清晰、誠信及專注的態度，為個人、家庭及企業提供全面的法律服務。">
+                                    Leonard K. L. Heung &amp; Co. is a Hong Kong law firm providing comprehensive legal services to individuals, families, and businesses — with clarity, integrity, and dedication.
                                 </p>
                                 <a href="#contact" class="btn btn--primary type--uppercase">
-                                    <span class="btn__text" data-en="Book a Free Consultation" data-zh="預約免費諮詢">Book a Free Consultation</span>
+                                    <span class="btn__text" data-en="Book a Consultation" data-zh="預約諮詢">Book a Consultation</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-en="or" data-zh="或">or</span>
-                                    <a href="#services" data-en="explore our services" data-zh="了解服務項目">explore our services</a>
+                                    <a href="#practice" data-en="explore our practice areas" data-zh="了解執業範疇">explore our practice areas</a>
                                 </span>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="Hongsgear CPA" src="img/device-3.png" />
+                            <img alt="Leonard K. L. Heung &amp; Co." src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -137,9 +160,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-en="Licensed CPA firm in Hong Kong · Trusted by individuals &amp; businesses · Professional. Reliable. Results-driven."
-                                data-zh="香港持牌會計師事務所 · 服務個人及企業客戶 · 專業、可靠、以成果為本">
-                                Licensed CPA firm in Hong Kong · Trusted by individuals &amp; businesses · Professional. Reliable. Results-driven.
+                                data-en="Solicitors admitted in Hong Kong · Member of The Law Society of Hong Kong · Serving clients in Central since establishment"
+                                data-zh="香港執業律師 · 香港律師會會員 · 自創辦以來於中環服務客戶">
+                                Solicitors admitted in Hong Kong · Member of The Law Society of Hong Kong · Serving clients in Central since establishment
                             </span>
                         </div>
                     </div>
@@ -151,9 +174,9 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-en="Numbers that speak for themselves" data-zh="數字見真章">Numbers that speak for themselves</h2>
-                            <p class="lead" data-en="Experience, dedication, and a commitment to excellence that never wavers." data-zh="豐富經驗、全心投入，始終如一的卓越承諾。">
-                                Experience, dedication, and a commitment to excellence that never wavers.
+                            <h2 data-en="A firm built on trust and results" data-zh="以信任與成果為本的律師行">A firm built on trust and results</h2>
+                            <p class="lead" data-en="Decades of legal experience, a client-first approach, and a deep understanding of Hong Kong law." data-zh="數十年法律經驗，以客戶為先，深入了解香港法律。">
+                                Decades of legal experience, a client-first approach, and a deep understanding of Hong Kong law.
                             </p>
                         </div>
                     </div>
@@ -161,43 +184,43 @@
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">HK</h2>
-                                <h5 data-en="Based in Hong Kong" data-zh="香港本地事務所">Based in Hong Kong</h5>
-                                <p data-en="Serving clients locally and across the region from Mong Kok." data-zh="以旺角為基地，服務本地及區內客戶。">Serving clients locally and across the region from Mong Kok.</p>
+                                <h5 data-en="Hong Kong Based" data-zh="香港律師行">Hong Kong Based</h5>
+                                <p data-en="Located in the heart of Central, the legal and financial hub of Hong Kong." data-zh="事務所位於香港法律及金融中心中環核心地帶。">Located in the heart of Central, the legal and financial hub of Hong Kong.</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">500+</h2>
                                 <h5 data-en="Clients Served" data-zh="服務客戶">Clients Served</h5>
-                                <p data-en="From sole proprietors to mid-size corporations across diverse industries." data-zh="服務對象涵蓋獨資企業至中型跨行業公司。">From sole proprietors to mid-size corporations across diverse industries.</p>
+                                <p data-en="Individuals, families, and businesses across a wide range of legal matters." data-zh="服務個人、家庭及企業，涵蓋各類法律事務。">Individuals, families, and businesses across a wide range of legal matters.</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">98%</h2>
-                                <h5 data-en="Client Retention" data-zh="客戶留存率">Client Retention</h5>
-                                <p data-en="Our clients stay because we deliver results they can count on." data-zh="客戶持續選擇我們，因為我們的成果值得信賴。">Our clients stay because we deliver results they can count on.</p>
+                                <h5 data-en="Client Satisfaction" data-zh="客戶滿意度">Client Satisfaction</h5>
+                                <p data-en="Our clients return and refer us because we deliver results with integrity." data-zh="客戶回頭及轉介，因為我們以誠信交出成果。">Our clients return and refer us because we deliver results with integrity.</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">CPA</h2>
-                                <h5 data-en="Certified Professionals" data-zh="持牌專業人員">Certified Professionals</h5>
-                                <p data-en="All work handled by fully certified, experienced CPAs you can trust." data-zh="所有工作均由持牌且經驗豐富的會計師負責。">All work handled by fully certified, experienced CPAs you can trust.</p>
+                                <h2 class="color--primary">法律</h2>
+                                <h5 data-en="Bilingual Services" data-zh="中英雙語服務">Bilingual Services</h5>
+                                <p data-en="We serve clients in both English and Cantonese — no language barrier." data-zh="我們以英語及廣東話服務客戶，消除語言障礙。">We serve clients in both English and Cantonese — no language barrier.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- SERVICES -->
-            <section id="services" class="text-center">
+            <!-- PRACTICE AREAS -->
+            <section id="practice" class="text-center">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-en="Comprehensive accounting services" data-zh="全方位會計服務">Comprehensive accounting services</h2>
-                            <p class="lead" data-en="Whether you're an individual navigating tax season or a growing business seeking strategic guidance, we have the expertise to help you succeed." data-zh="無論您是正在報稅的個人，還是尋求策略指導的成長型企業，我們都有專業知識助您成功。">
-                                Whether you're an individual navigating tax season or a growing business seeking strategic guidance, we have the expertise to help you succeed.
+                            <h2 data-en="Our practice areas" data-zh="執業範疇">Our practice areas</h2>
+                            <p class="lead" data-en="We provide a broad range of legal services tailored to the needs of individuals and businesses in Hong Kong." data-zh="我們為香港個人及企業提供廣泛的法律服務，切合客戶需求。">
+                                We provide a broad range of legal services tailored to the needs of individuals and businesses in Hong Kong.
                             </p>
                         </div>
                     </div>
@@ -206,24 +229,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Target-Market"></i>
-                                <span class="h5" data-en="Tax Services" data-zh="稅務服務">Tax Services</span>
+                                <i class="icon icon--sm block icon-House"></i>
+                                <span class="h5" data-en="Property" data-zh="物業">Property</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Tax Services" src="img/device-6.png" />
+                                            <img alt="Property Law" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Tax Planning &amp; Preparation" data-zh="稅務規劃與申報">Tax Planning &amp; Preparation</h3>
-                                                <p class="lead" data-en="We take a proactive approach to tax — identifying opportunities to minimize your liability while keeping you fully compliant with all IRD regulations." data-zh="我們採取主動的稅務策略，為您發掘節稅機會，同時確保全面符合稅務局的法規要求。">
-                                                    We take a proactive approach to tax — identifying opportunities to minimize your liability while keeping you fully compliant with all IRD regulations.
+                                                <h3 data-en="Property Law" data-zh="物業法律">Property Law</h3>
+                                                <p class="lead" data-en="We handle all aspects of residential and commercial property transactions in Hong Kong, guiding you through every step with clarity." data-zh="我們處理香港住宅及商業物業交易的各個環節，清晰指引您完成每個步驟。">
+                                                    We handle all aspects of residential and commercial property transactions in Hong Kong, guiding you through every step with clarity.
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="Services include profits tax, salaries tax, property tax, BIR filing, and IRD correspondence." data-zh="服務涵蓋利得稅、薪俸稅、物業稅、BIR報稅及稅務局來往事宜。">
-                                                    Services include profits tax, salaries tax, property tax, BIR filing, and IRD correspondence.
+                                                <p data-en="Services include sale and purchase agreements, mortgage documentation, tenancy agreements, and title searches." data-zh="服務涵蓋買賣合約、按揭文件、租賃協議及業權搜查。">
+                                                    Services include sale and purchase agreements, mortgage documentation, tenancy agreements, and title searches.
                                                 </p>
                                             </div>
                                         </div>
@@ -233,24 +256,24 @@
                         </li>
                         <li>
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Text-Effect"></i>
-                                <span class="h5" data-en="Audit &amp; Assurance" data-zh="審計與鑒證">Audit &amp; Assurance</span>
+                                <i class="icon icon--sm block icon-Business-Man"></i>
+                                <span class="h5" data-en="Corporate" data-zh="公司法">Corporate</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Audit &amp; Assurance" src="img/device-2.png" />
+                                            <img alt="Corporate Law" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Audit &amp; Assurance" data-zh="審計與鑒證">Audit &amp; Assurance</h3>
-                                                <p class="lead" data-en="Our audit and assurance services provide stakeholders with confidence in the accuracy and integrity of your financial statements." data-zh="我們的審計與鑒證服務，讓各持份者對您的財務報表的準確性及完整性充滿信心。">
-                                                    Our audit and assurance services provide stakeholders with confidence in the accuracy and integrity of your financial statements.
+                                                <h3 data-en="Corporate &amp; Commercial Law" data-zh="公司及商業法律">Corporate &amp; Commercial Law</h3>
+                                                <p class="lead" data-en="From company formation to complex commercial agreements, we advise businesses at every stage of their legal journey." data-zh="由公司成立到複雜的商業協議，我們在企業法律旅程的每個階段提供專業意見。">
+                                                    From company formation to complex commercial agreements, we advise businesses at every stage of their legal journey.
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="We conduct statutory audits for Hong Kong limited companies in accordance with Hong Kong Standards on Auditing (HKSA)." data-zh="我們按照香港審計準則（HKSA）為香港有限公司進行法定審計。">
-                                                    We conduct statutory audits for Hong Kong limited companies in accordance with Hong Kong Standards on Auditing (HKSA).
+                                                <p data-en="Services include company incorporation, shareholders agreements, joint ventures, mergers and acquisitions, and commercial contracts." data-zh="服務包括公司註冊、股東協議、合資企業、併購及商業合約。">
+                                                    Services include company incorporation, shareholders agreements, joint ventures, mergers and acquisitions, and commercial contracts.
                                                 </p>
                                             </div>
                                         </div>
@@ -261,23 +284,23 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Love-User"></i>
-                                <span class="h5" data-en="Business Advisory" data-zh="商業顧問">Business Advisory</span>
+                                <span class="h5" data-en="Family &amp; Probate" data-zh="家事及遺產">Family &amp; Probate</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Business Advisory" src="img/device-2.png" />
+                                            <img alt="Family and Probate" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Business Advisory" data-zh="商業顧問服務">Business Advisory</h3>
-                                                <p class="lead" data-en="Beyond the numbers, we serve as a strategic partner — helping you plan for growth, manage risk, and make informed decisions with clarity." data-zh="超越數字本身，我們作為您的策略夥伴，協助您規劃增長、管理風險，並清晰地做出明智決策。">
-                                                    Beyond the numbers, we serve as a strategic partner — helping you plan for growth, manage risk, and make informed decisions with clarity.
+                                                <h3 data-en="Family Law &amp; Probate" data-zh="家事法律及遺產承辦">Family Law &amp; Probate</h3>
+                                                <p class="lead" data-en="We handle sensitive family and estate matters with discretion and compassion, ensuring your interests and those of your loved ones are protected." data-zh="我們以審慎及同理心處理敏感的家事及遺產事務，確保您及至親的利益受到保障。">
+                                                    We handle sensitive family and estate matters with discretion and compassion, ensuring your interests and those of your loved ones are protected.
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="Includes company incorporation, bookkeeping, payroll, company secretarial services, and financial advisory." data-zh="服務包括公司註冊、簿記、薪酬管理、公司秘書服務及財務顧問。">
-                                                    Includes company incorporation, bookkeeping, payroll, company secretarial services, and financial advisory.
+                                                <p data-en="Services include divorce and separation, child custody, wills and estate planning, and grant of probate." data-zh="服務包括離婚及分居、子女撫養權、遺囑及遺產規劃，以及遺產承辦。">
+                                                    Services include divorce and separation, child custody, wills and estate planning, and grant of probate.
                                                 </p>
                                             </div>
                                         </div>
@@ -294,15 +317,15 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="About Hongsgear CPA" data-zh="關於 港之傑會計師事務所">About Hongsgear CPA</h2>
-                            <p class="lead" data-en="Hongsgear CPA Company is a Hong Kong-based certified public accounting firm committed to delivering professional, reliable, and results-driven services to individuals and businesses." data-zh="港之傑會計師事務所是一間香港本地的持牌會計師事務所，致力為個人及企業提供專業、可靠且以成果為本的服務。">
-                                Hongsgear CPA Company is a Hong Kong-based certified public accounting firm committed to delivering professional, reliable, and results-driven services to individuals and businesses.
+                            <h2 data-en="About Leonard K. L. Heung &amp; Co." data-zh="關於香國樑律師行">About Leonard K. L. Heung &amp; Co.</h2>
+                            <p class="lead" data-en="Leonard K. L. Heung &amp; Co. is a Hong Kong law firm with a longstanding reputation for delivering practical, effective, and client-centred legal advice." data-zh="香國樑律師行是一間香港律師事務所，長期以來以提供務實、有效及以客戶為中心的法律意見著稱。">
+                                Leonard K. L. Heung &amp; Co. is a Hong Kong law firm with a longstanding reputation for delivering practical, effective, and client-centred legal advice.
                             </p>
-                            <p data-en="Located at Unit C, 17/F, Silvercorp International Tower, 713 Nathan Road in Mong Kok, we work closely with our clients to understand their unique needs — providing the financial insight and strategic guidance they need to thrive. We're not just accountants; we're trusted advisors who genuinely care about your financial well-being." data-zh="事務所位於彌敦道713號銀高國際大廈17樓C室，我們與客戶緊密合作，深入了解其獨特需求，提供所需的財務洞見與策略指導。我們不只是會計師，更是真正關心您財務健康的信賴顧問。">
-                                Located at Unit C, 17/F, Silvercorp International Tower, 713 Nathan Road in Mong Kok, we work closely with our clients to understand their unique needs — providing the financial insight and strategic guidance they need to thrive. We're not just accountants; we're trusted advisors who genuinely care about your financial well-being.
+                            <p data-en="Located in Fung House, Central, we serve a diverse clientele — from individuals navigating personal legal matters to businesses requiring sophisticated commercial advice. Our solicitors are dedicated to understanding your situation fully and providing solutions that work." data-zh="事務所位於中環豐業大廈，服務多元化客戶群，由處理個人法律事務的個人，到需要複雜商業意見的企業。我們的律師致力全面了解您的情況，並提供切實可行的解決方案。">
+                                Located in Fung House, Central, we serve a diverse clientele — from individuals navigating personal legal matters to businesses requiring sophisticated commercial advice. Our solicitors are dedicated to understanding your situation fully and providing solutions that work.
                             </p>
                             <a class="btn btn--primary type--uppercase" href="#team">
-                                <span class="btn__text" data-en="Meet the Team" data-zh="認識我們的團隊">Meet the Team</span>
+                                <span class="btn__text" data-en="Meet Our Solicitors" data-zh="認識我們的律師">Meet Our Solicitors</span>
                             </a>
                         </div>
                     </div>
@@ -314,27 +337,71 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-en="Meet our team" data-zh="認識我們的團隊">Meet our team</h2>
-                            <p class="lead" data-en="Our professionals bring a wealth of experience and a commitment to delivering exceptional service on every file." data-zh="我們的專業團隊擁有豐富經驗，致力於在每個案件中提供卓越服務。">
-                                Our professionals bring a wealth of experience and a commitment to delivering exceptional service on every file.
+                            <h2 data-en="Our solicitors" data-zh="律師團隊">Our solicitors</h2>
+                            <p class="lead" data-en="Our legal professionals bring years of experience and a commitment to delivering sound, practical advice on every matter." data-zh="我們的法律專業人員擁有多年經驗，致力為每個案件提供穩健、務實的法律意見。">
+                                Our legal professionals bring years of experience and a commitment to delivering sound, practical advice on every matter.
                             </p>
                         </div>
                     </div>
                     <div class="row team-row">
                         <div class="col-md-4 col-sm-6">
                             <div class="feature text-center">
-                                <img class="testimonial__image" alt="Lui" src="img/avatar-round-4.png" />
-                                <h5 data-en="Lui, CPA" data-zh="Lui，CPA">Lui, CPA</h5>
-                                <span class="type--fine-print" data-en="Principal &amp; Founder" data-zh="創辦人">Principal &amp; Founder</span>
-                                <p class="small" data-en="Specializes in Hong Kong profits tax, statutory audits, and financial reporting for SMEs." data-zh="專精於香港利得稅、法定審計及中小企財務報告。">Specializes in Hong Kong profits tax, statutory audits, and financial reporting for SMEs.</p>
+                                <img class="testimonial__image" alt="Leonard K. L. Heung" src="img/avatar-round-4.png" />
+                                <h5 data-en="Leonard K. L. Heung" data-zh="香國樑">Leonard K. L. Heung</h5>
+                                <span class="type--fine-print" data-en="Solicitor &amp; Principal" data-zh="律師及主理人">Solicitor &amp; Principal</span>
+                                <p class="small" data-en="Admitted solicitor with extensive experience in property, corporate, and family law matters in Hong Kong." data-zh="執業律師，在香港物業、公司及家事法律事務方面擁有豐富經驗。">Admitted solicitor with extensive experience in property, corporate, and family law matters in Hong Kong.</p>
                             </div>
                         </div>
                         <div class="col-md-4 col-sm-6">
                             <div class="feature text-center">
-                                <img class="testimonial__image" alt="CPA Manager" src="img/avatar-round-3.png" />
-                                <h5 data-en="CPA Manager" data-zh="會計師經理">CPA Manager</h5>
-                                <span class="type--fine-print" data-en="Business Advisory &amp; Bookkeeping" data-zh="商業顧問及簿記">Business Advisory &amp; Bookkeeping</span>
-                                <p class="small" data-en="Leads client advisory services including company incorporation, payroll, and company secretarial work." data-zh="主導客戶顧問服務，包括公司註冊、薪酬管理及公司秘書工作。">Leads client advisory services including company incorporation, payroll, and company secretarial work.</p>
+                                <img class="testimonial__image" alt="Associate Solicitor" src="img/avatar-round-3.png" />
+                                <h5 data-en="Associate Solicitor" data-zh="律師">Associate Solicitor</h5>
+                                <span class="type--fine-print" data-en="Corporate &amp; Commercial" data-zh="公司及商業法律">Corporate &amp; Commercial</span>
+                                <p class="small" data-en="Advises on corporate transactions, commercial agreements, and company secretarial matters for local and international clients." data-zh="就公司交易、商業協議及公司秘書事務為本地及國際客戶提供法律意見。">Advises on corporate transactions, commercial agreements, and company secretarial matters for local and international clients.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WHY US -->
+            <section id="why-us" class="bg--secondary">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-lg-8 text-center">
+                            <h2 data-en="Why choose us" data-zh="為何選擇我們">Why choose us</h2>
+                            <p class="lead" data-en="We understand that legal matters can be stressful. Our job is to make the process as clear and straightforward as possible." data-zh="我們明白法律事務可能令人感到壓力。我們的職責是讓整個過程盡可能清晰簡明。">
+                                We understand that legal matters can be stressful. Our job is to make the process as clear and straightforward as possible.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-md-5 col-lg-4">
+                            <div class="practice-card">
+                                <h5 data-en="🏛️ Experienced Solicitors" data-zh="🏛️ 經驗豐富的律師">🏛️ Experienced Solicitors</h5>
+                                <p data-en="All matters are handled by admitted Hong Kong solicitors with deep expertise in their respective fields." data-zh="所有事務均由香港執業律師親自處理，在各自領域擁有深厚專業知識。">All matters are handled by admitted Hong Kong solicitors with deep expertise in their respective fields.</p>
+                            </div>
+                            <div class="practice-card">
+                                <h5 data-en="💬 Bilingual Communication" data-zh="💬 中英雙語溝通">💬 Bilingual Communication</h5>
+                                <p data-en="We communicate fluently in both English and Cantonese, ensuring nothing is lost in translation." data-zh="我們以英語及廣東話流暢溝通，確保無任何訊息有所遺漏。">We communicate fluently in both English and Cantonese, ensuring nothing is lost in translation.</p>
+                            </div>
+                            <div class="practice-card">
+                                <h5 data-en="📍 Conveniently Located" data-zh="📍 交通便利">📍 Conveniently Located</h5>
+                                <p data-en="Our office is situated in Fung House, Central — steps from major MTR exits and public transport." data-zh="事務所位於中環豐業大廈，毗鄰主要港鐵出口及公共交通。">Our office is situated in Fung House, Central — steps from major MTR exits and public transport.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5 col-lg-4">
+                            <div class="practice-card">
+                                <h5 data-en="⚖️ Transparent Advice" data-zh="⚖️ 透明的法律意見">⚖️ Transparent Advice</h5>
+                                <p data-en="We give you clear, honest advice on your legal position — no jargon, no surprises." data-zh="我們以清晰、誠實的態度就您的法律立場提供意見，毋須術語，沒有驚喜。">We give you clear, honest advice on your legal position — no jargon, no surprises.</p>
+                            </div>
+                            <div class="practice-card">
+                                <h5 data-en="🤝 Client-First Approach" data-zh="🤝 以客戶為先">🤝 Client-First Approach</h5>
+                                <p data-en="Every client receives dedicated attention. We take time to understand your needs before recommending a course of action." data-zh="每位客戶均獲得專屬關注。我們在建議行動方案前，會花時間了解您的需求。">Every client receives dedicated attention. We take time to understand your needs before recommending a course of action.</p>
+                            </div>
+                            <div class="practice-card">
+                                <h5 data-en="📋 Full Range of Services" data-zh="📋 全面服務">📋 Full Range of Services</h5>
+                                <p data-en="From property conveyancing to probate and litigation, we cover the full spectrum of legal needs under one roof." data-zh="由物業轉讓至遺產承辦及訴訟，我們在同一屋簷下涵蓋全面的法律需求。">From property conveyancing to probate and litigation, we cover the full spectrum of legal needs under one roof.</p>
                             </div>
                         </div>
                     </div>
@@ -347,7 +414,7 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
                             <h2 data-en="What our clients say" data-zh="客戶心聲">What our clients say</h2>
-                            <p class="lead" data-en="We measure our success by the confidence our clients feel in their finances." data-zh="我們以客戶對自身財務的信心，衡量我們的成功。">We measure our success by the confidence our clients feel in their finances.</p>
+                            <p class="lead" data-en="We measure our success by the peace of mind our clients feel after working with us." data-zh="我們以客戶與我們合作後的安心感，衡量我們的成功。">We measure our success by the peace of mind our clients feel after working with us.</p>
                         </div>
                     </div>
                     <div class="row">
@@ -357,36 +424,36 @@
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="David Chan" src="img/avatar-round-1.png" />
+                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;Hongsgear CPA has been handling our annual audit and tax filing for years. Their attention to detail and responsiveness is second to none.&rdquo;" data-zh="「港之傑會計師事務所多年來一直為我們處理年度審計及報稅工作，他們的細心與快速回應無可比擬。」">&ldquo;Hongsgear CPA has been handling our annual audit and tax filing for years. Their attention to detail and responsiveness is second to none.&rdquo;</span>
-                                                <h5>David Chan</h5>
-                                                <span data-en="Director — Pacific Trade Ltd." data-zh="董事 — Pacific Trade Ltd.">Director — Pacific Trade Ltd.</span>
+                                                <span class="h3" data-en="&ldquo;Mr. Heung handled our property purchase with professionalism and care. He explained every step clearly and made the whole process stress-free.&rdquo;" data-zh="「香律師以專業態度及細心處理我們的物業購買事宜，清晰解釋每個步驟，令整個過程毫無壓力。」">&ldquo;Mr. Heung handled our property purchase with professionalism and care. He explained every step clearly and made the whole process stress-free.&rdquo;</span>
+                                                <h5>Raymond &amp; Christine Lam</h5>
+                                                <span data-en="Property Conveyancing Client" data-zh="物業轉讓客戶">Property Conveyancing Client</span>
                                             </div>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="Amy Leung" src="img/avatar-round-4.png" />
+                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;As a small business owner, I needed someone I could trust. Hongsgear CPA made everything clear and manageable. I finally feel in control of my finances.&rdquo;" data-zh="「作為小業主，我需要一個可以信賴的人。港之傑會計師事務所讓一切變得清晰易懂，我終於掌握了自己的財務狀況。」">&ldquo;As a small business owner, I needed someone I could trust. Hongsgear CPA made everything clear and manageable. I finally feel in control of my finances.&rdquo;</span>
-                                                <h5>Amy Leung</h5>
-                                                <span data-en="Owner — Bloom Floral Studio" data-zh="東主 — Bloom Floral Studio">Owner — Bloom Floral Studio</span>
+                                                <span class="h3" data-en="&ldquo;The firm assisted us in drafting our shareholders agreement. They were thorough, prompt, and the advice was exactly what we needed for our business.&rdquo;" data-zh="「律師行協助我們草擬股東協議，工作嚴謹、迅速，所提供的意見完全符合我們業務的需要。」">&ldquo;The firm assisted us in drafting our shareholders agreement. They were thorough, prompt, and the advice was exactly what we needed for our business.&rdquo;</span>
+                                                <h5>David Ng</h5>
+                                                <span data-en="Corporate Law Client" data-zh="公司法律客戶">Corporate Law Client</span>
                                             </div>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="Michael Wong" src="img/avatar-round-3.png" />
+                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;Professional, thorough, and always on time. Hongsgear CPA helped us navigate a complex restructuring with confidence. Highly recommended.&rdquo;" data-zh="「專業、細心、準時。港之傑會計師事務所協助我們有信心地完成一次複雜的重組，強烈推薦。」">&ldquo;Professional, thorough, and always on time. Hongsgear CPA helped us navigate a complex restructuring with confidence. Highly recommended.&rdquo;</span>
-                                                <h5>Michael Wong</h5>
-                                                <span data-en="CFO — Horizon Group HK" data-zh="財務總監 — Horizon Group HK">CFO — Horizon Group HK</span>
+                                                <span class="h3" data-en="&ldquo;Dealing with my late father's estate was daunting. The team handled everything with sensitivity and kept me informed throughout. I'm truly grateful.&rdquo;" data-zh="「處理已故父親的遺產令我感到不知所措。律師行以體貼的態度處理一切，並全程讓我知情，我衷心感謝。」">&ldquo;Dealing with my late father's estate was daunting. The team handled everything with sensitivity and kept me informed throughout. I'm truly grateful.&rdquo;</span>
+                                                <h5>Alice Cheung</h5>
+                                                <span data-en="Probate Client" data-zh="遺產承辦客戶">Probate Client</span>
                                             </div>
                                         </div>
                                     </li>
@@ -403,13 +470,13 @@
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-en="Ready to take control of your finances?" data-zh="準備好掌握您的財務了嗎？">Ready to take control of your finances?</h2>
-                                <a href="tel:+85239570719" class="btn btn--primary type--uppercase">
+                                <h2 data-en="Need legal advice? We're here to help." data-zh="需要法律意見？我們隨時為您服務。">Need legal advice? We're here to help.</h2>
+                                <a href="tel:+85225262175" class="btn btn--primary type--uppercase">
                                     <span class="btn__text" data-en="📞 Call Us Today" data-zh="📞 立即致電">📞 Call Us Today</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-en="No commitment required —" data-zh="無需承諾 —">No commitment required —</span>
-                                    <a href="tel:+85239570719" data-en="call us at 3957 0719" data-zh="致電 3957 0719">call us at 3957 0719</a>
+                                    <span data-en="Confidential consultation —" data-zh="保密諮詢 —">Confidential consultation —</span>
+                                    <a href="tel:+85225262175" data-en="call us at 2526 2175" data-zh="致電 2526 2175">call us at 2526 2175</a>
                                 </p>
                             </div>
                         </div>
@@ -422,8 +489,8 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="Visit our office" data-zh="歡迎蒞臨本事務所">Visit our office</h2>
-                            <p class="lead" data-en="Find our office details and location on the map below." data-zh="以下為本事務所地址、聯絡資料及地圖位置。" style="margin-bottom:24px;">
+                            <h2 data-en="Visit our office" data-zh="歡迎蒞臨本律師行">Visit our office</h2>
+                            <p class="lead" data-en="Find our office details and location on the map below." data-zh="以下為本律師行地址、聯絡資料及地圖位置。" style="margin-bottom:24px;">
                                 Find our office details and location on the map below.
                             </p>
                         </div>
@@ -433,20 +500,26 @@
                             <div class="boxed boxed--border bg--white">
                                 <h5 data-en="Our Office" data-zh="辦公室地址">Our Office</h5>
                                 <p>
-                                    彌敦道713號銀高國際大廈17樓C室<br/>
-                                    Mong Kok, Kowloon<br/>
-                                    Hong Kong
+                                    Fung House<br/>
+                                    19-20 Connaught Road Central<br/>
+                                    Central, Hong Kong
                                 </p>
                                 <hr class="short" />
                                 <h5 data-en="Hours" data-zh="辦公時間">Hours</h5>
                                 <p>
                                     <span data-en="Monday – Friday" data-zh="星期一至五">Monday – Friday</span><br/>
-                                    8:30 AM – 6:00 PM
+                                    9:30 AM – 1:00 PM<br/>
+                                    2:30 PM – 5:30 PM
                                 </p>
                                 <hr class="short" />
                                 <h5 data-en="Contact" data-zh="聯絡方式">Contact</h5>
                                 <p>
-                                    <a href="tel:+85239570719">3957 0719</a>
+                                    <a href="tel:+85225262175">2526 2175</a>
+                                </p>
+                                <hr class="short" />
+                                <h5 data-en="Getting Here" data-zh="交通路線">Getting Here</h5>
+                                <p data-en="MTR Hong Kong Station (Exit D) or Central Station (Exit C) · Tram stop on Des Voeux Road" data-zh="港鐵香港站（D出口）或中環站（C出口）· 德輔道中電車站">
+                                    MTR Hong Kong Station (Exit D) or Central Station (Exit C) · Tram stop on Des Voeux Road
                                 </p>
                             </div>
                         </div>
@@ -455,7 +528,7 @@
                                 <h5 data-en="Find us on the map" data-zh="地圖位置">Find us on the map</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d32756.554285735267!2d114.13078317431638!3d22.320401999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x340400c80a3111b3%3A0xa4038daeb1f88f20!2sHongsgear%20Accountants%20Ltd!5e1!3m2!1sen!2shk!4v1774664672030!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d523691.818651709!2d113.7853827!3d22.4301341!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34040063610bf933%3A0x1463856d67a0d61c!2sLeonard%20K.%20L.%20Heung%20%26%20Co.!5e1!3m2!1sen!2shk!4v1774835779726!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -476,8 +549,8 @@
                         <div class="col-md-7">
                             <ul class="list-inline">
                                 <li><a href="#about"><span class="h6 type--uppercase" data-en="About" data-zh="關於我們">About</span></a></li>
-                                <li><a href="#services"><span class="h6 type--uppercase" data-en="Services" data-zh="服務項目">Services</span></a></li>
-                                <li><a href="#team"><span class="h6 type--uppercase" data-en="Team" data-zh="團隊">Team</span></a></li>
+                                <li><a href="#practice"><span class="h6 type--uppercase" data-en="Practice Areas" data-zh="執業範疇">Practice Areas</span></a></li>
+                                <li><a href="#team"><span class="h6 type--uppercase" data-en="Solicitors" data-zh="律師團隊">Solicitors</span></a></li>
                                 <li><a href="#contact"><span class="h6 type--uppercase" data-en="Contact" data-zh="聯絡">Contact</span></a></li>
                             </ul>
                         </div>
@@ -490,16 +563,25 @@
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> Hongsgear CPA. <span data-en="All rights reserved." data-zh="版權所有。">All rights reserved.</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> Leonard K. L. Heung &amp; Co. 香國樑律師行. <span data-en="All rights reserved." data-zh="版權所有。">All rights reserved.</span></span>
                             <a class="type--fine-print" href="#" data-en="Privacy Policy" data-zh="私隱政策">Privacy Policy</a>
-                            <a class="type--fine-print" href="#" data-en="Terms of Use" data-zh="使用條款">Terms of Use</a>
+                            <a class="type--fine-print" href="#" data-en="Disclaimer" data-zh="免責聲明">Disclaimer</a>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85239570719">3957 0719</a>
+                            <a class="type--fine-print" href="tel:+85225262175">2526 2175</a>
                         </div>
                     </div>
                 </div>
             </footer>
+
+            <!-- LEGAL DISCLAIMER -->
+            <div class="disclaimer-bar">
+                <div class="container">
+                    <span data-en="The information on this website is for general reference only and does not constitute legal advice. Please consult a solicitor for advice specific to your situation. Leonard K. L. Heung &amp; Co. is a firm of solicitors regulated by The Law Society of Hong Kong." data-zh="本網站資料僅供一般參考，並不構成法律意見。請諮詢律師以獲取針對您具體情況的法律建議。香國樑律師行為受香港律師會監管的律師事務所。">
+                        The information on this website is for general reference only and does not constitute legal advice. Please consult a solicitor for advice specific to your situation. Leonard K. L. Heung &amp; Co. is a firm of solicitors regulated by The Law Society of Hong Kong.
+                    </span>
+                </div>
+            </div>
 
         </div>
 
