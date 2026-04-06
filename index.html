@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>Au, Thong &amp; Tsang | 歐湯曾律師行</title>
+        <title>138輪胎 | 24小時救車服務</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Au, Thong &amp; Tsang 歐湯曾律師行 — Trusted legal services for individuals and businesses in Hong Kong.">
+        <meta name="description" content="138輪胎 24小時救車服務 — 荃灣專業輪胎及緊急救車服務，全日候應急。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,6 +34,46 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
+            /* Emergency banner */
+            .emergency-bar {
+                background: #e74c3c;
+                color: #fff;
+                text-align: center;
+                padding: 10px 0;
+                font-size: 1em;
+                font-weight: 600;
+                letter-spacing: 0.03em;
+            }
+            .emergency-bar a {
+                color: #fff;
+                text-decoration: underline;
+            }
+            /* Service cards */
+            .service-card {
+                border-left: 4px solid #e74c3c;
+                padding-left: 16px;
+                margin-bottom: 24px;
+                text-align: left;
+            }
+            .service-card h5 {
+                margin-bottom: 4px;
+            }
+            .service-card p {
+                margin-bottom: 0;
+                font-size: 0.9em;
+            }
+            /* 24hr badge */
+            .badge-24 {
+                display: inline-block;
+                background: #e74c3c;
+                color: #fff;
+                font-size: 0.75em;
+                font-weight: 700;
+                padding: 2px 8px;
+                border-radius: 3px;
+                margin-left: 6px;
+                vertical-align: middle;
+            }
             #team .feature .testimonial__image {
                 margin-bottom: 16px;
             }
@@ -41,31 +81,16 @@
                 justify-content: center;
                 gap: 40px;
             }
-            .practice-card {
-                border-left: 3px solid #4a7c9e;
-                padding-left: 16px;
-                margin-bottom: 24px;
-                text-align: left;
-            }
-            .practice-card h5 {
-                margin-bottom: 4px;
-            }
-            .practice-card p {
-                margin-bottom: 0;
-                font-size: 0.9em;
-            }
-            .disclaimer-bar {
-                background: #f5f5f5;
-                border-top: 1px solid #e0e0e0;
-                padding: 12px 0;
-                font-size: 0.75em;
-                color: #888;
-                text-align: center;
-            }
         </style>
     </head>
     <body class=" ">
         <a id="start"></a>
+
+        <!-- EMERGENCY TOP BAR -->
+        <div class="emergency-bar">
+            <span data-zh="🚨 24小時緊急救車熱線：" data-en="🚨 24-Hour Emergency Hotline: ">🚨 24小時緊急救車熱線：</span>
+            <a href="tel:+85291356935">9135 6935</a>
+        </div>
 
         <div class="nav-container">
             <div class="bar bar--sm visible-xs">
@@ -73,9 +98,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="Au, Thong &amp; Tsang" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="Au, Thong &amp; Tsang" src="img/logo-light.png" />
-                                <span class="firm-name" data-en="Au, Thong &amp; Tsang" data-zh="歐湯曾律師行">Au, Thong &amp; Tsang</span>
+                                <img class="logo logo-dark" alt="138輪胎" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="138輪胎" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="138輪胎" data-en="138 Tyres">138輪胎</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -93,29 +118,30 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="Au, Thong &amp; Tsang" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="Au, Thong &amp; Tsang" src="img/logo-light.png" />
-                                    <span class="firm-name" data-en="Au, Thong &amp; Tsang" data-zh="歐湯曾律師行">Au, Thong &amp; Tsang</span>
+                                    <img class="logo logo-dark" alt="138輪胎" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="138輪胎" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="138輪胎" data-en="138 Tyres">138輪胎</span>
                                 </a>
                             </div>
                         </div>
                         <div class="col-lg-9 col-md-8 text-right text-left-xs text-left-sm">
                             <div class="bar__module">
                                 <ul class="menu-horizontal text-left">
-                                    <li><a href="#about" data-en="About" data-zh="關於我們">About</a></li>
-                                    <li><a href="#practice" data-en="Practice Areas" data-zh="執業範疇">Practice Areas</a></li>
-                                    <li><a href="#team" data-en="Our Solicitors" data-zh="律師團隊">Our Solicitors</a></li>
-                                    <li><a href="#why-us" data-en="Why Us" data-zh="為何選擇我們">Why Us</a></li>
-                                    <li><a href="#contact" data-en="Contact" data-zh="聯絡我們">Contact</a></li>
+                                    <li><a href="#services" data-zh="服務項目" data-en="Services">服務項目</a></li>
+                                    <li><a href="#why-us" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</a></li>
+                                    <li><a href="#testimonials" data-zh="客戶見證" data-en="Reviews">客戶見證</a></li>
+                                    <li><a href="#about" data-zh="關於我們" data-en="About">關於我們</a></li>
+                                    <li><a href="#contact" data-zh="聯絡我們" data-en="Contact">聯絡我們</a></li>
                                 </ul>
                             </div>
                             <div class="bar__module">
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
-                                    <span class="btn__text">中文</span>
+                                    <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85228682329"
-                                    class="btn btn--sm btn--primary type--uppercase">
-                                    <span class="btn__text" data-en="📞 Call Us" data-zh="📞 立即致電">📞 Call Us</span>
+                                <a href="tel:+85291356935"
+                                    class="btn btn--sm btn--primary type--uppercase"
+                                    style="background-color:#e74c3c; border-color:#e74c3c;">
+                                    <span class="btn__text" data-zh="🚨 緊急救車" data-en="🚨 Emergency">🚨 緊急救車</span>
                                 </a>
                             </div>
                         </div>
@@ -132,21 +158,23 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-en="Legal expertise you can trust." data-zh="值得信賴的法律專業。">Legal expertise you can trust.</h1>
-                                <p class="lead" data-en="Au, Thong &amp; Tsang is a Hong Kong law firm providing comprehensive legal services to individuals, families, and businesses — with clarity, integrity, and dedication." data-zh="歐湯曾律師行是一間香港律師事務所，以清晰、誠信及專注的態度，為個人、家庭及企業提供全面的法律服務。">
-                                    Au, Thong &amp; Tsang is a Hong Kong law firm providing comprehensive legal services to individuals, families, and businesses — with clarity, integrity, and dedication.
+                                <h1 data-zh="輪胎更換 · 24小時救車" data-en="Tyre Services · 24-Hour Roadside Assistance">輪胎更換 · 24小時救車</h1>
+                                <p class="lead" data-zh="138輪胎提供專業輪胎更換、補胎及24小時緊急救車服務。無論您身在何處，我們全日候快速為您解決問題。" data-en="138 Tyres provides professional tyre replacement, puncture repair, and 24-hour emergency roadside assistance. Wherever you are, we're ready around the clock.">
+                                    138輪胎提供專業輪胎更換、補胎及24小時緊急救車服務。無論您身在何處，我們全日候快速為您解決問題。
                                 </p>
-                                <a href="#contact" class="btn btn--primary type--uppercase">
-                                    <span class="btn__text" data-en="Book a Consultation" data-zh="預約諮詢">Book a Consultation</span>
+                                <a href="tel:+85291356935"
+                                    class="btn btn--primary type--uppercase"
+                                    style="background-color:#e74c3c; border-color:#e74c3c;">
+                                    <span class="btn__text" data-zh="🚨 立即致電求助" data-en="🚨 Call Now for Help">🚨 立即致電求助</span>
                                 </a>
                                 <span class="block type--fine-print">
-                                    <span data-en="or" data-zh="或">or</span>
-                                    <a href="#practice" data-en="explore our practice areas" data-zh="了解執業範疇">explore our practice areas</a>
+                                    <span data-zh="或" data-en="or">或</span>
+                                    <a href="#services" data-zh="了解我們的服務" data-en="explore our services">了解我們的服務</a>
                                 </span>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="Au, Thong &amp; Tsang" src="img/device-3.png" />
+                            <img alt="138輪胎 24小時救車服務" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -158,9 +186,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-en="Solicitors admitted in Hong Kong · Member of The Law Society of Hong Kong · Serving clients in Central since establishment"
-                                data-zh="香港執業律師 · 香港律師會會員 · 自創辦以來於中環服務客戶">
-                                Solicitors admitted in Hong Kong · Member of The Law Society of Hong Kong · Serving clients in Central since establishment
+                                data-zh="荃灣區專業輪胎服務 · 24小時全日候 · 快速到場 · 價格透明"
+                                data-en="Professional tyre services in Tsuen Wan · Open 24 hours · Fast response · Transparent pricing">
+                                荃灣區專業輪胎服務 · 24小時全日候 · 快速到場 · 價格透明
                             </span>
                         </div>
                     </div>
@@ -172,53 +200,53 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-en="A firm built on trust and results" data-zh="以信任與成果為本的律師行">A firm built on trust and results</h2>
-                            <p class="lead" data-en="Decades of legal experience, a client-first approach, and a deep understanding of Hong Kong law." data-zh="數十年法律經驗，以客戶為先，深入了解香港法律。">
-                                Decades of legal experience, a client-first approach, and a deep understanding of Hong Kong law.
+                            <h2 data-zh="數字見真章" data-en="Numbers that speak for themselves">數字見真章</h2>
+                            <p class="lead" data-zh="多年行業經驗，數以千計滿意客戶，全日候守護您的行車安全。" data-en="Years of industry experience, thousands of satisfied customers, and round-the-clock care for your road safety.">
+                                多年行業經驗，數以千計滿意客戶，全日候守護您的行車安全。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">HK</h2>
-                                <h5 data-en="Hong Kong Based" data-zh="香港律師行">Hong Kong Based</h5>
-                                <p data-en="Located in the heart of Central, the legal and financial hub of Hong Kong." data-zh="事務所位於香港法律及金融中心中環核心地帶。">Located in the heart of Central, the legal and financial hub of Hong Kong.</p>
+                                <h2 class="color--primary">24H</h2>
+                                <h5 data-zh="全日候服務" data-en="24-Hour Service">全日候服務</h5>
+                                <p data-zh="365天無間斷，深夜、假日同樣快速響應。" data-en="365 days non-stop — fast response even late at night and on public holidays.">365天無間斷，深夜、假日同樣快速響應。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">500+</h2>
-                                <h5 data-en="Clients Served" data-zh="服務客戶">Clients Served</h5>
-                                <p data-en="Individuals, families, and businesses across a wide range of legal matters." data-zh="服務個人、家庭及企業，涵蓋各類法律事務。">Individuals, families, and businesses across a wide range of legal matters.</p>
+                                <h2 class="color--primary">1000+</h2>
+                                <h5 data-zh="服務客戶" data-en="Clients Served">服務客戶</h5>
+                                <p data-zh="私家車、商用車、貨車均有豐富處理經驗。" data-en="Extensive experience with private cars, commercial vehicles, and vans.">私家車、商用車、貨車均有豐富處理經驗。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">98%</h2>
-                                <h5 data-en="Client Satisfaction" data-zh="客戶滿意度">Client Satisfaction</h5>
-                                <p data-en="Our clients return and refer us because we deliver results with integrity." data-zh="客戶回頭及轉介，因為我們以誠信交出成果。">Our clients return and refer us because we deliver results with integrity.</p>
+                                <h2 class="color--primary">30分</h2>
+                                <h5 data-zh="平均到場時間" data-en="Avg. Response Time">平均到場時間</h5>
+                                <p data-zh="荃灣區內緊急情況，力爭30分鐘內到達現場。" data-en="For emergencies within Tsuen Wan, we aim to arrive within 30 minutes.">荃灣區內緊急情況，力爭30分鐘內到達現場。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">法律</h2>
-                                <h5 data-en="Bilingual Services" data-zh="中英雙語服務">Bilingual Services</h5>
-                                <p data-en="We serve clients in both English and Cantonese — no language barrier." data-zh="我們以英語及廣東話服務客戶，消除語言障礙。">We serve clients in both English and Cantonese — no language barrier.</p>
+                                <h2 class="color--primary">多</h2>
+                                <h5 data-zh="輪胎品牌" data-en="Tyre Brands">輪胎品牌</h5>
+                                <p data-zh="備有多款主流品牌輪胎，適合各類車型選購。" data-en="Wide selection of major tyre brands to suit all vehicle types.">備有多款主流品牌輪胎，適合各類車型選購。</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- PRACTICE AREAS -->
-            <section id="practice" class="text-center">
+            <!-- SERVICES -->
+            <section id="services" class="text-center">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-en="Our practice areas" data-zh="執業範疇">Our practice areas</h2>
-                            <p class="lead" data-en="We provide a broad range of legal services tailored to the needs of individuals and businesses in Hong Kong." data-zh="我們為香港個人及企業提供廣泛的法律服務，切合客戶需求。">
-                                We provide a broad range of legal services tailored to the needs of individuals and businesses in Hong Kong.
+                            <h2 data-zh="我們的服務" data-en="Our Services">我們的服務</h2>
+                            <p class="lead" data-zh="無論是日常保養換胎，還是半夜爆胎急救，138輪胎都能迅速為您處理。" data-en="Whether it's routine tyre maintenance or a midnight blowout emergency, 138 Tyres handles it fast.">
+                                無論是日常保養換胎，還是半夜爆胎急救，138輪胎都能迅速為您處理。
                             </p>
                         </div>
                     </div>
@@ -227,24 +255,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-House"></i>
-                                <span class="h5" data-en="Property" data-zh="物業">Property</span>
+                                <i class="icon icon--sm block icon-Car"></i>
+                                <span class="h5" data-zh="24小時救車" data-en="24H Roadside">24小時救車</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Property Law" src="img/device-6.png" />
+                                            <img alt="24小時救車服務" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Property Law" data-zh="物業法律">Property Law</h3>
-                                                <p class="lead" data-en="We handle all aspects of residential and commercial property transactions in Hong Kong, guiding you through every step with clarity." data-zh="我們處理香港住宅及商業物業交易的各個環節，清晰指引您完成每個步驟。">
-                                                    We handle all aspects of residential and commercial property transactions in Hong Kong, guiding you through every step with clarity.
+                                                <h3 data-zh="24小時緊急救車服務" data-en="24-Hour Emergency Roadside Assistance">24小時緊急救車服務</h3>
+                                                <p class="lead" data-zh="爆胎、沒氣、行唔郁？致電138輪胎，我們即刻出發，全港各區快速到場，讓您安心上路。" data-en="Blowout, flat tyre, or broken down? Call 138 Tyres and we'll dispatch immediately — fast response across Hong Kong.">
+                                                    爆胎、沒氣、行唔郁？致電138輪胎，我們即刻出發，全港各區快速到場，讓您安心上路。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="Services include sale and purchase agreements, mortgage documentation, tenancy agreements, and title searches." data-zh="服務涵蓋買賣合約、按揭文件、租賃協議及業權搜查。">
-                                                    Services include sale and purchase agreements, mortgage documentation, tenancy agreements, and title searches.
+                                                <p data-zh="服務包括：緊急換胎、補胎、充氣、道路救援、車輛拖行安排。" data-en="Services include emergency tyre change, puncture repair, inflation, roadside rescue, and towing arrangement.">
+                                                    服務包括：緊急換胎、補胎、充氣、道路救援、車輛拖行安排。
                                                 </p>
                                             </div>
                                         </div>
@@ -254,24 +282,24 @@
                         </li>
                         <li>
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Business-Man"></i>
-                                <span class="h5" data-en="Corporate" data-zh="公司法">Corporate</span>
+                                <i class="icon icon--sm block icon-Target-Market"></i>
+                                <span class="h5" data-zh="輪胎更換" data-en="Tyre Replacement">輪胎更換</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Corporate Law" src="img/device-2.png" />
+                                            <img alt="輪胎更換" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Corporate &amp; Commercial Law" data-zh="公司及商業法律">Corporate &amp; Commercial Law</h3>
-                                                <p class="lead" data-en="From company formation to complex commercial agreements, we advise businesses at every stage of their legal journey." data-zh="由公司成立到複雜的商業協議，我們在企業法律旅程的每個階段提供專業意見。">
-                                                    From company formation to complex commercial agreements, we advise businesses at every stage of their legal journey.
+                                                <h3 data-zh="專業輪胎更換" data-en="Professional Tyre Replacement">專業輪胎更換</h3>
+                                                <p class="lead" data-zh="備有多款國際品牌輪胎，適合私家車、SUV、貨車等各類車型，即場安裝，快捷方便。" data-en="We stock a wide range of international tyre brands for private cars, SUVs, and vans — fitted on the spot, quickly and conveniently.">
+                                                    備有多款國際品牌輪胎，適合私家車、SUV、貨車等各類車型，即場安裝，快捷方便。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="Services include company incorporation, shareholders agreements, joint ventures, mergers and acquisitions, and commercial contracts." data-zh="服務包括公司註冊、股東協議、合資企業、併購及商業合約。">
-                                                    Services include company incorporation, shareholders agreements, joint ventures, mergers and acquisitions, and commercial contracts.
+                                                <p data-zh="服務包括：四輪驅動、跑車、商用車輪胎，以及四輪定位、氣壓檢查、輪胎平衡。" data-en="Services include tyres for 4WDs, sports cars, and commercial vehicles, plus wheel alignment, pressure check, and balancing.">
+                                                    服務包括：四輪驅動、跑車、商用車輪胎，以及四輪定位、氣壓檢查、輪胎平衡。
                                                 </p>
                                             </div>
                                         </div>
@@ -281,24 +309,24 @@
                         </li>
                         <li>
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Love-User"></i>
-                                <span class="h5" data-en="Family &amp; Probate" data-zh="家事及遺產">Family &amp; Probate</span>
+                                <i class="icon icon--sm block icon-Wrench"></i>
+                                <span class="h5" data-zh="補胎及保養" data-en="Repair &amp; Maintenance">補胎及保養</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="Family and Probate" src="img/device-2.png" />
+                                            <img alt="補胎及保養" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-en="Family Law &amp; Probate" data-zh="家事法律及遺產承辦">Family Law &amp; Probate</h3>
-                                                <p class="lead" data-en="We handle sensitive family and estate matters with discretion and compassion, ensuring your interests and those of your loved ones are protected." data-zh="我們以審慎及同理心處理敏感的家事及遺產事務，確保您及至親的利益受到保障。">
-                                                    We handle sensitive family and estate matters with discretion and compassion, ensuring your interests and those of your loved ones are protected.
+                                                <h3 data-zh="補胎及輪胎保養" data-en="Puncture Repair &amp; Tyre Maintenance">補胎及輪胎保養</h3>
+                                                <p class="lead" data-zh="輪胎慢漏氣或輕微損傷？我們提供專業補胎服務，讓您的輪胎恢復最佳狀態，節省換胎開支。" data-en="Slow puncture or minor damage? We provide professional repair services to restore your tyres and save you the cost of replacement.">
+                                                    輪胎慢漏氣或輕微損傷？我們提供專業補胎服務，讓您的輪胎恢復最佳狀態，節省換胎開支。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-en="Services include divorce and separation, child custody, wills and estate planning, and grant of probate." data-zh="服務包括離婚及分居、子女撫養權、遺囑及遺產規劃，以及遺產承辦。">
-                                                    Services include divorce and separation, child custody, wills and estate planning, and grant of probate.
+                                                <p data-zh="服務包括：補胎、輪胎充氣、胎紋深度檢查、輪胎狀況評估及建議。" data-en="Services include puncture repair, tyre inflation, tread depth check, tyre condition assessment and advice.">
+                                                    服務包括：補胎、輪胎充氣、胎紋深度檢查、輪胎狀況評估及建議。
                                                 </p>
                                             </div>
                                         </div>
@@ -310,117 +338,74 @@
                 </div>
             </section>
 
-            <!-- ABOUT -->
-            <section id="about" class="bg--secondary">
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="About Au, Thong &amp; Tsang" data-zh="關於歐湯曾律師行">About Au, Thong &amp; Tsang</h2>
-                            <p class="lead" data-en="Au, Thong &amp; Tsang is a Hong Kong law firm with a longstanding reputation for delivering practical, effective, and client-centred legal advice." data-zh="歐湯曾律師行是一間香港律師事務所，長期以來以提供務實、有效及以客戶為中心的法律意見著稱。">
-                                Au, Thong &amp; Tsang is a Hong Kong law firm with a longstanding reputation for delivering practical, effective, and client-centred legal advice.
-                            </p>
-                            <p data-en="Located in Central on Des Voeux Road Central, we serve a diverse clientele — from individuals navigating personal legal matters to businesses requiring sophisticated commercial advice. Our solicitors are dedicated to understanding your situation fully and providing solutions that work." data-zh="事務所位於中環德輔道中，服務多元化客戶群，由處理個人法律事務的個人，到需要複雜商業意見的企業。我們的律師致力全面了解您的情況，並提供切實可行的解決方案。">
-                                Located in Central on Des Voeux Road Central, we serve a diverse clientele — from individuals navigating personal legal matters to businesses requiring sophisticated commercial advice. Our solicitors are dedicated to understanding your situation fully and providing solutions that work.
-                            </p>
-                            <a class="btn btn--primary type--uppercase" href="#team">
-                                <span class="btn__text" data-en="Meet Our Solicitors" data-zh="認識我們的律師">Meet Our Solicitors</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- TEAM -->
-            <section id="team" class="text-center">
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-md-10 col-lg-8">
-                            <h2 data-en="Our solicitors" data-zh="律師團隊">Our solicitors</h2>
-                            <p class="lead" data-en="Our legal professionals bring years of experience and a commitment to delivering sound, practical advice on every matter." data-zh="我們的法律專業人員擁有多年經驗，致力為每個案件提供穩健、務實的法律意見。">
-                                Our legal professionals bring years of experience and a commitment to delivering sound, practical advice on every matter.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="row team-row">
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature text-center">
-                                <img class="testimonial__image" alt="Au" src="img/avatar-round-1.png" />
-                                <h5 data-en="Au" data-zh="歐律師">Au</h5>
-                                <span class="type--fine-print" data-en="Solicitor &amp; Partner" data-zh="律師及合夥人">Solicitor &amp; Partner</span>
-                                <p class="small" data-en="Admitted solicitor with extensive experience in property conveyancing and corporate law matters in Hong Kong." data-zh="執業律師，在香港物業轉讓及公司法律事務方面擁有豐富經驗。">Admitted solicitor with extensive experience in property conveyancing and corporate law matters in Hong Kong.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature text-center">
-                                <img class="testimonial__image" alt="Thong" src="img/avatar-round-4.png" />
-                                <h5 data-en="Thong" data-zh="湯律師">Thong</h5>
-                                <span class="type--fine-print" data-en="Solicitor &amp; Partner" data-zh="律師及合夥人">Solicitor &amp; Partner</span>
-                                <p class="small" data-en="Specializes in corporate and commercial law, advising businesses on transactions, agreements, and regulatory matters." data-zh="專注公司及商業法律，就交易、協議及監管事宜為企業提供法律意見。">Specializes in corporate and commercial law, advising businesses on transactions, agreements, and regulatory matters.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature text-center">
-                                <img class="testimonial__image" alt="Tsang" src="img/avatar-round-3.png" />
-                                <h5 data-en="Tsang" data-zh="曾律師">Tsang</h5>
-                                <span class="type--fine-print" data-en="Solicitor &amp; Partner" data-zh="律師及合夥人">Solicitor &amp; Partner</span>
-                                <p class="small" data-en="Handles family law and probate matters with care and sensitivity, guiding clients through some of life's most challenging moments." data-zh="以細心和同理心處理家事法律及遺產事務，陪伴客戶渡過人生中最艱難的時刻。">Handles family law and probate matters with care and sensitivity, guiding clients through some of life's most challenging moments.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <!-- WHY US -->
             <section id="why-us" class="bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="Why choose us" data-zh="為何選擇我們">Why choose us</h2>
-                            <p class="lead" data-en="We understand that legal matters can be stressful. Our job is to make the process as clear and straightforward as possible." data-zh="我們明白法律事務可能令人感到壓力。我們的職責是讓整個過程盡可能清晰簡明。">
-                                We understand that legal matters can be stressful. Our job is to make the process as clear and straightforward as possible.
+                            <h2 data-zh="為何選擇138輪胎" data-en="Why Choose 138 Tyres">為何選擇138輪胎</h2>
+                            <p class="lead" data-zh="爆胎是突發事件，您需要的是一個可靠、快速、誠實的服務商。" data-en="A tyre emergency is unexpected — you need a reliable, fast, and honest service provider.">
+                                爆胎是突發事件，您需要的是一個可靠、快速、誠實的服務商。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
-                            <div class="practice-card">
-                                <h5 data-en="🏛️ Three Partners, One Team" data-zh="🏛️ 三位合夥人，一個團隊">🏛️ Three Partners, One Team</h5>
-                                <p data-en="With three named partners each specialising in different areas, you benefit from a breadth of expertise under one roof." data-zh="三位合夥人各有專長，您可在同一律師行享受廣泛的專業知識。">With three named partners each specialising in different areas, you benefit from a breadth of expertise under one roof.</p>
+                            <div class="service-card">
+                                <h5 data-zh="🕐 24小時全日候" data-en="🕐 24 Hours a Day">🕐 24小時全日候</h5>
+                                <p data-zh="深夜、颱風、假期照常服務，電話一打即出車，絕不讓您等待。" data-en="We operate through late nights, typhoons, and holidays — call us and we dispatch immediately, no waiting.">深夜、颱風、假期照常服務，電話一打即出車，絕不讓您等待。</p>
                             </div>
-                            <div class="practice-card">
-                                <h5 data-en="💬 Bilingual Communication" data-zh="💬 中英雙語溝通">💬 Bilingual Communication</h5>
-                                <p data-en="We communicate fluently in both English and Cantonese, ensuring nothing is lost in translation." data-zh="我們以英語及廣東話流暢溝通，確保無任何訊息有所遺漏。">We communicate fluently in both English and Cantonese, ensuring nothing is lost in translation.</p>
+                            <div class="service-card">
+                                <h5 data-zh="⚡ 快速到場" data-en="⚡ Fast Response">⚡ 快速到場</h5>
+                                <p data-zh="荃灣區內力爭30分鐘到場，其他地區亦以最快速度趕到您身邊。" data-en="We aim to reach you within 30 minutes in Tsuen Wan, and as fast as possible in other areas.">荃灣區內力爭30分鐘到場，其他地區亦以最快速度趕到您身邊。</p>
                             </div>
-                            <div class="practice-card">
-                                <h5 data-en="📍 Conveniently Located" data-zh="📍 交通便利">📍 Conveniently Located</h5>
-                                <p data-en="Our office is situated on Des Voeux Road Central — steps from major MTR exits and public transport." data-zh="事務所位於德輔道中，毗鄰主要港鐵出口及公共交通。">Our office is situated on Des Voeux Road Central — steps from major MTR exits and public transport.</p>
+                            <div class="service-card">
+                                <h5 data-zh="💰 價格透明" data-en="💰 Transparent Pricing">💰 價格透明</h5>
+                                <p data-zh="服務前清楚報價，絕無隱藏收費，讓您放心安排。" data-en="We quote clearly before starting work — no hidden charges, so you can arrange with confidence.">服務前清楚報價，絕無隱藏收費，讓您放心安排。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
-                            <div class="practice-card">
-                                <h5 data-en="⚖️ Transparent Advice" data-zh="⚖️ 透明的法律意見">⚖️ Transparent Advice</h5>
-                                <p data-en="We give you clear, honest advice on your legal position — no jargon, no surprises." data-zh="我們以清晰、誠實的態度就您的法律立場提供意見，毋須術語，沒有驚喜。">We give you clear, honest advice on your legal position — no jargon, no surprises.</p>
+                            <div class="service-card">
+                                <h5 data-zh="🔧 專業技術人員" data-en="🔧 Professional Technicians">🔧 專業技術人員</h5>
+                                <p data-zh="經驗豐富的技術人員，處理各類車型輪胎問題，安全可靠。" data-en="Experienced technicians who handle tyre issues for all vehicle types — safely and reliably.">經驗豐富的技術人員，處理各類車型輪胎問題，安全可靠。</p>
                             </div>
-                            <div class="practice-card">
-                                <h5 data-en="🤝 Client-First Approach" data-zh="🤝 以客戶為先">🤝 Client-First Approach</h5>
-                                <p data-en="Every client receives dedicated attention. We take time to understand your needs before recommending a course of action." data-zh="每位客戶均獲得專屬關注。我們在建議行動方案前，會花時間了解您的需求。">Every client receives dedicated attention. We take time to understand your needs before recommending a course of action.</p>
+                            <div class="service-card">
+                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
+                                <p data-zh="私家車、SUV、七人車、貨車、電動車，各類車型均可處理。" data-en="Private cars, SUVs, MPVs, vans, and electric vehicles — we handle them all.">私家車、SUV、七人車、貨車、電動車，各類車型均可處理。</p>
                             </div>
-                            <div class="practice-card">
-                                <h5 data-en="📋 Full Range of Services" data-zh="📋 全面服務">📋 Full Range of Services</h5>
-                                <p data-en="From property conveyancing to probate and litigation, we cover the full spectrum of legal needs under one roof." data-zh="由物業轉讓至遺產承辦及訴訟，我們在同一屋簷下涵蓋全面的法律需求。">From property conveyancing to probate and litigation, we cover the full spectrum of legal needs under one roof.</p>
+                            <div class="service-card">
+                                <h5 data-zh="📍 荃灣區方便易達" data-en="📍 Conveniently Located">📍 荃灣區方便易達</h5>
+                                <p data-zh="店舖位於荃灣鄉和街9號，鄰近荃灣港鐵站，泊車方便。" data-en="Shop located at 9 Heung Wo Street, Tsuen Wan, near Tsuen Wan MTR Station with easy parking.">店舖位於荃灣鄉和街9號，鄰近荃灣港鐵站，泊車方便。</p>
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="text-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-lg-8">
+                            <h2 data-zh="關於138輪胎" data-en="About 138 Tyres">關於138輪胎</h2>
+                            <p class="lead" data-zh="138輪胎是荃灣區專業輪胎及救車服務商，多年來為區內私家車主及商業車隊提供可靠的輪胎解決方案。" data-en="138 Tyres is a professional tyre and roadside assistance provider in Tsuen Wan, serving private car owners and commercial fleets in the district for many years.">
+                                138輪胎是荃灣區專業輪胎及救車服務商，多年來為區內私家車主及商業車隊提供可靠的輪胎解決方案。
+                            </p>
+                            <p data-zh="我們深明司機在緊急情況下最需要的是快速、誠實、可靠的協助。因此，138輪胎承諾以最快速度到場，以透明的價格提供優質服務，讓每一位客戶都能安心上路。" data-en="We understand that in an emergency, drivers need fast, honest, and reliable help. That's why 138 Tyres commits to the fastest response, transparent pricing, and quality service so every customer can drive with confidence.">
+                                我們深明司機在緊急情況下最需要的是快速、誠實、可靠的協助。因此，138輪胎承諾以最快速度到場，以透明的價格提供優質服務，讓每一位客戶都能安心上路。
+                            </p>
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- TESTIMONIALS -->
-            <section id="testimonials">
+            <section id="testimonials" class="bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="What our clients say" data-zh="客戶心聲">What our clients say</h2>
-                            <p class="lead" data-en="We measure our success by the peace of mind our clients feel after working with us." data-zh="我們以客戶與我們合作後的安心感，衡量我們的成功。">We measure our success by the peace of mind our clients feel after working with us.</p>
+                            <h2 data-zh="客戶見證" data-en="What Our Customers Say">客戶見證</h2>
+                            <p class="lead" data-zh="真實客戶的分享，是我們最大的動力。" data-en="Real feedback from our customers is our greatest motivation.">真實客戶的分享，是我們最大的動力。</p>
                         </div>
                     </div>
                     <div class="row">
@@ -430,36 +415,36 @@
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-1.png" />
+                                                <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;Au, Thong &amp; Tsang handled our property purchase with professionalism and care. They explained every step clearly and made the whole process stress-free.&rdquo;" data-zh="「歐湯曾律師行以專業態度及細心處理我們的物業購買事宜，清晰解釋每個步驟，令整個過程毫無壓力。」">&ldquo;Au, Thong &amp; Tsang handled our property purchase with professionalism and care. They explained every step clearly and made the whole process stress-free.&rdquo;</span>
-                                                <h5>Raymond &amp; Christine Lam</h5>
-                                                <span data-en="Property Conveyancing Client" data-zh="物業轉讓客戶">Property Conveyancing Client</span>
+                                                <span class="h3" data-zh="「凌晨兩點在荃灣爆胎，打電話過去，大概半個鐘就到埋嚟，換胎快靚正，收費合理，大力推薦！」" data-en="&ldquo;Got a blowout at 2am in Tsuen Wan — called them and they arrived in about 30 minutes. Fast, clean work and fair pricing. Highly recommend!&rdquo;">「凌晨兩點在荃灣爆胎，打電話過去，大概半個鐘就到埋嚟，換胎快靚正，收費合理，大力推薦！」</span>
+                                                <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
+                                                <span data-zh="私家車車主" data-en="Private Car Owner">私家車車主</span>
                                             </div>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-4.png" />
+                                                <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;The firm assisted us in drafting our shareholders agreement. They were thorough, prompt, and the advice was exactly what we needed for our business.&rdquo;" data-zh="「律師行協助我們草擬股東協議，工作嚴謹、迅速，所提供的意見完全符合我們業務的需要。」">&ldquo;The firm assisted us in drafting our shareholders agreement. They were thorough, prompt, and the advice was exactly what we needed for our business.&rdquo;</span>
-                                                <h5>David Ng</h5>
-                                                <span data-en="Corporate Law Client" data-zh="公司法律客戶">Corporate Law Client</span>
+                                                <span class="h3" data-zh="「做生意要用貨車，輪胎問題係大事。138輪胎幫我地處理咗好多次，每次都好快手，服務態度好好。」" data-en="&ldquo;Running a business means tyre issues are serious. 138 Tyres has helped us many times — always fast and with great service attitude.&rdquo;">「做生意要用貨車，輪胎問題係大事。138輪胎幫我地處理咗好多次，每次都好快手，服務態度好好。」</span>
+                                                <h5 data-zh="李老闆" data-en="Mr. Li">李老闆</h5>
+                                                <span data-zh="商業貨車車主" data-en="Commercial Van Owner">商業貨車車主</span>
                                             </div>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="testimonial row justify-content-center">
                                             <div class="col-lg-2 col-md-4 col-6 text-center">
-                                                <img class="testimonial__image" alt="Client" src="img/avatar-round-3.png" />
+                                                <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-en="&ldquo;Dealing with my late father's estate was daunting. The team handled everything with sensitivity and kept me informed throughout. I'm truly grateful.&rdquo;" data-zh="「處理已故父親的遺產令我感到不知所措。律師行以體貼的態度處理一切，並全程讓我知情，我衷心感謝。」">&ldquo;Dealing with my late father's estate was daunting. The team handled everything with sensitivity and kept me informed throughout. I'm truly grateful.&rdquo;</span>
-                                                <h5>Alice Cheung</h5>
-                                                <span data-en="Probate Client" data-zh="遺產承辦客戶">Probate Client</span>
+                                                <span class="h3" data-zh="「係高速公路爆胎，驚到手震。打138，師傅即刻出發，好安全咁幫我換好。真係救咗我一命！」" data-en="&ldquo;Had a blowout on the expressway — my hands were shaking. Called 138, the technician set off immediately and changed the tyre safely. They really saved me!&rdquo;">「係高速公路爆胎，驚到手震。打138，師傅即刻出發，好安全咁幫我換好。真係救咗我一命！」</span>
+                                                <h5 data-zh="張小姐" data-en="Ms. Cheung">張小姐</h5>
+                                                <span data-zh="SUV 車主" data-en="SUV Owner">SUV 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -471,18 +456,17 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#1a3a5c,#1e5598,#0e3d75,#132f55'>
+            <section class="text-center imagebg" data-gradient-bg='#c0392b,#e74c3c,#a93226,#c0392b'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-en="Need legal advice? We're here to help." data-zh="需要法律意見？我們隨時為您服務。">Need legal advice? We're here to help.</h2>
-                                <a href="tel:+85228682329" class="btn btn--primary type--uppercase">
-                                    <span class="btn__text" data-en="📞 Call Us Today" data-zh="📞 立即致電">📞 Call Us Today</span>
+                                <h2 data-zh="爆胎了？我們24小時為您服務！" data-en="Got a flat? We're here 24 hours for you!">爆胎了？我們24小時為您服務！</h2>
+                                <a href="tel:+85291356935" class="btn btn--primary type--uppercase">
+                                    <span class="btn__text" data-zh="🚨 立即致電 9135 6935" data-en="🚨 Call Now 9135 6935">🚨 立即致電 9135 6935</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-en="Confidential consultation —" data-zh="保密諮詢 —">Confidential consultation —</span>
-                                    <a href="tel:+85228682329" data-en="call us at 2868 2329" data-zh="致電 2868 2329">call us at 2868 2329</a>
+                                    <span data-zh="全港24小時緊急服務 · 快速到場 · 即場處理" data-en="24-hour emergency service across HK · Fast response · On-the-spot repair">全港24小時緊急服務 · 快速到場 · 即場處理</span>
                                 </p>
                             </div>
                         </div>
@@ -495,45 +479,46 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-en="Visit our office" data-zh="歡迎蒞臨本律師行">Visit our office</h2>
-                            <p class="lead" data-en="Find our office details and location on the map below." data-zh="以下為本律師行地址、聯絡資料及地圖位置。" style="margin-bottom:24px;">
-                                Find our office details and location on the map below.
+                            <h2 data-zh="聯絡我們 / 店舖位置" data-en="Contact Us / Shop Location">聯絡我們 / 店舖位置</h2>
+                            <p class="lead" data-zh="歡迎親臨本店，或致電查詢及緊急救車。" data-en="Visit our shop, or call us for enquiries and emergency assistance." style="margin-bottom:24px;">
+                                歡迎親臨本店，或致電查詢及緊急救車。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-4 col-lg-3">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-en="Our Office" data-zh="辦公室地址">Our Office</h5>
+                                <h5 data-zh="店舖地址" data-en="Shop Address">店舖地址</h5>
                                 <p>
-                                    Rooms 1402-3, 14/F<br/>
-                                    141 Des Voeux Road Central<br/>
-                                    Central, Hong Kong
+                                    荃灣鄉和街9號<br/>
+                                    9 Heung Wo Street<br/>
+                                    Tsuen Wan, Hong Kong
                                 </p>
                                 <hr class="short" />
-                                <h5 data-en="Hours" data-zh="辦公時間">Hours</h5>
+                                <h5 data-zh="營業時間" data-en="Opening Hours">營業時間</h5>
                                 <p>
-                                    <span data-en="Monday – Friday" data-zh="星期一至五">Monday – Friday</span><br/>
-                                    9:00 AM – 6:00 PM
+                                    <span data-zh="救車服務：24小時全日候" data-en="Roadside Rescue: 24 Hours">救車服務：24小時全日候</span><br/>
+                                    <span data-zh="店舖換胎：24小時" data-en="Shop Tyre Service: 24 Hours">店舖換胎：24小時</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-en="Contact" data-zh="聯絡方式">Contact</h5>
+                                <h5 data-zh="緊急聯絡" data-en="Emergency Contact">緊急聯絡</h5>
                                 <p>
-                                    <a href="tel:+85228682329">2868 2329</a>
+                                    <a href="tel:+85291356935" style="font-size:1.2em; font-weight:700; color:#e74c3c;">9135 6935</a><br/>
+                                    <span class="type--fine-print" data-zh="24小時均可致電" data-en="Available to call 24 hours">24小時均可致電</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-en="Getting Here" data-zh="交通路線">Getting Here</h5>
-                                <p data-en="MTR Sheung Wan Station (Exit E2) or Hong Kong Station · Tram stop on Des Voeux Road Central" data-zh="港鐵上環站（E2出口）或香港站 · 德輔道中電車站">
-                                    MTR Sheung Wan Station (Exit E2) or Hong Kong Station · Tram stop on Des Voeux Road Central
+                                <h5 data-zh="交通" data-en="Getting Here">交通</h5>
+                                <p data-zh="港鐵荃灣站步行可達 · 鄰近荃灣市中心" data-en="Walking distance from Tsuen Wan MTR · Near Tsuen Wan town centre">
+                                    港鐵荃灣站步行可達 · 鄰近荃灣市中心
                                 </p>
                             </div>
                         </div>
                         <div class="col-md-8 col-lg-6">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-en="Find us on the map" data-zh="地圖位置">Find us on the map</h5>
+                                <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d523691.818651709!2d113.7853827!3d22.4301341!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3404007cc56a734f%3A0xc679e458b867986d!2sAu%2C%20Thong%20%26%20Tsang!5e1!3m2!1sen!2shk!4v1774836051828!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.879966158398!2d114.0923732871582!3d22.374849600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f9a9ef6039ad%3A0xfe5e4b7a1e6bd131!2zMTM46Lyq6IOOIDI05bCP5pmC5pWR6LuK5pyN5YuZ!5e1!3m2!1sen!2shk!4v1775332396461!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -553,40 +538,29 @@
                     <div class="row">
                         <div class="col-md-7">
                             <ul class="list-inline">
-                                <li><a href="#about"><span class="h6 type--uppercase" data-en="About" data-zh="關於我們">About</span></a></li>
-                                <li><a href="#practice"><span class="h6 type--uppercase" data-en="Practice Areas" data-zh="執業範疇">Practice Areas</span></a></li>
-                                <li><a href="#team"><span class="h6 type--uppercase" data-en="Solicitors" data-zh="律師團隊">Solicitors</span></a></li>
-                                <li><a href="#contact"><span class="h6 type--uppercase" data-en="Contact" data-zh="聯絡">Contact</span></a></li>
+                                <li><a href="#services"><span class="h6 type--uppercase" data-zh="服務" data-en="Services">服務</span></a></li>
+                                <li><a href="#why-us"><span class="h6 type--uppercase" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</span></a></li>
+                                <li><a href="#about"><span class="h6 type--uppercase" data-zh="關於" data-en="About">關於</span></a></li>
+                                <li><a href="#contact"><span class="h6 type--uppercase" data-zh="聯絡" data-en="Contact">聯絡</span></a></li>
                             </ul>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
                             <ul class="social-list list-inline list--hover">
-                                <li><a href="#"><i class="socicon socicon-linkedin icon icon--xs"></i></a></li>
                                 <li><a href="#"><i class="socicon socicon-facebook icon icon--xs"></i></a></li>
+                                <li><a href="#"><i class="socicon socicon-instagram icon icon--xs"></i></a></li>
                             </ul>
                         </div>
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> Au, Thong &amp; Tsang 歐湯曾律師行. <span data-en="All rights reserved." data-zh="版權所有。">All rights reserved.</span></span>
-                            <a class="type--fine-print" href="#" data-en="Privacy Policy" data-zh="私隱政策">Privacy Policy</a>
-                            <a class="type--fine-print" href="#" data-en="Disclaimer" data-zh="免責聲明">Disclaimer</a>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 138輪胎 24小時救車服務. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85228682329">2868 2329</a>
+                            <a class="type--fine-print" href="tel:+85291356935">9135 6935</a>
                         </div>
                     </div>
                 </div>
             </footer>
-
-            <!-- LEGAL DISCLAIMER -->
-            <div class="disclaimer-bar">
-                <div class="container">
-                    <span data-en="The information on this website is for general reference only and does not constitute legal advice. Please consult a solicitor for advice specific to your situation. Au, Thong &amp; Tsang is a firm of solicitors regulated by The Law Society of Hong Kong." data-zh="本網站資料僅供一般參考，並不構成法律意見。請諮詢律師以獲取針對您具體情況的法律建議。歐湯曾律師行為受香港律師會監管的律師事務所。">
-                        The information on this website is for general reference only and does not constitute legal advice. Please consult a solicitor for advice specific to your situation. Au, Thong &amp; Tsang is a firm of solicitors regulated by The Law Society of Hong Kong.
-                    </span>
-                </div>
-            </div>
 
         </div>
 
@@ -612,27 +586,23 @@
         <script src="js/scripts.js"></script>
 
         <script>
-            var currentLang = 'en';
+            // Default language is Chinese
+            var currentLang = 'zh';
 
             function toggleLanguage() {
-                currentLang = currentLang === 'en' ? 'zh' : 'en';
+                currentLang = currentLang === 'zh' ? 'en' : 'zh';
                 var toggleBtn = document.getElementById('lang-toggle');
-                toggleBtn.querySelector('.btn__text').textContent = currentLang === 'en' ? '中文' : 'EN';
+                toggleBtn.querySelector('.btn__text').textContent = currentLang === 'zh' ? 'EN' : '中文';
 
-                document.querySelectorAll('[data-en]').forEach(function(el) {
+                document.querySelectorAll('[data-zh]').forEach(function(el) {
                     if (el.id === 'lang-toggle') return;
                     var val = el.getAttribute('data-' + currentLang);
                     if (val !== null) el.innerHTML = val;
                 });
 
-                document.querySelectorAll('[data-en-placeholder]').forEach(function(el) {
+                document.querySelectorAll('[data-zh-placeholder]').forEach(function(el) {
                     var val = el.getAttribute('data-' + currentLang + '-placeholder');
                     if (val !== null) el.setAttribute('placeholder', val);
-                });
-
-                document.querySelectorAll('select option[data-en]').forEach(function(opt) {
-                    var val = opt.getAttribute('data-' + currentLang);
-                    if (val !== null) opt.textContent = val;
                 });
 
                 document.documentElement.setAttribute('lang', currentLang === 'zh' ? 'zh-Hant' : 'en');
