@@ -2,9 +2,9 @@
 <html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>中勝汽車服務 | 荃灣專業汽車維修</title>
+        <title>890汽車音響配件 | Car Stereo &amp; Auto Accessories</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="中勝汽車服務 — 荃灣專業汽車維修服務，多年經驗，技術可靠。">
+        <meta name="description" content="890汽車音響配件 — 荃灣專業汽車音響、倒後鏡頭、改裝配件安裝服務。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,23 +34,8 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
-            /* Top info banner */
-            .emergency-bar {
-                background: #2c3e50;
-                color: #fff;
-                text-align: center;
-                padding: 10px 0;
-                font-size: 1em;
-                font-weight: 600;
-                letter-spacing: 0.03em;
-            }
-            .emergency-bar a {
-                color: #f39c12;
-                text-decoration: underline;
-            }
-            /* Service cards */
             .service-card {
-                border-left: 4px solid #f39c12;
+                border-left: 4px solid #2980b9;
                 padding-left: 16px;
                 margin-bottom: 24px;
                 text-align: left;
@@ -62,18 +47,6 @@
                 margin-bottom: 0;
                 font-size: 0.9em;
             }
-            /* Badge */
-            .badge-hours {
-                display: inline-block;
-                background: #f39c12;
-                color: #fff;
-                font-size: 0.75em;
-                font-weight: 700;
-                padding: 2px 8px;
-                border-radius: 3px;
-                margin-left: 6px;
-                vertical-align: middle;
-            }
             #team .feature .testimonial__image {
                 margin-bottom: 16px;
             }
@@ -81,16 +54,28 @@
                 justify-content: center;
                 gap: 40px;
             }
+            /* Brand logo strip */
+            .brand-strip {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+                margin-top: 24px;
+            }
+            .brand-tag {
+                background: #f0f4f8;
+                border: 1px solid #dde3ea;
+                border-radius: 4px;
+                padding: 8px 18px;
+                font-size: 0.85em;
+                font-weight: 600;
+                color: #444;
+                letter-spacing: 0.03em;
+            }
         </style>
     </head>
     <body class=" ">
         <a id="start"></a>
-
-        <!-- TOP INFO BAR -->
-        <div class="emergency-bar">
-            <span data-zh="📞 荃灣汽車維修專家：" data-en="📞 Tsuen Wan Auto Service Specialist: ">📞 荃灣汽車維修專家：</span>
-            <a href="tel:+85224394791">2439 4791</a>
-        </div>
 
         <div class="nav-container">
             <div class="bar bar--sm visible-xs">
@@ -98,9 +83,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="中勝汽車服務" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="中勝汽車服務" src="img/logo-light.png" />
-                                <span class="firm-name" data-zh="中勝汽車服務" data-en="Chung Shing Auto">中勝汽車服務</span>
+                                <img class="logo logo-dark" alt="890汽車音響配件" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="890汽車音響配件" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="890汽車音響" data-en="890 Car Stereo">890汽車音響</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -118,9 +103,9 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="中勝汽車服務" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="中勝汽車服務" src="img/logo-light.png" />
-                                    <span class="firm-name" data-zh="中勝汽車服務" data-en="Chung Shing Auto">中勝汽車服務</span>
+                                    <img class="logo logo-dark" alt="890汽車音響配件" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="890汽車音響配件" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="890汽車音響" data-en="890 Car Stereo">890汽車音響</span>
                                 </a>
                             </div>
                         </div>
@@ -128,9 +113,9 @@
                             <div class="bar__module">
                                 <ul class="menu-horizontal text-left">
                                     <li><a href="#services" data-zh="服務項目" data-en="Services">服務項目</a></li>
+                                    <li><a href="#brands" data-zh="品牌介紹" data-en="Brands">品牌介紹</a></li>
                                     <li><a href="#why-us" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</a></li>
                                     <li><a href="#testimonials" data-zh="客戶見證" data-en="Reviews">客戶見證</a></li>
-                                    <li><a href="#about" data-zh="關於我們" data-en="About">關於我們</a></li>
                                     <li><a href="#contact" data-zh="聯絡我們" data-en="Contact">聯絡我們</a></li>
                                 </ul>
                             </div>
@@ -138,10 +123,9 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85224394791"
-                                    class="btn btn--sm btn--primary type--uppercase"
-                                    style="background-color:#f39c12; border-color:#f39c12;">
-                                    <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Now">📞 立即致電</span>
+                                <a href="tel:+85224987191"
+                                    class="btn btn--sm btn--primary type--uppercase">
+                                    <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Us">📞 立即致電</span>
                                 </a>
                             </div>
                         </div>
@@ -158,14 +142,12 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-zh="荃灣專業汽車維修服務" data-en="Professional Auto Repair Services in Tsuen Wan">荃灣專業汽車維修服務</h1>
-                                <p class="lead" data-zh="中勝汽車服務提供全面汽車維修、保養及檢查服務。多年豐富經驗，技術可靠，讓您的愛車時刻保持最佳狀態。" data-en="Chung Shing Auto provides comprehensive car repair, maintenance, and inspection services. Years of experience, reliable workmanship — keeping your vehicle in top condition.">
-                                    中勝汽車服務提供全面汽車維修、保養及檢查服務。多年豐富經驗，技術可靠，讓您的愛車時刻保持最佳狀態。
+                                <h1 data-zh="汽車音響 · 配件安裝 · 專業改裝" data-en="Car Stereo · Accessories · Professional Installation">汽車音響 · 配件安裝 · 專業改裝</h1>
+                                <p class="lead" data-zh="890汽車音響配件，荃灣區專業汽車音響及配件安裝服務。多款國際品牌貨品齊備，專業師傅即場安裝，讓您的愛車升級享受。" data-en="890 Car Stereo &amp; Auto Accessories — professional car audio and accessories installation in Tsuen Wan. Wide range of international brands in stock, with expert on-site fitting.">
+                                    890汽車音響配件，荃灣區專業汽車音響及配件安裝服務。多款國際品牌貨品齊備，專業師傅即場安裝，讓您的愛車升級享受。
                                 </p>
-                                <a href="tel:+85224394791"
-                                    class="btn btn--primary type--uppercase"
-                                    style="background-color:#f39c12; border-color:#f39c12;">
-                                    <span class="btn__text" data-zh="📞 立即致電預約" data-en="📞 Call to Book Now">📞 立即致電預約</span>
+                                <a href="#contact" class="btn btn--primary type--uppercase">
+                                    <span class="btn__text" data-zh="立即查詢" data-en="Enquire Now">立即查詢</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-zh="或" data-en="or">或</span>
@@ -174,7 +156,7 @@
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="中勝汽車服務" src="img/device-3.png" />
+                            <img alt="890汽車音響配件" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -186,9 +168,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-zh="荃灣區專業汽車維修 · 技術可靠 · 價格透明 · 經驗豐富"
-                                data-en="Professional auto repair in Tsuen Wan · Reliable workmanship · Transparent pricing · Years of experience">
-                                荃灣區專業汽車維修 · 技術可靠 · 價格透明 · 經驗豐富
+                                data-zh="荃灣區專業汽車音響配件店 · 多款國際品牌 · 專業師傅安裝 · 價格實惠"
+                                data-en="Professional car stereo &amp; accessories shop in Tsuen Wan · Major international brands · Expert installation · Affordable pricing">
+                                荃灣區專業汽車音響配件店 · 多款國際品牌 · 專業師傅安裝 · 價格實惠
                             </span>
                         </div>
                     </div>
@@ -200,9 +182,9 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="數字見真章" data-en="Numbers that speak for themselves">數字見真章</h2>
-                            <p class="lead" data-zh="多年行業經驗，數以千計滿意客戶，專業技術守護您的行車安全。" data-en="Years of industry experience, thousands of satisfied customers, and professional expertise to keep you safe on the road.">
-                                多年行業經驗，數以千計滿意客戶，專業技術守護您的行車安全。
+                            <h2 data-zh="數字見真章" data-en="Numbers That Speak for Themselves">數字見真章</h2>
+                            <p class="lead" data-zh="多年行業經驗，豐富品牌選擇，專業安裝技術，讓您的愛車煥然一新。" data-en="Years of industry experience, a wide brand selection, and professional installation expertise to transform your car.">
+                                多年行業經驗，豐富品牌選擇，專業安裝技術，讓您的愛車煥然一新。
                             </p>
                         </div>
                     </div>
@@ -210,29 +192,29 @@
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">多年</h2>
-                                <h5 data-zh="豐富經驗" data-en="Years of Experience">豐富經驗</h5>
-                                <p data-zh="深厚行業根基，熟悉各款車型維修保養需求。" data-en="Deep industry roots with expertise across all vehicle makes and models.">深厚行業根基，熟悉各款車型維修保養需求。</p>
+                                <h5 data-zh="行業經驗" data-en="Industry Experience">行業經驗</h5>
+                                <p data-zh="深耕荃灣汽車音響配件行業多年，客戶口碑良好。" data-en="Years of experience in the Tsuen Wan car audio industry with an excellent reputation.">深耕荃灣汽車音響配件行業多年，客戶口碑良好。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="feature feature--bordered text-center">
+                                <h2 class="color--primary">100+</h2>
+                                <h5 data-zh="品牌及型號" data-en="Brands &amp; Models">品牌及型號</h5>
+                                <p data-zh="備有多款主流及高端品牌，滿足不同預算及需求。" data-en="Stocking mainstream and premium brands to suit all budgets and needs.">備有多款主流及高端品牌，滿足不同預算及需求。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">1000+</h2>
-                                <h5 data-zh="服務客戶" data-en="Clients Served">服務客戶</h5>
-                                <p data-zh="私家車、SUV、商用車均有豐富處理經驗。" data-en="Extensive experience with private cars, SUVs, and commercial vehicles.">私家車、SUV、商用車均有豐富處理經驗。</p>
+                                <h5 data-zh="安裝案例" data-en="Installations">安裝案例</h5>
+                                <p data-zh="累積逾千宗安裝記錄，各類車型均有豐富處理經驗。" data-en="Over a thousand completed installations across all vehicle types.">累積逾千宗安裝記錄，各類車型均有豐富處理經驗。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">9–6</h2>
-                                <h5 data-zh="每日營業時間" data-en="Daily Opening Hours">每日營業時間</h5>
-                                <p data-zh="每天上午9時至下午6時，歡迎預約到訪。" data-en="Open daily from 9am to 6pm — appointments welcome.">每天上午9時至下午6時，歡迎預約到訪。</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">全面</h2>
-                                <h5 data-zh="維修服務" data-en="Repair Services">維修服務</h5>
-                                <p data-zh="引擎、底盤、電子系統等各類維修一站式解決。" data-en="Engine, chassis, electrical and more — all under one roof.">引擎、底盤、電子系統等各類維修一站式解決。</p>
+                                <h2 class="color--primary">即場</h2>
+                                <h5 data-zh="即場安裝服務" data-en="On-Site Installation">即場安裝服務</h5>
+                                <p data-zh="購買後即場由師傅安裝，方便快捷，無需另行預約。" data-en="Fitted on the spot by our technicians after purchase — convenient and no separate appointment needed.">購買後即場由師傅安裝，方便快捷，無需另行預約。</p>
                             </div>
                         </div>
                     </div>
@@ -245,8 +227,8 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
                             <h2 data-zh="我們的服務" data-en="Our Services">我們的服務</h2>
-                            <p class="lead" data-zh="無論是定期保養、故障維修，還是驗車準備，中勝汽車服務均能為您提供專業支援。" data-en="Whether it's routine maintenance, fault repair, or pre-inspection preparation, Chung Shing Auto has you covered.">
-                                無論是定期保養、故障維修，還是驗車準備，中勝汽車服務均能為您提供專業支援。
+                            <p class="lead" data-zh="由汽車音響到行車記錄儀、倒後鏡頭、遮陽隔熱等，890一站式滿足您的愛車配件需求。" data-en="From car audio to dashcams, reversing cameras, and window tinting — 890 is your one-stop shop for all car accessories.">
+                                由汽車音響到行車記錄儀、倒後鏡頭、遮陽隔熱等，890一站式滿足您的愛車配件需求。
                             </p>
                         </div>
                     </div>
@@ -255,24 +237,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Car"></i>
-                                <span class="h5" data-zh="汽車維修" data-en="Car Repair">汽車維修</span>
+                                <i class="icon icon--sm block icon-Speaker"></i>
+                                <span class="h5" data-zh="汽車音響" data-en="Car Audio">汽車音響</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="汽車維修服務" src="img/device-6.png" />
+                                            <img alt="汽車音響" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="全面汽車維修服務" data-en="Comprehensive Car Repair Services">全面汽車維修服務</h3>
-                                                <p class="lead" data-zh="引擎異響、警告燈亮起、車輛性能下降？致電中勝汽車服務，我們的技術人員為您精準診斷及維修，迅速解決問題。" data-en="Engine noise, warning lights, performance issues? Call Chung Shing Auto — our technicians diagnose and repair accurately, solving problems fast.">
-                                                    引擎異響、警告燈亮起、車輛性能下降？致電中勝汽車服務，我們的技術人員為您精準診斷及維修，迅速解決問題。
+                                                <h3 data-zh="汽車音響升級" data-en="Car Audio Upgrade">汽車音響升級</h3>
+                                                <p class="lead" data-zh="讓您的愛車享受頂級聲音體驗。我們提供由入門到發燒級別的音響系統，專業師傅為您度身配搭，即場安裝。" data-en="Give your car a premium sound experience. We offer entry-level to audiophile-grade audio systems, professionally matched and fitted on the spot.">
+                                                    讓您的愛車享受頂級聲音體驗。我們提供由入門到發燒級別的音響系統，專業師傅為您度身配搭，即場安裝。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：引擎維修、電子系統診斷、煞車系統、底盤及懸掛系統維修。" data-en="Services include engine repair, electronic diagnostics, brake system, chassis and suspension repair.">
-                                                    服務包括：引擎維修、電子系統診斷、煞車系統、底盤及懸掛系統維修。
+                                                <p data-zh="產品包括：主機（Head Unit）、喇叭、低音炮、功放（擴大機）、音響線材及隔音材料。" data-en="Products include: head units, speakers, subwoofers, amplifiers, audio cables, and sound deadening materials.">
+                                                    產品包括：主機（Head Unit）、喇叭、低音炮、功放（擴大機）、音響線材及隔音材料。
                                                 </p>
                                             </div>
                                         </div>
@@ -282,24 +264,24 @@
                         </li>
                         <li>
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Target-Market"></i>
-                                <span class="h5" data-zh="定期保養" data-en="Regular Maintenance">定期保養</span>
+                                <i class="icon icon--sm block icon-Camera"></i>
+                                <span class="h5" data-zh="記錄儀 / 鏡頭" data-en="Dashcam / Camera">記錄儀 / 鏡頭</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="定期保養" src="img/device-2.png" />
+                                            <img alt="行車記錄儀及倒後鏡頭" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="專業定期保養" data-en="Professional Regular Maintenance">專業定期保養</h3>
-                                                <p class="lead" data-zh="定期保養是保持車輛最佳性能的關鍵。我們按照廠方規格進行保養，延長車輛壽命，確保行車安全。" data-en="Regular maintenance is key to keeping your vehicle in top condition. We follow manufacturer specifications to extend vehicle lifespan and ensure road safety.">
-                                                    定期保養是保持車輛最佳性能的關鍵。我們按照廠方規格進行保養，延長車輛壽命，確保行車安全。
+                                                <h3 data-zh="行車記錄儀及倒後鏡頭" data-en="Dashcam &amp; Reversing Camera">行車記錄儀及倒後鏡頭</h3>
+                                                <p class="lead" data-zh="行車安全不可缺少的配備。我們提供多款高清行車記錄儀及倒後鏡頭，保障您每次出行的行車記錄。" data-en="Essential safety equipment for every driver. We stock a wide range of HD dashcams and reversing cameras to protect every journey.">
+                                                    行車安全不可缺少的配備。我們提供多款高清行車記錄儀及倒後鏡頭，保障您每次出行的行車記錄。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：換機油、機油濾清器、空氣濾清器、火花塞更換及全車安全檢查。" data-en="Services include oil change, oil filter, air filter, spark plug replacement, and full safety inspection.">
-                                                    服務包括：換機油、機油濾清器、空氣濾清器、火花塞更換及全車安全檢查。
+                                                <p data-zh="產品包括：前後雙鏡頭記錄儀、4K超清行車記錄儀、360度全景鏡頭、倒後鏡頭及停車監控功能。" data-en="Products include front and rear dual dashcams, 4K ultra HD dashcams, 360-degree panoramic cameras, reversing cameras, and parking monitoring.">
+                                                    產品包括：前後雙鏡頭記錄儀、4K超清行車記錄儀、360度全景鏡頭、倒後鏡頭及停車監控功能。
                                                 </p>
                                             </div>
                                         </div>
@@ -310,23 +292,23 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Wrench"></i>
-                                <span class="h5" data-zh="驗車服務" data-en="Vehicle Inspection">驗車服務</span>
+                                <span class="h5" data-zh="其他配件" data-en="Other Accessories">其他配件</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="驗車服務" src="img/device-2.png" />
+                                            <img alt="汽車配件" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="驗車準備及檢查服務" data-en="Vehicle Inspection Preparation &amp; Check">驗車準備及檢查服務</h3>
-                                                <p class="lead" data-zh="驗車前擔心不合格？我們提供全面驗車前檢查，找出潛在問題並即時修復，確保您順利通過驗車。" data-en="Worried about failing your inspection? We offer comprehensive pre-inspection checks to identify and fix issues, ensuring you pass with confidence.">
-                                                    驗車前擔心不合格？我們提供全面驗車前檢查，找出潛在問題並即時修復，確保您順利通過驗車。
+                                                <h3 data-zh="汽車配件及改裝" data-en="Auto Accessories &amp; Modifications">汽車配件及改裝</h3>
+                                                <p class="lead" data-zh="除音響外，我們亦備有各類實用及改裝配件，讓您的愛車更舒適、更個性化。" data-en="Beyond audio, we also carry a wide range of practical and styling accessories to make your car more comfortable and personalised.">
+                                                    除音響外，我們亦備有各類實用及改裝配件，讓您的愛車更舒適、更個性化。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：燈光系統、煞車性能、排放測試準備、車身外觀及安全裝置全面檢查。" data-en="Services include lighting system, brake performance, emissions preparation, bodywork, and full safety equipment check.">
-                                                    服務包括：燈光系統、煞車性能、排放測試準備、車身外觀及安全裝置全面檢查。
+                                                <p data-zh="產品包括：GPS導航、抬頭顯示器（HUD）、行車電腦、無線充電板、避震器、車燈升級及其他電子配件。" data-en="Products include GPS navigation, HUD displays, OBD systems, wireless charging pads, suspension upgrades, lighting upgrades, and other electronic accessories.">
+                                                    產品包括：GPS導航、抬頭顯示器（HUD）、行車電腦、無線充電板、避震器、車燈升級及其他電子配件。
                                                 </p>
                                             </div>
                                         </div>
@@ -338,44 +320,73 @@
                 </div>
             </section>
 
+            <!-- BRANDS -->
+            <section id="brands" class="text-center bg--secondary">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-lg-8">
+                            <h2 data-zh="主要品牌" data-en="Brands We Carry">主要品牌</h2>
+                            <p class="lead" data-zh="我們備有多款國際知名品牌，滿足不同預算和需求，歡迎親臨門市選購。" data-en="We carry a wide range of internationally recognised brands to suit different budgets and needs — visit us in store.">
+                                我們備有多款國際知名品牌，滿足不同預算和需求，歡迎親臨門市選購。
+                            </p>
+                            <div class="brand-strip">
+                                <span class="brand-tag">Pioneer</span>
+                                <span class="brand-tag">Sony</span>
+                                <span class="brand-tag">Kenwood</span>
+                                <span class="brand-tag">JVC</span>
+                                <span class="brand-tag">Alpine</span>
+                                <span class="brand-tag">JBL</span>
+                                <span class="brand-tag">Focal</span>
+                                <span class="brand-tag">Viofo</span>
+                                <span class="brand-tag">Blackvue</span>
+                                <span class="brand-tag">Garmin</span>
+                                <span class="brand-tag">Thinkware</span>
+                                <span class="brand-tag">Mio</span>
+                            </div>
+                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 品牌供應視乎庫存而定，詳情請致電查詢。" data-en="* Brand availability subject to stock. Please call for details.">* 品牌供應視乎庫存而定，詳情請致電查詢。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!-- WHY US -->
-            <section id="why-us" class="bg--secondary">
+            <section id="why-us">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="為何選擇中勝汽車服務" data-en="Why Choose Chung Shing Auto">為何選擇中勝汽車服務</h2>
-                            <p class="lead" data-zh="汽車維修需要您的信任，我們以技術、誠信和服務贏得每一位客戶的口碑。" data-en="Car repair requires your trust — we earn it through skill, integrity, and quality service every time.">
-                                汽車維修需要您的信任，我們以技術、誠信和服務贏得每一位客戶的口碑。
+                            <h2 data-zh="為何選擇890汽車音響配件" data-en="Why Choose 890 Car Stereo">為何選擇890汽車音響配件</h2>
+                            <p class="lead" data-zh="我們不只是賣貨，我們提供完整的配件選購及安裝解決方案。" data-en="We don't just sell products — we provide a complete accessories selection and installation solution.">
+                                我們不只是賣貨，我們提供完整的配件選購及安裝解決方案。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🔧 專業技術人員" data-en="🔧 Professional Technicians">🔧 專業技術人員</h5>
-                                <p data-zh="經驗豐富的技師，熟悉各款日系、歐系及本地車型，診斷準確，維修可靠。" data-en="Experienced mechanics familiar with Japanese, European, and local vehicle models — accurate diagnosis, reliable repairs.">經驗豐富的技師，熟悉各款日系、歐系及本地車型，診斷準確，維修可靠。</p>
+                                <h5 data-zh="🔧 專業師傅安裝" data-en="🔧 Professional Installation">🔧 專業師傅安裝</h5>
+                                <p data-zh="經驗豐富的技術人員親自安裝，確保安裝質量，保障愛車安全。" data-en="Experienced technicians handle every installation to ensure quality work and protect your vehicle.">經驗豐富的技術人員親自安裝，確保安裝質量，保障愛車安全。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💰 價格透明" data-en="💰 Transparent Pricing">💰 價格透明</h5>
-                                <p data-zh="維修前清楚報價，絕無隱藏收費，讓您完全放心。" data-en="We quote clearly before starting any work — no hidden charges, complete peace of mind.">維修前清楚報價，絕無隱藏收費，讓您完全放心。</p>
+                                <h5 data-zh="🎵 一站式音響配件" data-en="🎵 One-Stop Audio Shop">🎵 一站式音響配件</h5>
+                                <p data-zh="由主機到喇叭、低音炮、線材，所有音響配件一店齊備，無需東奔西跑。" data-en="From head units to speakers, subwoofers, and cables — everything you need in one shop.">由主機到喇叭、低音炮、線材，所有音響配件一店齊備，無需東奔西跑。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
-                                <p data-zh="私家車、SUV、七人車、電動車及商用車，各類車型均可處理。" data-en="Private cars, SUVs, MPVs, electric vehicles, and commercial vehicles — we handle them all.">私家車、SUV、七人車、電動車及商用車，各類車型均可處理。</p>
+                                <h5 data-zh="💰 價格合理透明" data-en="💰 Fair &amp; Transparent Pricing">💰 價格合理透明</h5>
+                                <p data-zh="貨品及安裝費用清晰透明，歡迎查詢報價，絕無隱藏收費。" data-en="Clear and transparent pricing for both products and installation. Enquire for a quote — no hidden charges.">貨品及安裝費用清晰透明，歡迎查詢報價，絕無隱藏收費。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="✅ 原廠零件選用" data-en="✅ Quality Parts Used">✅ 原廠零件選用</h5>
-                                <p data-zh="採用優質零件，確保維修後耐用可靠，保障行車安全。" data-en="We use quality parts to ensure lasting, reliable repairs and keep you safe on the road.">採用優質零件，確保維修後耐用可靠，保障行車安全。</p>
+                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
+                                <p data-zh="私家車、SUV、七人車、電動車均有豐富安裝經驗，歡迎查詢。" data-en="We have extensive experience fitting accessories in private cars, SUVs, MPVs, and EVs.">私家車、SUV、七人車、電動車均有豐富安裝經驗，歡迎查詢。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🕘 營業時間方便" data-en="🕘 Convenient Hours">🕘 營業時間方便</h5>
-                                <p data-zh="每日上午9時至下午6時營業，歡迎提前致電預約，減少等候時間。" data-en="Open daily 9am–6pm. Call ahead to book an appointment and minimise waiting time.">每日上午9時至下午6時營業，歡迎提前致電預約，減少等候時間。</p>
+                                <h5 data-zh="🌟 多款品牌齊備" data-en="🌟 Wide Brand Selection">🌟 多款品牌齊備</h5>
+                                <p data-zh="備有多款國際品牌，由入門至高端，師傅按需求為您推薦最合適的配搭。" data-en="Wide selection of international brands from entry-level to premium — our team recommends the best match for your needs.">備有多款國際品牌，由入門至高端，師傅按需求為您推薦最合適的配搭。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="📍 荃灣區方便易達" data-en="📍 Conveniently Located">📍 荃灣區方便易達</h5>
-                                <p data-zh="店舖位於荃灣TCL Tower，鄰近荃灣港鐵站，交通方便，泊車易達。" data-en="Located at TCL Tower, Tsuen Wan, near Tsuen Wan MTR Station — easy access and parking.">店舖位於荃灣TCL Tower，鄰近荃灣港鐵站，交通方便，泊車易達。</p>
+                                <h5 data-zh="📍 荃灣方便易達" data-en="📍 Conveniently Located">📍 荃灣方便易達</h5>
+                                <p data-zh="店舖位於荃灣鄉和街30號，鄰近荃灣港鐵站，泊車方便。" data-en="Located at 30 Heung Wo Street, Tsuen Wan, near Tsuen Wan MTR Station with easy parking.">店舖位於荃灣鄉和街30號，鄰近荃灣港鐵站，泊車方便。</p>
                             </div>
                         </div>
                     </div>
@@ -383,16 +394,16 @@
             </section>
 
             <!-- ABOUT -->
-            <section id="about" class="text-center">
+            <section id="about" class="text-center bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="關於中勝汽車服務" data-en="About Chung Shing Auto">關於中勝汽車服務</h2>
-                            <p class="lead" data-zh="中勝汽車服務是荃灣區信譽卓著的專業汽車維修商，多年來為區內私家車主及商業車隊提供全面可靠的汽車維修及保養服務。" data-en="Chung Shing Auto is a well-regarded professional auto repair provider in Tsuen Wan, serving private car owners and commercial fleets in the district for many years with comprehensive and reliable maintenance services.">
-                                中勝汽車服務是荃灣區信譽卓著的專業汽車維修商，多年來為區內私家車主及商業車隊提供全面可靠的汽車維修及保養服務。
+                            <h2 data-zh="關於890汽車音響配件" data-en="About 890 Car Stereo &amp; Auto Accessories">關於890汽車音響配件</h2>
+                            <p class="lead" data-zh="890汽車音響配件是荃灣區深受車主信賴的汽車音響及配件專門店，多年來為本地車主提供優質的產品選購及專業安裝服務。" data-en="890 Car Stereo &amp; Auto Accessories is a trusted car audio and accessories specialist in Tsuen Wan, providing quality products and professional installation to local car owners for many years.">
+                                890汽車音響配件是荃灣區深受車主信賴的汽車音響及配件專門店，多年來為本地車主提供優質的產品選購及專業安裝服務。
                             </p>
-                            <p data-zh="我們深明車主最重視的是安全、誠信與物超所值。因此，中勝汽車服務承諾以專業技術、透明定價及優質服務，讓每一位客戶都能安心將愛車交託給我們。" data-en="We know that car owners value safety, integrity, and value for money above all. That's why Chung Shing Auto commits to professional workmanship, transparent pricing, and quality service — so you can hand over your vehicle with complete confidence.">
-                                我們深明車主最重視的是安全、誠信與物超所值。因此，中勝汽車服務承諾以專業技術、透明定價及優質服務，讓每一位客戶都能安心將愛車交託給我們。
+                            <p data-zh="我們相信每位車主都希望讓愛車發揮最佳狀態。無論是提升音響享受、加強行車安全，還是個性化改裝，890的專業團隊都能為您提供最佳建議及安裝服務。" data-en="We believe every car owner wants to get the best out of their vehicle. Whether upgrading audio, enhancing safety, or personalising your ride, our expert team at 890 is here to advise and install.">
+                                我們相信每位車主都希望讓愛車發揮最佳狀態。無論是提升音響享受、加強行車安全，還是個性化改裝，890的專業團隊都能為您提供最佳建議及安裝服務。
                             </p>
                         </div>
                     </div>
@@ -400,7 +411,7 @@
             </section>
 
             <!-- TESTIMONIALS -->
-            <section id="testimonials" class="bg--secondary">
+            <section id="testimonials">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
@@ -418,9 +429,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「係荃灣做咗幾年車，中勝係我最信任嘅車廠。每次保養都解釋清楚，收費合理，技術又好，強烈推薦！」" data-en="&ldquo;Been using garages in Tsuen Wan for years — Chung Shing is the one I trust most. They always explain clearly, charge fairly, and do great work. Highly recommended!&rdquo;">「係荃灣做咗幾年車，中勝係我最信任嘅車廠。每次保養都解釋清楚，收費合理，技術又好，強烈推薦！」</span>
-                                                <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
-                                                <span data-zh="私家車車主" data-en="Private Car Owner">私家車車主</span>
+                                                <span class="h3" data-zh="「喺890換咗成套Pioneer音響系統，師傅安裝好認真，聲音效果真係唔同晒，值回票價！強力推介！」" data-en="&ldquo;Had a full Pioneer audio system installed at 890. The technician was very thorough and the sound quality is completely transformed. Worth every dollar — highly recommended!&rdquo;">「喺890換咗成套Pioneer音響系統，師傅安裝好認真，聲音效果真係唔同晒，值回票價！強力推介！」</span>
+                                                <h5 data-zh="黃先生" data-en="Mr. Wong">黃先生</h5>
+                                                <span data-zh="Toyota Camry 車主" data-en="Toyota Camry Owner">Toyota Camry 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -430,9 +441,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「我地公司車隊由中勝負責保養，服務穩定，師傅有責任心，從來冇試過出問題，放心交畀佢哋！」" data-en="&ldquo;Chung Shing handles our company fleet — reliable service, responsible mechanics, never had a problem. We trust them completely!&rdquo;">「我地公司車隊由中勝負責保養，服務穩定，師傅有責任心，從來冇試過出問題，放心交畀佢哋！」</span>
-                                                <h5 data-zh="李老闆" data-en="Mr. Li">李老闆</h5>
-                                                <span data-zh="商業車隊負責人" data-en="Fleet Manager">商業車隊負責人</span>
+                                                <span class="h3" data-zh="「裝咗Blackvue前後記錄儀，師傅走線好整齊，完全唔影響車廂美觀。價錢合理，服務態度好好。」" data-en="&ldquo;Had a Blackvue front and rear dashcam fitted. The cable routing is super clean and doesn't affect the interior look at all. Reasonable price and great service.&rdquo;">「裝咗Blackvue前後記錄儀，師傅走線好整齊，完全唔影響車廂美觀。價錢合理，服務態度好好。」</span>
+                                                <h5 data-zh="林小姐" data-en="Ms. Lam">林小姐</h5>
+                                                <span data-zh="Honda HR-V 車主" data-en="Honda HR-V Owner">Honda HR-V 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -442,9 +453,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「驗車前去咗中勝做檢查，師傅好細心幫我搵出幾個小問題，修好之後順利過驗，好感激佢哋！」" data-en="&ldquo;Went to Chung Shing before my vehicle inspection — the mechanic carefully found a few small issues. After fixing them I passed easily. So grateful!&rdquo;">「驗車前去咗中勝做檢查，師傅好細心幫我搵出幾個小問題，修好之後順利過驗，好感激佢哋！」</span>
-                                                <h5 data-zh="張小姐" data-en="Ms. Cheung">張小姐</h5>
-                                                <span data-zh="SUV 車主" data-en="SUV Owner">SUV 車主</span>
+                                                <span class="h3" data-zh="「幫我新車裝咗倒後鏡頭同HUD，師傅解釋清楚，安裝效果靚。係荃灣搵音響配件首選！」" data-en="&ldquo;Had a reversing camera and HUD fitted on my new car. The technician explained everything clearly and the result looks great. Top choice for audio accessories in Tsuen Wan!&rdquo;">「幫我新車裝咗倒後鏡頭同HUD，師傅解釋清楚，安裝效果靚。係荃灣搵音響配件首選！」</span>
+                                                <h5 data-zh="鄭先生" data-en="Mr. Cheng">鄭先生</h5>
+                                                <span data-zh="Tesla Model 3 車主" data-en="Tesla Model 3 Owner">Tesla Model 3 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -456,18 +467,17 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#1a252f,#2c3e50,#17202a,#1a252f'>
+            <section class="text-center imagebg" data-gradient-bg='#1a3a5c,#1e5598,#0e3d75,#132f55'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-zh="愛車需要保養維修？立即致電預約！" data-en="Need maintenance or repairs? Call to book today!">愛車需要保養維修？立即致電預約！</h2>
-                                <a href="tel:+85224394791" class="btn btn--primary type--uppercase"
-                                    style="background-color:#f39c12; border-color:#f39c12;">
-                                    <span class="btn__text" data-zh="📞 立即致電 2439 4791" data-en="📞 Call Now 2439 4791">📞 立即致電 2439 4791</span>
+                                <h2 data-zh="想升級愛車？立即查詢！" data-en="Ready to upgrade your car? Enquire now!">想升級愛車？立即查詢！</h2>
+                                <a href="tel:+85224987191" class="btn btn--primary type--uppercase">
+                                    <span class="btn__text" data-zh="📞 立即致電 2498 7191" data-en="📞 Call Now 2498 7191">📞 立即致電 2498 7191</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-zh="荃灣專業汽車維修 · 每日9時至6時 · 技術可靠 · 價格透明" data-en="Professional auto repair Tsuen Wan · Daily 9am–6pm · Reliable workmanship · Transparent pricing">荃灣專業汽車維修 · 每日9時至6時 · 技術可靠 · 價格透明</span>
+                                    <span data-zh="歡迎親臨門市選購 · 專業師傅即場安裝" data-en="Visit us in store · Professional on-site installation">歡迎親臨門市選購 · 專業師傅即場安裝</span>
                                 </p>
                             </div>
                         </div>
@@ -481,8 +491,8 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
                             <h2 data-zh="聯絡我們 / 店舖位置" data-en="Contact Us / Shop Location">聯絡我們 / 店舖位置</h2>
-                            <p class="lead" data-zh="歡迎親臨本店，或致電查詢及預約。" data-en="Visit our shop, or call us for enquiries and bookings." style="margin-bottom:24px;">
-                                歡迎親臨本店，或致電查詢及預約。
+                            <p class="lead" data-zh="歡迎親臨本店，或致電查詢產品及安裝服務。" data-en="Visit our shop or call us for product and installation enquiries." style="margin-bottom:24px;">
+                                歡迎親臨本店，或致電查詢產品及安裝服務。
                             </p>
                         </div>
                     </div>
@@ -491,20 +501,22 @@
                             <div class="boxed boxed--border bg--white">
                                 <h5 data-zh="店舖地址" data-en="Shop Address">店舖地址</h5>
                                 <p>
-                                    荃灣 TCL Tower<br/>
-                                    TCL Tower<br/>
+                                    荃灣鄉和街30號<br/>
+                                    30 Heung Wo Street<br/>
                                     Tsuen Wan, Hong Kong
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="營業時間" data-en="Opening Hours">營業時間</h5>
                                 <p>
-                                    <span data-zh="每日：上午9時 – 下午6時" data-en="Daily: 9:00am – 6:00pm">每日：上午9時 – 下午6時</span>
+                                    <span data-zh="星期三：" data-en="Wednesday: ">星期三：</span>
+                                    <span data-zh="上午12時–8時，上午11:30–午夜12時" data-en="12:00am–8:00am, 11:30am–12:00am">上午12時–8時，上午11:30–午夜12時</span><br/>
+                                    <span data-zh="星期四至二：" data-en="Thu–Tue: ">星期四至二：</span>
+                                    <span data-zh="上午11:30–午夜12時" data-en="11:30am–12:00am">上午11:30–午夜12時</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="聯絡電話" data-en="Contact Number">聯絡電話</h5>
+                                <h5 data-zh="電話" data-en="Phone">電話</h5>
                                 <p>
-                                    <a href="tel:+85224394791" style="font-size:1.2em; font-weight:700; color:#f39c12;">2439 4791</a><br/>
-                                    <span class="type--fine-print" data-zh="營業時間內均可致電" data-en="Call during opening hours">營業時間內均可致電</span>
+                                    <a href="tel:+85224987191" style="font-weight:700;">2498 7191</a>
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="交通" data-en="Getting Here">交通</h5>
@@ -518,7 +530,7 @@
                                 <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.879966158398!2d114.0923732871582!3d22.374849600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8f1ceeb4797%3A0xfa43e609ac0c8e1a!2z5Lit5Yud5rG96LuK5pyN5YuZ!5e1!3m2!1sen!2shk!4v1775332445278!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.879966158398!2d114.0923732871582!3d22.374849600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8efad44c1ab%3A0x71151e94f96230d2!2s890%20Car%20Stereo%20%26%20Auto%20Accessories!5e1!3m2!1sen!2shk!4v1775332548909!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -539,7 +551,7 @@
                         <div class="col-md-7">
                             <ul class="list-inline">
                                 <li><a href="#services"><span class="h6 type--uppercase" data-zh="服務" data-en="Services">服務</span></a></li>
-                                <li><a href="#why-us"><span class="h6 type--uppercase" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</span></a></li>
+                                <li><a href="#brands"><span class="h6 type--uppercase" data-zh="品牌" data-en="Brands">品牌</span></a></li>
                                 <li><a href="#about"><span class="h6 type--uppercase" data-zh="關於" data-en="About">關於</span></a></li>
                                 <li><a href="#contact"><span class="h6 type--uppercase" data-zh="聯絡" data-en="Contact">聯絡</span></a></li>
                             </ul>
@@ -553,10 +565,10 @@
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> 中勝汽車服務. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 890汽車音響配件 Car Stereo &amp; Auto Accessories. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85224394791">2439 4791</a>
+                            <a class="type--fine-print" href="tel:+85224987191">2498 7191</a>
                         </div>
                     </div>
                 </div>
