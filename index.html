@@ -2,9 +2,9 @@
 <html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>平記汽車零件冷氣公司</title>
+        <title>速道汽車維修站 Speed Way Tuning Factory | 荃灣汽車改裝調校專家</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="平記汽車零件冷氣公司 — 荃灣專業汽車零件及冷氣維修服務。">
+        <meta name="description" content="速道汽車維修站 Speed Way Tuning Factory — 荃灣專業汽車改裝、引擎調校、性能提升及維修服務。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,8 +34,23 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
+            /* Top info banner */
+            .emergency-bar {
+                background: #111111;
+                color: #fff;
+                text-align: center;
+                padding: 10px 0;
+                font-size: 1em;
+                font-weight: 600;
+                letter-spacing: 0.03em;
+            }
+            .emergency-bar a {
+                color: #e63946;
+                text-decoration: underline;
+            }
+            /* Service cards */
             .service-card {
-                border-left: 4px solid #27ae60;
+                border-left: 4px solid #e63946;
                 padding-left: 16px;
                 margin-bottom: 24px;
                 text-align: left;
@@ -54,27 +69,16 @@
                 justify-content: center;
                 gap: 40px;
             }
-            .brand-strip {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 12px;
-                margin-top: 24px;
-            }
-            .brand-tag {
-                background: #f0f4f8;
-                border: 1px solid #dde3ea;
-                border-radius: 4px;
-                padding: 8px 18px;
-                font-size: 0.85em;
-                font-weight: 600;
-                color: #444;
-                letter-spacing: 0.03em;
-            }
         </style>
     </head>
     <body class=" ">
         <a id="start"></a>
+
+        <!-- TOP INFO BAR -->
+        <div class="emergency-bar">
+            <span data-zh="🏎️ 荃灣汽車改裝調校專家：" data-en="🏎️ Tsuen Wan Car Tuning &amp; Performance Specialists: ">🏎️ 荃灣汽車改裝調校專家：</span>
+            <a href="tel:+85237051462">3705 1462</a>
+        </div>
 
         <div class="nav-container">
             <div class="bar bar--sm visible-xs">
@@ -82,9 +86,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="平記汽車零件冷氣公司" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="平記汽車零件冷氣公司" src="img/logo-light.png" />
-                                <span class="firm-name" data-zh="平記汽車零件冷氣" data-en="Ping Kee Auto Parts">平記汽車零件冷氣</span>
+                                <img class="logo logo-dark" alt="速道汽車維修站" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="速道汽車維修站" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="速道汽車維修站" data-en="Speed Way Tuning">速道汽車維修站</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -102,9 +106,9 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="平記汽車零件冷氣公司" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="平記汽車零件冷氣公司" src="img/logo-light.png" />
-                                    <span class="firm-name" data-zh="平記汽車零件冷氣" data-en="Ping Kee Auto Parts">平記汽車零件冷氣</span>
+                                    <img class="logo logo-dark" alt="速道汽車維修站" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="速道汽車維修站" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="速道汽車維修站" data-en="Speed Way Tuning">速道汽車維修站</span>
                                 </a>
                             </div>
                         </div>
@@ -112,9 +116,9 @@
                             <div class="bar__module">
                                 <ul class="menu-horizontal text-left">
                                     <li><a href="#services" data-zh="服務項目" data-en="Services">服務項目</a></li>
-                                    <li><a href="#parts" data-zh="零件品牌" data-en="Parts Brands">零件品牌</a></li>
                                     <li><a href="#why-us" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</a></li>
                                     <li><a href="#testimonials" data-zh="客戶見證" data-en="Reviews">客戶見證</a></li>
+                                    <li><a href="#about" data-zh="關於我們" data-en="About">關於我們</a></li>
                                     <li><a href="#contact" data-zh="聯絡我們" data-en="Contact">聯絡我們</a></li>
                                 </ul>
                             </div>
@@ -122,9 +126,10 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85260960893"
-                                    class="btn btn--sm btn--primary type--uppercase">
-                                    <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Us">📞 立即致電</span>
+                                <a href="tel:+85237051462"
+                                    class="btn btn--sm btn--primary type--uppercase"
+                                    style="background-color:#e63946; border-color:#e63946;">
+                                    <span class="btn__text" data-zh="🏎️ 立即致電" data-en="🏎️ Call Now">🏎️ 立即致電</span>
                                 </a>
                             </div>
                         </div>
@@ -141,12 +146,14 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-zh="汽車零件 · 冷氣維修 · 專業可靠" data-en="Auto Parts · AC Repair · Professional &amp; Reliable">汽車零件 · 冷氣維修 · 專業可靠</h1>
-                                <p class="lead" data-zh="平記汽車零件冷氣公司，荃灣區專業汽車零件供應及冷氣維修服務。多年行業經驗，零件齊全，師傅技術精湛，價格公道。" data-en="Ping Kee Auto Parts &amp; Air-Con — professional auto parts supply and car AC repair services in Tsuen Wan. Years of experience, comprehensive parts stock, skilled technicians, and fair pricing.">
-                                    平記汽車零件冷氣公司，荃灣區專業汽車零件供應及冷氣維修服務。多年行業經驗，零件齊全，師傅技術精湛，價格公道。
+                                <h1 data-zh="汽車改裝 · 引擎調校 · 性能提升" data-en="Car Modification · Engine Tuning · Performance Upgrades">汽車改裝 · 引擎調校 · 性能提升</h1>
+                                <p class="lead" data-zh="速道汽車維修站是荃灣區專業汽車改裝及調校中心，提供引擎性能調校、外觀改裝、底盤升級及全面維修服務。讓您的愛車發揮真正潛力。" data-en="Speed Way Tuning Factory is Tsuen Wan's specialist car modification and tuning centre, offering engine performance tuning, visual modifications, suspension upgrades, and comprehensive servicing. Unlock your car's true potential.">
+                                    速道汽車維修站是荃灣區專業汽車改裝及調校中心，提供引擎性能調校、外觀改裝、底盤升級及全面維修服務。讓您的愛車發揮真正潛力。
                                 </p>
-                                <a href="tel:+85260960893" class="btn btn--primary type--uppercase">
-                                    <span class="btn__text" data-zh="📞 立即致電查詢" data-en="📞 Call Us Now">📞 立即致電查詢</span>
+                                <a href="tel:+85237051462"
+                                    class="btn btn--primary type--uppercase"
+                                    style="background-color:#e63946; border-color:#e63946;">
+                                    <span class="btn__text" data-zh="🏎️ 立即致電查詢" data-en="🏎️ Call Us Now">🏎️ 立即致電查詢</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-zh="或" data-en="or">或</span>
@@ -155,7 +162,7 @@
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="平記汽車零件冷氣公司" src="img/device-3.png" />
+                            <img alt="速道汽車維修站 Speed Way Tuning Factory" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -167,9 +174,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-zh="荃灣區專業汽車零件供應商 · 冷氣維修專家 · 多年行業經驗 · 零件齊全 · 價格公道"
-                                data-en="Professional auto parts supplier in Tsuen Wan · Car AC repair specialists · Years of industry experience · Comprehensive stock · Fair pricing">
-                                荃灣區專業汽車零件供應商 · 冷氣維修專家 · 多年行業經驗 · 零件齊全 · 價格公道
+                                data-zh="引擎調校 · 渦輪改裝 · 底盤升級 · 外觀改裝 · ECU Remapping · 全面維修 · 荃灣柴灣角街"
+                                data-en="Engine Tuning · Turbo Modification · Suspension Upgrade · Visual Mods · ECU Remapping · Full Servicing · Chai Wan Kok St, Tsuen Wan">
+                                引擎調校 · 渦輪改裝 · 底盤升級 · 外觀改裝 · ECU Remapping · 全面維修 · 荃灣柴灣角街
                             </span>
                         </div>
                     </div>
@@ -181,9 +188,9 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="數字見真章" data-en="Numbers That Speak for Themselves">數字見真章</h2>
-                            <p class="lead" data-zh="多年行業經驗，零件齊全，技術精湛，是荃灣區車主的首選汽車零件及冷氣維修服務商。" data-en="Years of experience, comprehensive parts stock, and skilled technicians — the go-to auto parts and AC repair provider for Tsuen Wan car owners.">
-                                多年行業經驗，零件齊全，技術精湛，是荃灣區車主的首選汽車零件及冷氣維修服務商。
+                            <h2 data-zh="數字見真章" data-en="Numbers that speak for themselves">數字見真章</h2>
+                            <p class="lead" data-zh="多年改裝調校經驗，技術深厚，是荃灣區車迷信賴的性能改裝夥伴。" data-en="Years of tuning and modification experience — Tsuen Wan car enthusiasts' most trusted performance specialist.">
+                                多年改裝調校經驗，技術深厚，是荃灣區車迷信賴的性能改裝夥伴。
                             </p>
                         </div>
                     </div>
@@ -191,29 +198,29 @@
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">多年</h2>
-                                <h5 data-zh="行業經驗" data-en="Industry Experience">行業經驗</h5>
-                                <p data-zh="深耕荃灣汽車零件及冷氣維修行業多年，口碑有目共睹。" data-en="Years of experience in Tsuen Wan's auto parts and AC repair industry with a strong reputation.">深耕荃灣汽車零件及冷氣維修行業多年，口碑有目共睹。</p>
+                                <h5 data-zh="改裝調校經驗" data-en="Years of Tuning Experience">改裝調校經驗</h5>
+                                <p data-zh="深厚的改裝根基，熟悉各款車型的性能調校潛力。" data-en="Deep tuning expertise with a thorough understanding of performance potential across all vehicle platforms.">深厚的改裝根基，熟悉各款車型的性能調校潛力。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">齊全</h2>
-                                <h5 data-zh="零件庫存" data-en="Parts Stock">零件庫存</h5>
-                                <p data-zh="各類汽車零件庫存充足，多款車型均有現貨，快速配對。" data-en="Comprehensive stock of auto parts for many vehicle makes and models — fast matching.">各類汽車零件庫存充足，多款車型均有現貨，快速配對。</p>
+                                <h2 class="color--primary">1000+</h2>
+                                <h5 data-zh="改裝項目" data-en="Modification Projects">改裝項目</h5>
+                                <p data-zh="完成過大量各類改裝項目，由輕度升級到全車改裝均有豐富經驗。" data-en="Completed a wide range of projects from light upgrades to full builds — experience that shows.">完成過大量各類改裝項目，由輕度升級到全車改裝均有豐富經驗。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">❄️</h2>
-                                <h5 data-zh="冷氣維修專家" data-en="AC Repair Specialists">冷氣維修專家</h5>
-                                <p data-zh="專業冷氣師傅，診斷準確，維修技術精湛，確保冷氣運作正常。" data-en="Professional AC technicians with accurate diagnosis and expert repair skills to keep your AC running perfectly.">專業冷氣師傅，診斷準確，維修技術精湛，確保冷氣運作正常。</p>
+                                <h2 class="color--primary">ECU</h2>
+                                <h5 data-zh="Remapping 專業" data-en="Remapping Specialists">Remapping 專業</h5>
+                                <p data-zh="專業 ECU 重新編程，解放引擎潛力，提升馬力及扭力輸出。" data-en="Professional ECU remapping to unleash engine potential and maximise power and torque output.">專業 ECU 重新編程，解放引擎潛力，提升馬力及扭力輸出。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">公道</h2>
-                                <h5 data-zh="收費透明合理" data-en="Fair &amp; Transparent">收費透明合理</h5>
-                                <p data-zh="維修前清楚報價，絕無隱藏收費，讓您安心放心。" data-en="Clear quotes before any work begins — no hidden charges, full peace of mind.">維修前清楚報價，絕無隱藏收費，讓您安心放心。</p>
+                                <h2 class="color--primary">全面</h2>
+                                <h5 data-zh="改裝維修一站式" data-en="One-Stop Tuning &amp; Repair">改裝維修一站式</h5>
+                                <p data-zh="改裝、調校、日常維修保養一站式處理，無需多跑車廠。" data-en="Tuning, modification, and routine servicing all under one roof — no need to visit multiple workshops.">改裝、調校、日常維修保養一站式處理，無需多跑車廠。</p>
                             </div>
                         </div>
                     </div>
@@ -226,8 +233,8 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
                             <h2 data-zh="我們的服務" data-en="Our Services">我們的服務</h2>
-                            <p class="lead" data-zh="由汽車零件供應到冷氣維修，平記一站式為您的愛車提供全面服務。" data-en="From auto parts supply to air-conditioning repair, Ping Kee provides comprehensive one-stop services for your vehicle.">
-                                由汽車零件供應到冷氣維修，平記一站式為您的愛車提供全面服務。
+                            <p class="lead" data-zh="無論您想提升性能、改變外觀，還是日常維修保養，速道汽車維修站均能為您的愛車提供專業服務。" data-en="Whether you want more performance, a new look, or everyday maintenance — Speed Way Tuning Factory has the expertise to deliver.">
+                                無論您想提升性能、改變外觀，還是日常維修保養，速道汽車維修站均能為您的愛車提供專業服務。
                             </p>
                         </div>
                     </div>
@@ -236,51 +243,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Wrench"></i>
-                                <span class="h5" data-zh="汽車零件" data-en="Auto Parts">汽車零件</span>
+                                <i class="icon icon--sm block icon-Car"></i>
+                                <span class="h5" data-zh="引擎調校" data-en="Engine Tuning">引擎調校</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="汽車零件" src="img/device-6.png" />
+                                            <img alt="引擎調校服務" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="汽車零件供應" data-en="Auto Parts Supply">汽車零件供應</h3>
-                                                <p class="lead" data-zh="備有大量各類汽車零件，適合多款日系、歐系及國產車型，原廠及副廠零件均有提供，快速配對，節省時間。" data-en="Large stock of auto parts for Japanese, European, and domestic vehicles. Both OEM and aftermarket parts available — fast matching to save you time.">
-                                                    備有大量各類汽車零件，適合多款日系、歐系及國產車型，原廠及副廠零件均有提供，快速配對，節省時間。
+                                                <h3 data-zh="專業引擎性能調校" data-en="Professional Engine Performance Tuning">專業引擎性能調校</h3>
+                                                <p class="lead" data-zh="引擎調校是提升車輛性能最直接的方法。我們的技師以豐富經驗及專業設備，為您的愛車進行精準調校，顯著提升馬力、扭力及油門反應。" data-en="Engine tuning is the most direct way to elevate your vehicle's performance. Our technicians use professional equipment and years of experience to deliver precise tuning — significantly boosting power, torque, and throttle response.">
+                                                    引擎調校是提升車輛性能最直接的方法。我們的技師以豐富經驗及專業設備，為您的愛車進行精準調校，顯著提升馬力、扭力及油門反應。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="零件類別包括：煞車系統、懸掛系統、引擎配件、電子零件、傳動系統、車身配件及其他耗材。" data-en="Parts categories include: braking systems, suspension, engine components, electronic parts, drivetrain, body parts, and consumables.">
-                                                    零件類別包括：煞車系統、懸掛系統、引擎配件、電子零件、傳動系統、車身配件及其他耗材。
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Air-Balloon"></i>
-                                <span class="h5" data-zh="冷氣維修" data-en="AC Repair">冷氣維修</span>
-                            </div>
-                            <div class="tab__content">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-md-7">
-                                            <img alt="冷氣維修" src="img/device-2.png" />
-                                        </div>
-                                        <div class="col-md-5 col-lg-4">
-                                            <div class="mt--1">
-                                                <h3 data-zh="汽車冷氣維修" data-en="Car Air-Conditioning Repair">汽車冷氣維修</h3>
-                                                <p class="lead" data-zh="香港天氣炎熱，汽車冷氣至關重要。我們的冷氣師傅經驗豐富，快速診斷問題，提供準確維修方案，讓您的冷氣恢復最佳狀態。" data-en="In Hong Kong's hot climate, car AC is essential. Our experienced AC technicians diagnose problems quickly and provide accurate repair solutions to restore your AC to peak condition.">
-                                                    香港天氣炎熱，汽車冷氣至關重要。我們的冷氣師傅經驗豐富，快速診斷問題，提供準確維修方案，讓您的冷氣恢復最佳狀態。
-                                                </p>
-                                                <hr class="short" />
-                                                <p data-zh="服務包括：冷氣氣體補充（雪種）、壓縮機維修更換、冷氣管路檢查、濾網清洗更換、冷氣系統診斷及保養。" data-en="Services include: refrigerant recharge, compressor repair and replacement, AC line inspection, filter cleaning and replacement, AC system diagnostics and maintenance.">
-                                                    服務包括：冷氣氣體補充（雪種）、壓縮機維修更換、冷氣管路檢查、濾網清洗更換、冷氣系統診斷及保養。
+                                                <p data-zh="服務包括：ECU Remapping、渦輪升級、進氣及排氣系統改裝、引擎內部升級。" data-en="Services include ECU remapping, turbo upgrades, intake and exhaust system modification, and engine internals upgrades.">
+                                                    服務包括：ECU Remapping、渦輪升級、進氣及排氣系統改裝、引擎內部升級。
                                                 </p>
                                             </div>
                                         </div>
@@ -291,23 +271,50 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Target-Market"></i>
-                                <span class="h5" data-zh="一般維修保養" data-en="General Servicing">一般維修保養</span>
+                                <span class="h5" data-zh="底盤及外觀改裝" data-en="Chassis &amp; Visual Mods">底盤及外觀改裝</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="一般維修保養" src="img/device-2.png" />
+                                            <img alt="底盤及外觀改裝" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="一般汽車維修保養" data-en="General Car Maintenance &amp; Repair">一般汽車維修保養</h3>
-                                                <p class="lead" data-zh="除零件供應及冷氣維修外，我們亦提供各類一般汽車維修保養服務，讓您的愛車保持最佳狀態。" data-en="Beyond parts supply and AC repair, we also offer a range of general car maintenance and repair services to keep your vehicle in top condition.">
-                                                    除零件供應及冷氣維修外，我們亦提供各類一般汽車維修保養服務，讓您的愛車保持最佳狀態。
+                                                <h3 data-zh="底盤升級及外觀改裝" data-en="Suspension Upgrades &amp; Visual Modifications">底盤升級及外觀改裝</h3>
+                                                <p class="lead" data-zh="底盤升級讓您的座駕操控更精準靈動，外觀改裝令愛車更具個性。我們提供一系列升級方案，讓您的車在賽道或街道上都獨一無二。" data-en="Suspension upgrades sharpen handling and feel, while visual modifications give your car a distinct character. We offer a full range of upgrades to make your car stand out on track or street.">
+                                                    底盤升級讓您的座駕操控更精準靈動，外觀改裝令愛車更具個性。我們提供一系列升級方案，讓您的車在賽道或街道上都獨一無二。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：換機油、煞車系統檢查及更換、電池更換、燈泡更換、皮帶更換及其他一般保養項目。" data-en="Services include: oil change, brake system inspection and replacement, battery replacement, bulb replacement, belt replacement, and other general maintenance.">
-                                                    服務包括：換機油、煞車系統檢查及更換、電池更換、燈泡更換、皮帶更換及其他一般保養項目。
+                                                <p data-zh="服務包括：避震升級、防傾桿、煞車系統升級、前後唇、尾翼、輪圈及闊體改裝。" data-en="Services include suspension upgrades, anti-roll bars, brake system upgrades, front/rear lips, spoilers, wheels, and wide-body kits.">
+                                                    服務包括：避震升級、防傾桿、煞車系統升級、前後唇、尾翼、輪圈及闊體改裝。
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="tab__title text-center">
+                                <i class="icon icon--sm block icon-Wrench"></i>
+                                <span class="h5" data-zh="維修及保養" data-en="Repair &amp; Servicing">維修及保養</span>
+                            </div>
+                            <div class="tab__content">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-7">
+                                            <img alt="維修及保養" src="img/device-2.png" />
+                                        </div>
+                                        <div class="col-md-5 col-lg-4">
+                                            <div class="mt--1">
+                                                <h3 data-zh="全面汽車維修及日常保養" data-en="Comprehensive Repair &amp; Routine Servicing">全面汽車維修及日常保養</h3>
+                                                <p class="lead" data-zh="改裝車同樣需要專業保養。我們了解改裝車的特殊需求，提供針對改裝車型的維修及保養服務，確保性能提升的同時車輛可靠耐用。" data-en="Modified cars need specialist servicing too. We understand the specific requirements of tuned vehicles and provide maintenance that keeps your build performing reliably for the long haul.">
+                                                    改裝車同樣需要專業保養。我們了解改裝車的特殊需求，提供針對改裝車型的維修及保養服務，確保性能提升的同時車輛可靠耐用。
+                                                </p>
+                                                <hr class="short" />
+                                                <p data-zh="服務包括：引擎維修、電腦診斷、換油保養、煞車系統、冷氣維修及全車安全檢查。" data-en="Services include engine repair, computer diagnostics, oil servicing, brake system, air conditioning, and full safety inspection.">
+                                                    服務包括：引擎維修、電腦診斷、換油保養、煞車系統、冷氣維修及全車安全檢查。
                                                 </p>
                                             </div>
                                         </div>
@@ -319,87 +326,44 @@
                 </div>
             </section>
 
-            <!-- PARTS BRANDS -->
-            <section id="parts" class="text-center bg--secondary">
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="零件品牌及適用車型" data-en="Parts Brands &amp; Compatible Vehicles">零件品牌及適用車型</h2>
-                            <p class="lead" data-zh="我們備有多款國際知名零件品牌，適用車型廣泛，歡迎查詢是否有您所需的零件。" data-en="We stock a wide range of internationally recognised parts brands compatible with many vehicle makes — enquire for availability.">
-                                我們備有多款國際知名零件品牌，適用車型廣泛，歡迎查詢是否有您所需的零件。
-                            </p>
-                            <h5 style="margin-top:24px;" data-zh="零件品牌" data-en="Parts Brands">零件品牌</h5>
-                            <div class="brand-strip">
-                                <span class="brand-tag">Bosch</span>
-                                <span class="brand-tag">Denso</span>
-                                <span class="brand-tag">NGK</span>
-                                <span class="brand-tag">Brembo</span>
-                                <span class="brand-tag">Monroe</span>
-                                <span class="brand-tag">Gates</span>
-                                <span class="brand-tag">Mann Filter</span>
-                                <span class="brand-tag">Mahle</span>
-                                <span class="brand-tag">Delphi</span>
-                                <span class="brand-tag">Valeo</span>
-                            </div>
-                            <h5 style="margin-top:32px;" data-zh="適用車型（部分）" data-en="Compatible Vehicles (Partial)">適用車型（部分）</h5>
-                            <div class="brand-strip">
-                                <span class="brand-tag">Toyota</span>
-                                <span class="brand-tag">Honda</span>
-                                <span class="brand-tag">Nissan</span>
-                                <span class="brand-tag">Mazda</span>
-                                <span class="brand-tag">Mitsubishi</span>
-                                <span class="brand-tag">Subaru</span>
-                                <span class="brand-tag">BMW</span>
-                                <span class="brand-tag">Mercedes-Benz</span>
-                                <span class="brand-tag">Volkswagen</span>
-                                <span class="brand-tag">Audi</span>
-                                <span class="brand-tag">Ford</span>
-                                <span class="brand-tag">Hyundai</span>
-                            </div>
-                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 零件供應視乎庫存而定，詳情請致電查詢。" data-en="* Parts availability subject to stock. Please call for details.">* 零件供應視乎庫存而定，詳情請致電查詢。</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <!-- WHY US -->
-            <section id="why-us">
+            <section id="why-us" class="bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="為何選擇平記" data-en="Why Choose Ping Kee">為何選擇平記</h2>
-                            <p class="lead" data-zh="我們不只是賣零件，我們提供完整的汽車零件及冷氣維修解決方案。" data-en="We don't just sell parts — we provide complete auto parts and AC repair solutions.">
-                                我們不只是賣零件，我們提供完整的汽車零件及冷氣維修解決方案。
+                            <h2 data-zh="為何選擇速道汽車維修站" data-en="Why Choose Speed Way Tuning Factory">為何選擇速道汽車維修站</h2>
+                            <p class="lead" data-zh="改裝調校講求技術與經驗，您的愛車值得交給真正懂車的人。" data-en="Tuning and modification demand real skill and experience — your car deserves someone who truly understands it.">
+                                改裝調校講求技術與經驗，您的愛車值得交給真正懂車的人。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🔧 原廠及副廠零件齊備" data-en="🔧 OEM &amp; Aftermarket Parts">🔧 原廠及副廠零件齊備</h5>
-                                <p data-zh="同時提供原廠（OEM）及優質副廠零件，按您的需求及預算靈活選擇。" data-en="We offer both OEM and quality aftermarket parts — flexible choice to suit your needs and budget.">同時提供原廠（OEM）及優質副廠零件，按您的需求及預算靈活選擇。</p>
+                                <h5 data-zh="🏎️ 改裝調校專門技術" data-en="🏎️ Specialist Tuning Expertise">🏎️ 改裝調校專門技術</h5>
+                                <p data-zh="多年專注性能改裝，深入了解引擎調校、底盤設定及各類改裝零件的特性，提供真正有效的升級方案。" data-en="Years of dedicated performance modification experience — deep knowledge of engine tuning, chassis setup, and aftermarket parts to deliver upgrades that truly make a difference.">多年專注性能改裝，深入了解引擎調校、底盤設定及各類改裝零件的特性，提供真正有效的升級方案。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="❄️ 冷氣維修專家" data-en="❄️ AC Repair Specialists">❄️ 冷氣維修專家</h5>
-                                <p data-zh="專業冷氣師傅，由診斷到維修一手包辦，確保冷氣系統正常運作。" data-en="Professional AC technicians handling everything from diagnosis to repair to keep your AC system running properly.">專業冷氣師傅，由診斷到維修一手包辦，確保冷氣系統正常運作。</p>
+                                <h5 data-zh="💻 專業 ECU 調校設備" data-en="💻 Professional ECU Tuning Equipment">💻 專業 ECU 調校設備</h5>
+                                <p data-zh="配備專業 ECU Remapping 及診斷設備，精確讀取及調整引擎參數，安全有效地釋放最大性能潛力。" data-en="Professional ECU remapping and diagnostic equipment to accurately read and adjust engine parameters — safely extracting maximum performance potential.">配備專業 ECU Remapping 及診斷設備，精確讀取及調整引擎參數，安全有效地釋放最大性能潛力。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💰 收費透明合理" data-en="💰 Transparent &amp; Fair Pricing">💰 收費透明合理</h5>
-                                <p data-zh="維修前清楚報價，零件及工時費用分開計算，絕無隱藏收費。" data-en="Clear quotes before any work, parts and labour itemised separately — no hidden charges.">維修前清楚報價，零件及工時費用分開計算，絕無隱藏收費。</p>
+                                <h5 data-zh="🔧 改裝維修一站式" data-en="🔧 One-Stop Tuning &amp; Repair">🔧 改裝維修一站式</h5>
+                                <p data-zh="改裝、調校及日常維修保養全部一站式處理，節省您的時間，讓愛車由同一班專業技師全程照料。" data-en="Modification, tuning, and routine servicing all handled in one place — saving your time with the same specialist team caring for your car throughout.">改裝、調校及日常維修保養全部一站式處理，節省您的時間，讓愛車由同一班專業技師全程照料。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🚗 多款車型適用" data-en="🚗 Wide Vehicle Compatibility">🚗 多款車型適用</h5>
-                                <p data-zh="日系、歐系、韓系及國產車均有零件供應，歡迎查詢。" data-en="Parts available for Japanese, European, Korean, and domestic vehicles — enquire for your model.">日系、歐系、韓系及國產車均有零件供應，歡迎查詢。</p>
+                                <h5 data-zh="🛒 優質改裝零件" data-en="🛒 Quality Aftermarket Parts">🛒 優質改裝零件</h5>
+                                <p data-zh="選用經驗證的優質改裝品牌零件，確保性能提升的同時維持可靠性，讓您改得放心、駕得安心。" data-en="We use proven quality aftermarket brands — ensuring performance gains don't come at the cost of reliability, so you can modify and drive with confidence.">選用經驗證的優質改裝品牌零件，確保性能提升的同時維持可靠性，讓您改得放心、駕得安心。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="⚡ 快速配對零件" data-en="⚡ Fast Parts Matching">⚡ 快速配對零件</h5>
-                                <p data-zh="豐富庫存加上專業知識，快速為您找到所需零件，減少等待時間。" data-en="Comprehensive stock combined with expert knowledge means fast parts matching and minimal waiting time.">豐富庫存加上專業知識，快速為您找到所需零件，減少等待時間。</p>
+                                <h5 data-zh="💰 價格透明" data-en="💰 Transparent Pricing">💰 價格透明</h5>
+                                <p data-zh="改裝前清楚報價，詳細說明升級方案及預期效果，絕無隱藏收費，讓您完全掌握每分消費。" data-en="Clear quotes before any modification, with detailed explanation of the upgrade plan and expected results — no hidden charges, full value transparency.">改裝前清楚報價，詳細說明升級方案及預期效果，絕無隱藏收費，讓您完全掌握每分消費。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="📍 荃灣方便易達" data-en="📍 Conveniently Located">📍 荃灣方便易達</h5>
-                                <p data-zh="店舖位於荃灣鄉和街11號，鄰近荃灣港鐵站，交通方便。" data-en="Located at 11 Heung Wo Street, Tsuen Wan, near Tsuen Wan MTR Station — easy to get to.">店舖位於荃灣鄉和街11號，鄰近荃灣港鐵站，交通方便。</p>
+                                <h5 data-zh="📍 荃灣柴灣角街工廠大廈" data-en="📍 Tsuen Wan Chai Wan Kok St">📍 荃灣柴灣角街工廠大廈</h5>
+                                <p data-zh="店舖位於荃灣柴灣角街35-45號裕豐工業大廈地下2號舖，寬敞工作間，設備完善。" data-en="Located at Shop 2, G/F, Yue Fung Industrial Building, 35-45 Chai Wan Kok Street, Tsuen Wan — spacious workshop with full facilities.">店舖位於荃灣柴灣角街35-45號裕豐工業大廈地下2號舖，寬敞工作間，設備完善。</p>
                             </div>
                         </div>
                     </div>
@@ -407,16 +371,16 @@
             </section>
 
             <!-- ABOUT -->
-            <section id="about" class="text-center bg--secondary">
+            <section id="about" class="text-center">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="關於平記汽車零件冷氣公司" data-en="About Ping Kee Auto Parts &amp; Air-Con">關於平記汽車零件冷氣公司</h2>
-                            <p class="lead" data-zh="平記汽車零件冷氣公司是荃灣區深受車主及維修廠信賴的汽車零件供應商及冷氣維修專家，多年來為區內個人車主及商業車隊提供優質、可靠的服務。" data-en="Ping Kee Auto Parts &amp; Air-Con is a trusted auto parts supplier and AC repair specialist in Tsuen Wan, serving private car owners and commercial fleets in the district for many years with quality, reliable service.">
-                                平記汽車零件冷氣公司是荃灣區深受車主及維修廠信賴的汽車零件供應商及冷氣維修專家，多年來為區內個人車主及商業車隊提供優質、可靠的服務。
+                            <h2 data-zh="關於速道汽車維修站" data-en="About Speed Way Tuning Factory">關於速道汽車維修站</h2>
+                            <p class="lead" data-zh="速道汽車維修站是荃灣區專業汽車改裝及調校中心，多年來為區內車迷及性能車愛好者提供引擎調校、外觀改裝、底盤升級及日常維修等全方位服務。" data-en="Speed Way Tuning Factory is Tsuen Wan's professional car modification and tuning centre, serving local car enthusiasts and performance car owners for many years with engine tuning, visual modifications, suspension upgrades, and full servicing.">
+                                速道汽車維修站是荃灣區專業汽車改裝及調校中心，多年來為區內車迷及性能車愛好者提供引擎調校、外觀改裝、底盤升級及日常維修等全方位服務。
                             </p>
-                            <p data-zh="我們深明車主對零件質素及冷氣維修技術的要求。因此，平記堅持提供高質零件、透明報價及精湛的維修技術，讓每一位客戶都能放心將愛車交託給我們。" data-en="We understand car owners' demands for parts quality and AC repair expertise. That's why Ping Kee insists on quality parts, transparent pricing, and skilled craftsmanship — so every customer can trust us with their vehicle.">
-                                我們深明車主對零件質素及冷氣維修技術的要求。因此，平記堅持提供高質零件、透明報價及精湛的維修技術，讓每一位客戶都能放心將愛車交託給我們。
+                            <p data-zh="我們相信每一部車都有其潛力等待釋放。速道汽車維修站的技師團隊以對汽車的熱誠及豐富經驗，為每一位客戶度身訂造最合適的改裝方案，務求在安全可靠的前提下，讓您的愛車煥然一新。" data-en="We believe every car has untapped potential waiting to be unleashed. The Speed Way team brings genuine passion and deep experience to craft the right modification plan for each customer — always with safety and reliability as the foundation.">
+                                我們相信每一部車都有其潛力等待釋放。速道汽車維修站的技師團隊以對汽車的熱誠及豐富經驗，為每一位客戶度身訂造最合適的改裝方案，務求在安全可靠的前提下，讓您的愛車煥然一新。
                             </p>
                         </div>
                     </div>
@@ -424,7 +388,7 @@
             </section>
 
             <!-- TESTIMONIALS -->
-            <section id="testimonials">
+            <section id="testimonials" class="bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
@@ -442,9 +406,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「冷氣唔凍，去咗平記，師傅即場診斷出係壓縮機問題，補咗雪種同整好咗，費用合理，出返嚟即凍！」" data-en="&ldquo;AC wasn't cooling so I went to Ping Kee. The technician diagnosed a compressor issue on the spot, recharged the refrigerant and fixed it. Reasonable cost and it's ice cold again!&rdquo;">「冷氣唔凍，去咗平記，師傅即場診斷出係壓縮機問題，補咗雪種同整好咗，費用合理，出返嚟即凍！」</span>
+                                                <span class="h3" data-zh="「做咗 ECU Remap 之後部車完全唔同感覺，油門反應快咗好多，馬力明顯提升。速道師傅好專業，調校前解釋得好清楚，大力推薦！」" data-en="&ldquo;After the ECU remap the car felt completely different — throttle response is so much sharper and the power gain is noticeable. The team explained everything clearly beforehand. Highly recommended!&rdquo;">「做咗 ECU Remap 之後部車完全唔同感覺，油門反應快咗好多，馬力明顯提升。速道師傅好專業，調校前解釋得好清楚，大力推薦！」</span>
                                                 <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
-                                                <span data-zh="Toyota Corolla 車主" data-en="Toyota Corolla Owner">Toyota Corolla 車主</span>
+                                                <span data-zh="Honda 車主" data-en="Honda Owner">Honda 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -454,9 +418,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「要搵Brembo煞車片，其他地方話要訂，平記竟然有現貨！價錢合理，仲幫我介紹安裝師傅，服務一流！」" data-en="&ldquo;Needed Brembo brake pads — other shops said they'd need to order them, but Ping Kee had them in stock! Reasonable price and they even recommended an installer. Top service!&rdquo;">「要搵Brembo煞車片，其他地方話要訂，平記竟然有現貨！價錢合理，仲幫我介紹安裝師傅，服務一流！」</span>
+                                                <span class="h3" data-zh="「幫我做咗避震及防傾桿升級，操控完全改變，入彎好穩好有信心。師傅唔係淨係推銷，真係根據我嘅需求建議最合適方案。」" data-en="&ldquo;Had suspension and anti-roll bar upgrades done — the handling is transformed, cornering feels so much more planted and confident. The team gave honest advice based on my needs, not just upselling.&rdquo;">「幫我做咗避震及防傾桿升級，操控完全改變，入彎好穩好有信心。師傅唔係淨係推銷，真係根據我嘅需求建議最合適方案。」</span>
                                                 <h5 data-zh="李先生" data-en="Mr. Li">李先生</h5>
-                                                <span data-zh="BMW 320i 車主" data-en="BMW 320i Owner">BMW 320i 車主</span>
+                                                <span data-zh="Subaru 車主" data-en="Subaru Owner">Subaru 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -466,9 +430,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「做車行的，成日去平記入零件，貨源穩定，老闆熟悉各款車型，搵零件又快又準，係我地的長期合作伙伴！」" data-en="&ldquo;We run a workshop and source parts from Ping Kee all the time. Reliable supply, the owner knows every vehicle model well, and parts are found fast and accurately — a long-term partner for us!&rdquo;">「做車行的，成日去平記入零件，貨源穩定，老闆熟悉各款車型，搵零件又快又準，係我地的長期合作伙伴！」</span>
-                                                <h5 data-zh="黃老闆" data-en="Mr. Wong">黃老闆</h5>
-                                                <span data-zh="維修廠老闆" data-en="Workshop Owner">維修廠老闆</span>
+                                                <span class="h3" data-zh="「去咗速道做外觀改裝，包括前唇、尾翼同輪圈，效果超出預期！師傅有品味，會幫你諗整體效果，唔係淨係跟你話做就做。」" data-en="&ldquo;Had visual mods done at Speed Way — front lip, spoiler, and wheels — the result exceeded my expectations! The team has real taste and thinks about the overall look, not just blindly following requests.&rdquo;">「去咗速道做外觀改裝，包括前唇、尾翼同輪圈，效果超出預期！師傅有品味，會幫你諗整體效果，唔係淨係跟你話做就做。」</span>
+                                                <h5 data-zh="張小姐" data-en="Ms. Cheung">張小姐</h5>
+                                                <span data-zh="Toyota 車主" data-en="Toyota Owner">Toyota 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -480,17 +444,18 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#1e6b35,#27ae60,#1a5c2e,#1e6b35'>
+            <section class="text-center imagebg" data-gradient-bg='#111111,#1a1a1a,#222222,#111111'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-zh="需要汽車零件或冷氣維修？立即查詢！" data-en="Need auto parts or AC repair? Enquire now!">需要汽車零件或冷氣維修？立即查詢！</h2>
-                                <a href="tel:+85260960893" class="btn btn--primary type--uppercase">
-                                    <span class="btn__text" data-zh="📞 立即致電 6096 0893" data-en="📞 Call Now 6096 0893">📞 立即致電 6096 0893</span>
+                                <h2 data-zh="準備好釋放您愛車的潛力了嗎？" data-en="Ready to unlock your car's full potential?">準備好釋放您愛車的潛力了嗎？</h2>
+                                <a href="tel:+85237051462" class="btn btn--primary type--uppercase"
+                                    style="background-color:#e63946; border-color:#e63946;">
+                                    <span class="btn__text" data-zh="🏎️ 立即致電 3705 1462" data-en="🏎️ Call Now 3705 1462">🏎️ 立即致電 3705 1462</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-zh="歡迎親臨門市 · 零件查詢 · 冷氣維修報價" data-en="Visit us in store · Parts enquiries · AC repair quotes">歡迎親臨門市 · 零件查詢 · 冷氣維修報價</span>
+                                    <span data-zh="荃灣改裝調校專家 · 引擎調校 · ECU Remapping · 底盤升級 · 外觀改裝" data-en="Tsuen Wan Tuning Specialists · Engine Tuning · ECU Remapping · Suspension Upgrade · Visual Mods">荃灣改裝調校專家 · 引擎調校 · ECU Remapping · 底盤升級 · 外觀改裝</span>
                                 </p>
                             </div>
                         </div>
@@ -504,34 +469,37 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
                             <h2 data-zh="聯絡我們 / 店舖位置" data-en="Contact Us / Shop Location">聯絡我們 / 店舖位置</h2>
-                            <p class="lead" data-zh="歡迎親臨本店查詢零件或預約冷氣維修服務。" data-en="Visit our shop for parts enquiries or to arrange AC repair services." style="margin-bottom:24px;">
-                                歡迎親臨本店查詢零件或預約冷氣維修服務。
+                            <p class="lead" data-zh="歡迎親臨本站，或致電查詢改裝調校方案。" data-en="Visit our workshop, or call us to discuss your tuning and modification plans." style="margin-bottom:24px;">
+                                歡迎親臨本站，或致電查詢改裝調校方案。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-4 col-lg-3">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-zh="店舖地址" data-en="Shop Address">店舖地址</h5>
+                                <h5 data-zh="店舖地址" data-en="Workshop Address">店舖地址</h5>
                                 <p>
-                                    荃灣鄉和街11號<br/>
-                                    11 Heung Wo Street<br/>
+                                    荃灣柴灣角街35-45號<br/>
+                                    裕豐工業大廈地下2號舖<br/>
+                                    Shop 2, G/F, Yue Fung Industrial Bldg.<br/>
+                                    No. 35-45 Chai Wan Kok Street<br/>
                                     Tsuen Wan, Hong Kong
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="電話" data-en="Phone">電話</h5>
+                                <h5 data-zh="營業時間" data-en="Opening Hours">營業時間</h5>
                                 <p>
-                                    <a href="tel:+85260960893" style="font-weight:700; font-size:1.1em;">6096 0893</a>
+                                    <span data-zh="請致電查詢最新營業時間" data-en="Please call for current opening hours">請致電查詢最新營業時間</span>
+                                </p>
+                                <hr class="short" />
+                                <h5 data-zh="聯絡電話" data-en="Contact Number">聯絡電話</h5>
+                                <p>
+                                    <a href="tel:+85237051462" style="font-size:1.2em; font-weight:700; color:#e63946;">3705 1462</a><br/>
+                                    <span class="type--fine-print" data-zh="歡迎致電查詢改裝方案" data-en="Call to discuss your modification plans">歡迎致電查詢改裝方案</span>
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="交通" data-en="Getting Here">交通</h5>
-                                <p data-zh="港鐵荃灣站步行可達 · 鄰近荃灣市中心" data-en="Walking distance from Tsuen Wan MTR · Near Tsuen Wan town centre">
-                                    港鐵荃灣站步行可達 · 鄰近荃灣市中心
-                                </p>
-                                <hr class="short" />
-                                <h5 data-zh="服務查詢" data-en="Service Enquiries">服務查詢</h5>
-                                <p data-zh="汽車零件查詢、冷氣維修報價，歡迎致電或親臨門市。" data-en="For parts enquiries and AC repair quotes, call us or visit in store.">
-                                    汽車零件查詢、冷氣維修報價，歡迎致電或親臨門市。
+                                <p data-zh="荃灣柴灣角街，鄰近荃灣市中心，附近有泊車設施。" data-en="Chai Wan Kok Street, Tsuen Wan, near the town centre with nearby parking.">
+                                    荃灣柴灣角街，鄰近荃灣市中心，附近有泊車設施。
                                 </p>
                             </div>
                         </div>
@@ -540,7 +508,7 @@
                                 <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.879966158398!2d114.0923732871582!3d22.374849600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8efb339a8ef%3A0xcdcf2f6996cd0298!2z5bmz6KiY5rG96LuK6Zu25Lu25Ya35rCj5YWs5Y-4!5e1!3m2!1sen!2shk!4v1775332770146!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.879966158398!2d114.0923732871582!3d22.374849600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8e544e476f9%3A0x5b26e481f7c89abd!2sSpeed%20Way%20Tuning%20Factory!5e1!3m2!1sen!2shk!4v1775338610693!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -561,7 +529,7 @@
                         <div class="col-md-7">
                             <ul class="list-inline">
                                 <li><a href="#services"><span class="h6 type--uppercase" data-zh="服務" data-en="Services">服務</span></a></li>
-                                <li><a href="#parts"><span class="h6 type--uppercase" data-zh="零件品牌" data-en="Parts">零件品牌</span></a></li>
+                                <li><a href="#why-us"><span class="h6 type--uppercase" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</span></a></li>
                                 <li><a href="#about"><span class="h6 type--uppercase" data-zh="關於" data-en="About">關於</span></a></li>
                                 <li><a href="#contact"><span class="h6 type--uppercase" data-zh="聯絡" data-en="Contact">聯絡</span></a></li>
                             </ul>
@@ -569,16 +537,16 @@
                         <div class="col-md-5 text-right text-center-xs">
                             <ul class="social-list list-inline list--hover">
                                 <li><a href="#"><i class="socicon socicon-facebook icon icon--xs"></i></a></li>
-                                <li><a href="#"><i class="socicon socicon-whatsapp icon icon--xs"></i></a></li>
+                                <li><a href="#"><i class="socicon socicon-instagram icon icon--xs"></i></a></li>
                             </ul>
                         </div>
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> 平記汽車零件冷氣公司. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 速道汽車維修站 Speed Way Tuning Factory. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85260960893">6096 0893</a>
+                            <a class="type--fine-print" href="tel:+85237051462">3705 1462</a>
                         </div>
                     </div>
                 </div>
