@@ -2,9 +2,9 @@
 <html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>波仔拖車 | 荃灣24小時緊急拖車服務</title>
+        <title>捷昇汽車有限公司 | 荃灣汽車服務</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="波仔拖車 — 荃灣24小時緊急拖車、道路救援服務，快速到場，全港接送。">
+        <meta name="description" content="捷昇汽車有限公司 — 荃灣沙咀道專業汽車服務。每日上午10時至下午6時。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,9 +34,9 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
-            /* Emergency banner */
-            .emergency-bar {
-                background: #b91c1c;
+            /* Top info banner */
+            .info-bar {
+                background: #7c3aed;
                 color: #fff;
                 text-align: center;
                 padding: 10px 0;
@@ -44,13 +44,13 @@
                 font-weight: 600;
                 letter-spacing: 0.03em;
             }
-            .emergency-bar a {
-                color: #fef2f2;
+            .info-bar a {
+                color: #fde68a;
                 text-decoration: underline;
             }
             /* Service cards */
             .service-card {
-                border-left: 4px solid #b91c1c;
+                border-left: 4px solid #7c3aed;
                 padding-left: 16px;
                 margin-bottom: 24px;
                 text-align: left;
@@ -62,6 +62,10 @@
                 margin-bottom: 0;
                 font-size: 0.9em;
             }
+            .btn--purple {
+                background-color: #7c3aed !important;
+                border-color: #7c3aed !important;
+            }
             #team .feature .testimonial__image {
                 margin-bottom: 16px;
             }
@@ -69,15 +73,32 @@
                 justify-content: center;
                 gap: 40px;
             }
+            .brand-strip {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+                margin-top: 24px;
+            }
+            .brand-tag {
+                background: #f5f3ff;
+                border: 1px solid #ddd6fe;
+                border-radius: 4px;
+                padding: 8px 18px;
+                font-size: 0.85em;
+                font-weight: 600;
+                color: #4c1d95;
+                letter-spacing: 0.03em;
+            }
         </style>
     </head>
     <body class=" ">
         <a id="start"></a>
 
-        <!-- EMERGENCY TOP BAR -->
-        <div class="emergency-bar">
-            <span data-zh="🚨 24小時緊急拖車熱線：" data-en="🚨 24-Hour Emergency Towing Hotline: ">🚨 24小時緊急拖車熱線：</span>
-            <a href="tel:+85254484488">5448 4488</a>
+        <!-- TOP INFO BAR -->
+        <div class="info-bar">
+            <span data-zh="🚗 荃灣捷昇汽車 · 專業可靠：" data-en="🚗 Tsuen Wan Jit Sing Motor · Professional &amp; Reliable: ">🚗 荃灣捷昇汽車 · 專業可靠：</span>
+            <a href="tel:+85260362337">6036 2337</a>
         </div>
 
         <div class="nav-container">
@@ -86,9 +107,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="波仔拖車" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="波仔拖車" src="img/logo-light.png" />
-                                <span class="firm-name" data-zh="波仔拖車" data-en="Bo Tsai Towing">波仔拖車</span>
+                                <img class="logo logo-dark" alt="捷昇汽車有限公司" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="捷昇汽車有限公司" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="捷昇汽車" data-en="Jit Sing Motor">捷昇汽車</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -106,9 +127,9 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="波仔拖車" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="波仔拖車" src="img/logo-light.png" />
-                                    <span class="firm-name" data-zh="波仔拖車" data-en="Bo Tsai Towing">波仔拖車</span>
+                                    <img class="logo logo-dark" alt="捷昇汽車有限公司" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="捷昇汽車有限公司" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="捷昇汽車" data-en="Jit Sing Motor">捷昇汽車</span>
                                 </a>
                             </div>
                         </div>
@@ -126,10 +147,9 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85254484488"
-                                    class="btn btn--sm btn--primary type--uppercase"
-                                    style="background-color:#b91c1c; border-color:#b91c1c;">
-                                    <span class="btn__text" data-zh="🚨 緊急拖車" data-en="🚨 Emergency Tow">🚨 緊急拖車</span>
+                                <a href="tel:+85260362337"
+                                    class="btn btn--sm btn--primary type--uppercase btn--purple">
+                                    <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Now">📞 立即致電</span>
                                 </a>
                             </div>
                         </div>
@@ -146,14 +166,13 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-zh="24小時緊急拖車 · 道路救援" data-en="24-Hour Emergency Towing · Roadside Rescue">24小時緊急拖車 · 道路救援</h1>
-                                <p class="lead" data-zh="波仔拖車提供24小時全港緊急拖車及道路救援服務。無論您在何處發生意外、拋錨或爆胎，一個電話，波仔即刻出發，快速到場，讓您脫離困境。" data-en="Bo Tsai Towing provides 24-hour emergency towing and roadside rescue services across Hong Kong. Whether you've had an accident, broken down, or got a flat tyre — one call and we dispatch immediately, arriving fast to get you out of trouble.">
-                                    波仔拖車提供24小時全港緊急拖車及道路救援服務。無論您在何處發生意外、拋錨或爆胎，一個電話，波仔即刻出發，快速到場，讓您脫離困境。
+                                <h1 data-zh="捷昇汽車 · 荃灣專業汽車服務" data-en="Jit Sing Motor · Professional Auto Services in Tsuen Wan">捷昇汽車 · 荃灣專業汽車服務</h1>
+                                <p class="lead" data-zh="捷昇汽車有限公司，位於荃灣沙咀道，為區內車主提供專業、可靠的汽車服務。技術精湛，收費合理，每日上午10時至下午6時恭候您的光臨。" data-en="Jit Sing Motor Co. Ltd, located on Sha Tsui Road in Tsuen Wan, providing professional and reliable motor services to car owners in the district. Skilled technicians, fair pricing — open daily 10am to 6pm.">
+                                    捷昇汽車有限公司，位於荃灣沙咀道，為區內車主提供專業、可靠的汽車服務。技術精湛，收費合理，每日上午10時至下午6時恭候您的光臨。
                                 </p>
-                                <a href="tel:+85254484488"
-                                    class="btn btn--primary type--uppercase"
-                                    style="background-color:#b91c1c; border-color:#b91c1c;">
-                                    <span class="btn__text" data-zh="🚨 立即致電求助" data-en="🚨 Call Now for Help">🚨 立即致電求助</span>
+                                <a href="tel:+85260362337"
+                                    class="btn btn--primary type--uppercase btn--purple">
+                                    <span class="btn__text" data-zh="📞 立即致電查詢" data-en="📞 Call Us Now">📞 立即致電查詢</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-zh="或" data-en="or">或</span>
@@ -162,7 +181,7 @@
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="波仔拖車 24小時緊急拖車服務" src="img/device-3.png" />
+                            <img alt="捷昇汽車有限公司" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -174,9 +193,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-zh="24小時全日候 · 緊急拖車 · 道路救援 · 意外拖車 · 全港各區 · 快速到場 · 價格透明"
-                                data-en="24 Hours · Emergency Towing · Roadside Rescue · Accident Towing · All Areas of HK · Fast Response · Transparent Pricing">
-                                24小時全日候 · 緊急拖車 · 道路救援 · 意外拖車 · 全港各區 · 快速到場 · 價格透明
+                                data-zh="荃灣沙咀道專業汽車服務 · 技術精湛 · 收費透明合理 · 各類車型適用 · 每日10:00–18:00"
+                                data-en="Professional motor services on Sha Tsui Road, Tsuen Wan · Skilled technicians · Transparent &amp; fair pricing · All vehicle types · Daily 10:00am–6:00pm">
+                                荃灣沙咀道專業汽車服務 · 技術精湛 · 收費透明合理 · 各類車型適用 · 每日10:00–18:00
                             </span>
                         </div>
                     </div>
@@ -188,39 +207,39 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="數字見真章" data-en="Numbers that speak for themselves">數字見真章</h2>
-                            <p class="lead" data-zh="危急關頭，您需要的是一個可靠、快速、誠實的拖車服務。波仔拖車365天守護您上路。" data-en="In an emergency, you need a reliable, fast, and honest towing service. Bo Tsai Towing is there 365 days a year.">
-                                危急關頭，您需要的是一個可靠、快速、誠實的拖車服務。波仔拖車365天守護您上路。
+                            <h2 data-zh="數字見真章" data-en="Numbers That Speak for Themselves">數字見真章</h2>
+                            <p class="lead" data-zh="多年汽車服務行業經驗，技術精湛，是荃灣車主信賴的汽車服務商。" data-en="Years of motor service industry experience and skilled craftsmanship — a trusted auto service provider for Tsuen Wan car owners.">
+                                多年汽車服務行業經驗，技術精湛，是荃灣車主信賴的汽車服務商。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">24H</h2>
-                                <h5 data-zh="全日候服務" data-en="24-Hour Service">全日候服務</h5>
-                                <p data-zh="365天無間斷，深夜、颱風、假日照常服務，電話一打即出車。" data-en="365 days non-stop — we operate through late nights, typhoons, and public holidays. One call and we're on our way.">365天無間斷，深夜、颱風、假日照常服務，電話一打即出車。</p>
+                                <h2 class="color--primary">多年</h2>
+                                <h5 data-zh="行業經驗" data-en="Industry Experience">行業經驗</h5>
+                                <p data-zh="深耕荃灣汽車服務行業多年，客戶口碑有目共睹。" data-en="Years of experience in Tsuen Wan's motor service industry with an excellent reputation.">深耕荃灣汽車服務行業多年，客戶口碑有目共睹。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">全港</h2>
-                                <h5 data-zh="各區服務覆蓋" data-en="HK-Wide Coverage">各區服務覆蓋</h5>
-                                <p data-zh="港島、九龍、新界各區均可服務，不論您身在何處均可致電求助。" data-en="We cover Hong Kong Island, Kowloon, and the New Territories — wherever you are, call us for help.">港島、九龍、新界各區均可服務，不論您身在何處均可致電求助。</p>
+                                <h2 class="color--primary">1000+</h2>
+                                <h5 data-zh="服務車輛" data-en="Vehicles Served">服務車輛</h5>
+                                <p data-zh="累積逾千宗服務記錄，各類車型均有豐富處理經驗。" data-en="Over a thousand service records across all vehicle types.">累積逾千宗服務記錄，各類車型均有豐富處理經驗。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">快速</h2>
-                                <h5 data-zh="到場響應" data-en="Fast Response">到場響應</h5>
-                                <p data-zh="接電後即刻出發，以最快速度趕到您的位置，縮短您在路邊等待的時間。" data-en="We dispatch immediately upon receiving your call, reaching you as fast as possible to minimise your roadside wait.">接電後即刻出發，以最快速度趕到您的位置，縮短您在路邊等待的時間。</p>
+                                <h2 class="color--primary">公道</h2>
+                                <h5 data-zh="收費透明合理" data-en="Fair &amp; Transparent">收費透明合理</h5>
+                                <p data-zh="服務前清楚報價，絕無隱藏收費，讓您安心放心。" data-en="Clear quotes before any work — no hidden charges for complete peace of mind.">服務前清楚報價，絕無隱藏收費，讓您安心放心。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">多款</h2>
-                                <h5 data-zh="車型均可拖行" data-en="All Vehicle Types">車型均可拖行</h5>
-                                <p data-zh="私家車、SUV、七人車、貨車及電動車，各類車型均可處理。" data-en="Private cars, SUVs, MPVs, vans, and electric vehicles — we handle all vehicle types.">私家車、SUV、七人車、貨車及電動車，各類車型均可處理。</p>
+                                <h2 class="color--primary">全面</h2>
+                                <h5 data-zh="汽車服務" data-en="Comprehensive Services">汽車服務</h5>
+                                <p data-zh="由日常保養到維修服務，一站式滿足您的愛車需求。" data-en="From routine maintenance to repair — one-stop to meet all your vehicle's needs.">由日常保養到維修服務，一站式滿足您的愛車需求。</p>
                             </div>
                         </div>
                     </div>
@@ -233,8 +252,8 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
                             <h2 data-zh="我們的服務" data-en="Our Services">我們的服務</h2>
-                            <p class="lead" data-zh="無論是緊急意外、拋錨爆胎，還是需要將車輛送往指定地點，波仔拖車均能24小時迅速為您提供專業服務。" data-en="Whether it's an emergency accident, a breakdown, a flat tyre, or you need your vehicle transported to a specific location — Bo Tsai Towing provides fast, professional service around the clock.">
-                                無論是緊急意外、拋錨爆胎，還是需要將車輛送往指定地點，波仔拖車均能24小時迅速為您提供專業服務。
+                            <p class="lead" data-zh="捷昇汽車為荃灣區車主提供全面的汽車服務，無論是日常保養還是各類維修，我們均以專業技術及認真態度為您處理。" data-en="Jit Sing Motor provides comprehensive auto services for Tsuen Wan car owners — from routine maintenance to all types of repairs, handled with professional skill and a dedicated attitude.">
+                                捷昇汽車為荃灣區車主提供全面的汽車服務，無論是日常保養還是各類維修，我們均以專業技術及認真態度為您處理。
                             </p>
                         </div>
                     </div>
@@ -243,24 +262,51 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Car"></i>
-                                <span class="h5" data-zh="緊急拖車" data-en="Emergency Towing">緊急拖車</span>
+                                <i class="icon icon--sm block icon-Wrench"></i>
+                                <span class="h5" data-zh="定期保養" data-en="Routine Servicing">定期保養</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="24小時緊急拖車服務" src="img/device-6.png" />
+                                            <img alt="定期保養" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="24小時緊急拖車服務" data-en="24-Hour Emergency Towing Service">24小時緊急拖車服務</h3>
-                                                <p class="lead" data-zh="發生意外、車輛拋錨或嚴重爆胎無法自行移動？致電波仔拖車，我們即刻出發，以專業設備安全地將您的愛車拖往您指定的修理廠或安全地點。" data-en="Had an accident, broken down, or got a blowout you can't drive on? Call Bo Tsai Towing — we dispatch immediately and use professional equipment to safely tow your vehicle to your chosen workshop or safe location.">
-                                                    發生意外、車輛拋錨或嚴重爆胎無法自行移動？致電波仔拖車，我們即刻出發，以專業設備安全地將您的愛車拖往您指定的修理廠或安全地點。
+                                                <h3 data-zh="定期保養服務" data-en="Routine Maintenance Service">定期保養服務</h3>
+                                                <p class="lead" data-zh="定期保養是確保愛車長期可靠運作的基礎。捷昇汽車提供全面的定期保養服務，按廠方標準為您的愛車進行系統性檢查及維護。" data-en="Regular maintenance is the foundation of a reliably running vehicle. Jit Sing Motor provides comprehensive routine servicing to manufacturer standards with systematic inspection and care.">
+                                                    定期保養是確保愛車長期可靠運作的基礎。捷昇汽車提供全面的定期保養服務，按廠方標準為您的愛車進行系統性檢查及維護。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：意外拖車、拋錨救援、爆胎拖車、私家車、SUV、七人車、電動車及貨車拖行。" data-en="Services include accident towing, breakdown rescue, flat tyre towing, and towing for private cars, SUVs, MPVs, electric vehicles, and vans.">
-                                                    服務包括：意外拖車、拋錨救援、爆胎拖車、私家車、SUV、七人車、電動車及貨車拖行。
+                                                <p data-zh="服務包括：更換機油及機油格、空氣格、各類液體檢查補充、電池狀況測試、煞車系統檢查及整體車況評估。" data-en="Services include: engine oil and filter change, air filter, all fluid checks and top-ups, battery condition test, brake system inspection, and overall vehicle condition assessment.">
+                                                    服務包括：更換機油及機油格、空氣格、各類液體檢查補充、電池狀況測試、煞車系統檢查及整體車況評估。
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="tab__title text-center">
+                                <i class="icon icon--sm block icon-Car"></i>
+                                <span class="h5" data-zh="機械維修" data-en="Mechanical Repair">機械維修</span>
+                            </div>
+                            <div class="tab__content">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-7">
+                                            <img alt="機械維修" src="img/device-2.png" />
+                                        </div>
+                                        <div class="col-md-5 col-lg-4">
+                                            <div class="mt--1">
+                                                <h3 data-zh="專業機械維修" data-en="Professional Mechanical Repair">專業機械維修</h3>
+                                                <p class="lead" data-zh="引擎異響、行車問題、系統故障？捷昇汽車的技師擁有豐富的機械維修經驗，準確診斷問題根源，高效修復，讓您放心上路。" data-en="Engine noises, driving issues, system faults? Jit Sing Motor's technicians have extensive mechanical repair experience — accurate root cause diagnosis and efficient repair to get you back on the road with confidence.">
+                                                    引擎異響、行車問題、系統故障？捷昇汽車的技師擁有豐富的機械維修經驗，準確診斷問題根源，高效修復，讓您放心上路。
+                                                </p>
+                                                <hr class="short" />
+                                                <p data-zh="服務包括：引擎診斷及維修、懸掛系統維修、煞車系統檢查及更換、時波帶更換、電子系統診斷及其他機械維修。" data-en="Services include: engine diagnostics and repair, suspension system repair, brake system inspection and replacement, timing belt replacement, electronic diagnostics, and other mechanical repairs.">
+                                                    服務包括：引擎診斷及維修、懸掛系統維修、煞車系統檢查及更換、時波帶更換、電子系統診斷及其他機械維修。
                                                 </p>
                                             </div>
                                         </div>
@@ -271,50 +317,23 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Target-Market"></i>
-                                <span class="h5" data-zh="道路救援" data-en="Roadside Rescue">道路救援</span>
+                                <span class="h5" data-zh="其他服務" data-en="Other Services">其他服務</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="道路救援服務" src="img/device-2.png" />
+                                            <img alt="其他汽車服務" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="緊急道路救援服務" data-en="Emergency Roadside Rescue Services">緊急道路救援服務</h3>
-                                                <p class="lead" data-zh="車輛在路邊出現問題，未必每次都需要拖車。波仔拖車亦提供即場道路救援服務，協助處理常見緊急情況，盡量讓您能自行安全駕離。" data-en="A vehicle problem on the road doesn't always mean you need a tow. Bo Tsai Towing also provides on-the-spot roadside rescue to handle common emergencies, helping you get back on your way safely when possible.">
-                                                    車輛在路邊出現問題，未必每次都需要拖車。波仔拖車亦提供即場道路救援服務，協助處理常見緊急情況，盡量讓您能自行安全駕離。
+                                                <h3 data-zh="其他汽車服務" data-en="Other Auto Services">其他汽車服務</h3>
+                                                <p class="lead" data-zh="捷昇汽車提供各類汽車相關服務，滿足您愛車的不同需求，歡迎致電查詢具體服務項目及報價。" data-en="Jit Sing Motor offers a range of automotive related services to meet your vehicle's different needs — please call to enquire about specific services and pricing.">
+                                                    捷昇汽車提供各類汽車相關服務，滿足您愛車的不同需求，歡迎致電查詢具體服務項目及報價。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：死電搭火、輪胎充氣、緊急入油安排、車輛推移、現場安全協助。" data-en="Services include jump starting a flat battery, tyre inflation, emergency fuel arrangement, vehicle pushing, and on-scene safety assistance.">
-                                                    服務包括：死電搭火、輪胎充氣、緊急入油安排、車輛推移、現場安全協助。
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Wrench"></i>
-                                <span class="h5" data-zh="車輛運送" data-en="Vehicle Transport">車輛運送</span>
-                            </div>
-                            <div class="tab__content">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-md-7">
-                                            <img alt="車輛運送服務" src="img/device-2.png" />
-                                        </div>
-                                        <div class="col-md-5 col-lg-4">
-                                            <div class="mt--1">
-                                                <h3 data-zh="車輛運送及接送服務" data-en="Vehicle Transport &amp; Transfer Service">車輛運送及接送服務</h3>
-                                                <p class="lead" data-zh="除緊急救援外，波仔拖車亦提供非緊急車輛運送服務，將您的車輛安全地由甲地運往乙地，適合維修後接送、購車後運送或其他車輛移動需要。" data-en="Beyond emergency rescue, Bo Tsai Towing also provides non-emergency vehicle transport, safely moving your vehicle from one location to another — ideal for post-repair collection, newly purchased vehicle delivery, or any other vehicle relocation needs.">
-                                                    除緊急救援外，波仔拖車亦提供非緊急車輛運送服務，將您的車輛安全地由甲地運往乙地，適合維修後接送、購車後運送或其他車輛移動需要。
-                                                </p>
-                                                <hr class="short" />
-                                                <p data-zh="服務包括：維修廠接送、車輛點對點運送、停車場移車、各類車型均可安排。" data-en="Services include workshop collection and delivery, point-to-point vehicle transport, car park relocation, and arrangements for all vehicle types.">
-                                                    服務包括：維修廠接送、車輛點對點運送、停車場移車、各類車型均可安排。
+                                                <p data-zh="服務包括：電池更換、輪胎更換及平衡、四輪定位、冷氣檢查及補充雪種、車燈更換及其他一般維修項目。" data-en="Services include: battery replacement, tyre replacement and balancing, wheel alignment, AC inspection and refrigerant recharge, lighting replacement, and other general maintenance.">
+                                                    服務包括：電池更換、輪胎更換及平衡、四輪定位、冷氣檢查及補充雪種、車燈更換及其他一般維修項目。
                                                 </p>
                                             </div>
                                         </div>
@@ -331,39 +350,39 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="為何選擇波仔拖車" data-en="Why Choose Bo Tsai Towing">為何選擇波仔拖車</h2>
-                            <p class="lead" data-zh="危急時刻，您需要的是一個值得信賴、快速到場、明碼實價的拖車服務。" data-en="In a crisis, you need a towing service you can trust — fast to arrive and upfront about pricing.">
-                                危急時刻，您需要的是一個值得信賴、快速到場、明碼實價的拖車服務。
+                            <h2 data-zh="為何選擇捷昇汽車" data-en="Why Choose Jit Sing Motor">為何選擇捷昇汽車</h2>
+                            <p class="lead" data-zh="我們明白您對愛車的重視，因此捷昇汽車以專業技術、誠信態度及合理收費，回應每一位客戶的信任。" data-en="We understand how much you value your vehicle — Jit Sing Motor responds to every customer's trust with professional skill, honest service, and fair pricing.">
+                                我們明白您對愛車的重視，因此捷昇汽車以專業技術、誠信態度及合理收費，回應每一位客戶的信任。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🕐 24小時全日候" data-en="🕐 24 Hours a Day">🕐 24小時全日候</h5>
-                                <p data-zh="深夜、颱風、假期照常服務，電話一打即出車，365天從不間斷，絕不讓您在路邊孤立無援。" data-en="Late nights, typhoons, holidays — we operate 365 days non-stop. One call and we're on our way. You're never stranded alone.">深夜、颱風、假期照常服務，電話一打即出車，365天從不間斷，絕不讓您在路邊孤立無援。</p>
+                                <h5 data-zh="🔧 技術精湛的維修團隊" data-en="🔧 Skilled Repair Team">🔧 技術精湛的維修團隊</h5>
+                                <p data-zh="經驗豐富的技師，熟悉各類日系、歐系及韓系車型，診斷準確，維修高效。" data-en="Experienced technicians familiar with Japanese, European, and Korean vehicles — accurate diagnosis and efficient repair.">經驗豐富的技師，熟悉各類日系、歐系及韓系車型，診斷準確，維修高效。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="⚡ 快速到場" data-en="⚡ Fast Response">⚡ 快速到場</h5>
-                                <p data-zh="接電後即刻出發，全力以最快速度趕到您的位置，讓您在路邊的等待時間降至最短。" data-en="We dispatch the moment your call comes in, driving at full speed to reach you — minimising every minute you spend waiting roadside.">接電後即刻出發，全力以最快速度趕到您的位置，讓您在路邊的等待時間降至最短。</p>
+                                <h5 data-zh="💰 收費透明合理" data-en="💰 Transparent &amp; Fair Pricing">💰 收費透明合理</h5>
+                                <p data-zh="服務前清楚報價，工時及零件費用分開計算，讓您清楚了解每一分錢的去向。" data-en="Clear quotes before any work, labour and parts itemised separately so you know exactly where every dollar goes.">服務前清楚報價，工時及零件費用分開計算，讓您清楚了解每一分錢的去向。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💰 價格透明" data-en="💰 Transparent Pricing">💰 價格透明</h5>
-                                <p data-zh="服務前清楚報價，絕無隱藏收費，讓您在最難的時刻也能放心安排，不被趁火打劫。" data-en="We quote clearly before starting any job — no hidden charges, so you can arrange with confidence even in your most stressful moment.">服務前清楚報價，絕無隱藏收費，讓您在最難的時刻也能放心安排，不被趁火打劫。</p>
+                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
+                                <p data-zh="私家車、SUV、七人車均有豐富服務經驗，歡迎致電查詢您的車型。" data-en="Extensive experience serving private cars, SUVs, and MPVs — call to confirm your vehicle model.">私家車、SUV、七人車均有豐富服務經驗，歡迎致電查詢您的車型。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🚛 專業拖車設備" data-en="🚛 Professional Towing Equipment">🚛 專業拖車設備</h5>
-                                <p data-zh="配備專業拖車工具，安全妥善地處理各類車型，確保您的愛車在拖行過程中不受損壞。" data-en="Equipped with professional towing tools to safely and properly handle all vehicle types — ensuring your car arrives without additional damage.">配備專業拖車工具，安全妥善地處理各類車型，確保您的愛車在拖行過程中不受損壞。</p>
+                                <h5 data-zh="🔍 準確診斷，避免浪費" data-en="🔍 Accurate Diagnosis, No Waste">🔍 準確診斷，避免浪費</h5>
+                                <p data-zh="我們以準確診斷為先，避免不必要的維修，確保您只需為真正需要的服務付費。" data-en="We prioritise accurate diagnosis to avoid unnecessary repairs — ensuring you only pay for what your vehicle genuinely needs.">我們以準確診斷為先，避免不必要的維修，確保您只需為真正需要的服務付費。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🚗 各類車型均可" data-en="🚗 All Vehicle Types">🚗 各類車型均可</h5>
-                                <p data-zh="私家車、SUV、七人車、貨車及電動車，各類車型均可安全拖行及處理。" data-en="Private cars, SUVs, MPVs, vans, and electric vehicles — all types towed and handled safely.">私家車、SUV、七人車、貨車及電動車，各類車型均可安全拖行及處理。</p>
+                                <h5 data-zh="🛡️ 優質零件保障" data-en="🛡️ Quality Parts Guarantee">🛡️ 優質零件保障</h5>
+                                <p data-zh="使用原廠或優質副廠零件，確保維修質量，讓您的愛車維修後安心行駛。" data-en="Using OEM or quality aftermarket parts to ensure repair quality and peace of mind after every service.">使用原廠或優質副廠零件，確保維修質量，讓您的愛車維修後安心行駛。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🗺️ 全港各區服務" data-en="🗺️ HK-Wide Coverage">🗺️ 全港各區服務</h5>
-                                <p data-zh="港島、九龍、新界各區均可提供服務，不論您在市區、高速公路還是偏遠地區，均可致電求助。" data-en="We serve all areas across Hong Kong Island, Kowloon, and the New Territories — whether you're in the city, on the expressway, or in a remote area.">港島、九龍、新界各區均可提供服務，不論您在市區、高速公路還是偏遠地區，均可致電求助。</p>
+                                <h5 data-zh="📍 荃灣沙咀道便捷位置" data-en="📍 Convenient Location on Sha Tsui Rd">📍 荃灣沙咀道便捷位置</h5>
+                                <p data-zh="店舖位於荃灣沙咀道26至38號2號鋪，交通方便，附近有泊車設施。" data-en="Located at Shop 2, 26-38 Sha Tsui Road, Tsuen Wan — convenient access with nearby parking.">店舖位於荃灣沙咀道26至38號2號鋪，交通方便，附近有泊車設施。</p>
                             </div>
                         </div>
                     </div>
@@ -375,20 +394,49 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="關於波仔拖車" data-en="About Bo Tsai Towing">關於波仔拖車</h2>
-                            <p class="lead" data-zh="波仔拖車是荃灣區專業拖車及道路救援服務商，多年來為全港車主提供24小時緊急拖車、道路救援及車輛運送服務，以快速到場及誠信服務贏得口碑。" data-en="Bo Tsai Towing is a professional towing and roadside rescue service provider based in Tsuen Wan, delivering 24-hour emergency towing, roadside rescue, and vehicle transport services to car owners across Hong Kong for many years — earning a strong reputation for fast response and honest service.">
-                                波仔拖車是荃灣區專業拖車及道路救援服務商，多年來為全港車主提供24小時緊急拖車、道路救援及車輛運送服務，以快速到場及誠信服務贏得口碑。
+                            <h2 data-zh="關於捷昇汽車有限公司" data-en="About Jit Sing Motor Co. Ltd">關於捷昇汽車有限公司</h2>
+                            <p class="lead" data-zh="捷昇汽車有限公司是荃灣沙咀道一間深受區內車主信賴的專業汽車服務商，多年來為個人車主及商業客戶提供優質、可靠的汽車維修保養服務。" data-en="Jit Sing Motor Co. Ltd is a trusted professional motor service provider on Sha Tsui Road, Tsuen Wan, providing quality and reliable car repair and maintenance services to private owners and commercial clients for many years.">
+                                捷昇汽車有限公司是荃灣沙咀道一間深受區內車主信賴的專業汽車服務商，多年來為個人車主及商業客戶提供優質、可靠的汽車維修保養服務。
                             </p>
-                            <p data-zh="我們深明車主在緊急情況下承受的壓力，因此波仔拖車承諾以最快速度到場、以最透明的價格服務、以最安全的方式拖行，讓每一位在路邊陷入困境的車主都能得到妥善照顧，安心解決問題。" data-en="We understand the stress car owners face in an emergency, which is why Bo Tsai Towing commits to the fastest response, the most transparent pricing, and the safest towing practices — so every driver stranded roadside gets proper care and a reliable solution.">
-                                我們深明車主在緊急情況下承受的壓力，因此波仔拖車承諾以最快速度到場、以最透明的價格服務、以最安全的方式拖行，讓每一位在路邊陷入困境的車主都能得到妥善照顧，安心解決問題。
+                            <p data-zh="「捷昇」寓意捷足先登、步步高升，我們以這份進取的精神，為每一位客戶提供最迅速、最專業的汽車服務。無論是日常保養還是緊急維修，捷昇汽車都以誠信、技術及效率，守護您每一次安全出行。" data-en="Jit Sing reflects our spirit of swift action and continuous improvement. With this progressive attitude, we provide every customer with the fastest and most professional auto service. Whether routine maintenance or urgent repair, Jit Sing Motor protects every journey with integrity, skill, and efficiency.">
+                                「捷昇」寓意捷足先登、步步高升，我們以這份進取的精神，為每一位客戶提供最迅速、最專業的汽車服務。無論是日常保養還是緊急維修，捷昇汽車都以誠信、技術及效率，守護您每一次安全出行。
                             </p>
                         </div>
                     </div>
                 </div>
             </section>
 
+            <!-- VEHICLES WE SERVICE -->
+            <section class="text-center bg--secondary">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-lg-8">
+                            <h2 data-zh="適用車型" data-en="Vehicles We Service">適用車型</h2>
+                            <p class="lead" data-zh="我們服務各類日系、歐系及韓系車型，歡迎致電確認您的車型是否適用。" data-en="We service a wide range of Japanese, European, and Korean vehicles — call to confirm your model.">
+                                我們服務各類日系、歐系及韓系車型，歡迎致電確認您的車型是否適用。
+                            </p>
+                            <div class="brand-strip">
+                                <span class="brand-tag">Toyota</span>
+                                <span class="brand-tag">Honda</span>
+                                <span class="brand-tag">Nissan</span>
+                                <span class="brand-tag">Mazda</span>
+                                <span class="brand-tag">Mitsubishi</span>
+                                <span class="brand-tag">Subaru</span>
+                                <span class="brand-tag">BMW</span>
+                                <span class="brand-tag">Mercedes-Benz</span>
+                                <span class="brand-tag">Volkswagen</span>
+                                <span class="brand-tag">Audi</span>
+                                <span class="brand-tag">Hyundai</span>
+                                <span class="brand-tag">Kia</span>
+                            </div>
+                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 如有其他車型查詢，歡迎致電了解。" data-en="* For other vehicle makes, please call to enquire.">* 如有其他車型查詢，歡迎致電了解。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!-- TESTIMONIALS -->
-            <section id="testimonials" class="bg--secondary">
+            <section id="testimonials">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
@@ -406,9 +454,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「凌晨三點係屯門公路爆胎，嚇到手震。打波仔，師傅即刻話出發，大概40分鐘就到，安全幫我拖去荃灣車廠。危急時有人幫，真係好感激！」" data-en="&ldquo;Got a blowout on the Tuen Mun Road at 3am — my hands were shaking. Called Bo Tsai and they said they were on their way immediately. About 40 minutes later they arrived and safely towed me to a Tsuen Wan workshop. Having someone there in a crisis means everything!&rdquo;">「凌晨三點係屯門公路爆胎，嚇到手震。打波仔，師傅即刻話出發，大概40分鐘就到，安全幫我拖去荃灣車廠。危急時有人幫，真係好感激！」</span>
+                                                <span class="h3" data-zh="「係荃灣區搵到捷昇真係好彩，師傅技術好，診斷準確，報價合理，做嘢又快，係我長期去保養嘅車廠！」" data-en="&ldquo;Finding Jit Sing in Tsuen Wan was lucky for me — skilled technicians, accurate diagnosis, fair quotes, and fast work. This is my regular workshop for servicing!&rdquo;">「係荃灣區搵到捷昇真係好彩，師傅技術好，診斷準確，報價合理，做嘢又快，係我長期去保養嘅車廠！」</span>
                                                 <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
-                                                <span data-zh="私家車車主" data-en="Private Car Owner">私家車車主</span>
+                                                <span data-zh="Toyota Camry 車主" data-en="Toyota Camry Owner">Toyota Camry 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -418,9 +466,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「撞車之後部車行唔到，情緒好差。波仔師傅唔止快，仲好冷靜，幫我處理好一切，報價清楚冇呃人，真係好人！」" data-en="&ldquo;After an accident my car wouldn't move and I was in a terrible state. The Bo Tsai driver was not just fast but also calm — handled everything and gave a clear, honest quote. A genuinely good person!&rdquo;">「撞車之後部車行唔到，情緒好差。波仔師傅唔止快，仲好冷靜，幫我處理好一切，報價清楚冇呃人，真係好人！」</span>
-                                                <h5 data-zh="李小姐" data-en="Ms. Li">李小姐</h5>
-                                                <span data-zh="SUV 車主" data-en="SUV Owner">SUV 車主</span>
+                                                <span class="h3" data-zh="「引擎燈亮起嚇咗一跳，去捷昇做電腦診斷，師傅解釋清楚係咩問題，修理費合理，修好之後行得好順。」" data-en="&ldquo;The engine light came on and gave me a fright. Went to Jit Sing for a computer diagnostic — the technician explained the issue clearly, repair cost was reasonable, and the car runs smoothly again.&rdquo;">「引擎燈亮起嚇咗一跳，去捷昇做電腦診斷，師傅解釋清楚係咩問題，修理費合理，修好之後行得好順。」</span>
+                                                <h5 data-zh="黃小姐" data-en="Ms. Wong">黃小姐</h5>
+                                                <span data-zh="Honda HR-V 車主" data-en="Honda HR-V Owner">Honda HR-V 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -430,9 +478,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「電動車死電係停車場，其他拖車公司話唔做電動車。波仔話冇問題，即日搞掂，而且費用合理。以後有需要一定搵波仔！」" data-en="&ldquo;My electric car ran out of charge in a car park — other towing companies said they don't handle EVs. Bo Tsai said no problem, sorted it the same day at a fair price. Bo Tsai is my first call from now on!&rdquo;">「電動車死電係停車場，其他拖車公司話唔做電動車。波仔話冇問題，即日搞掂，而且費用合理。以後有需要一定搵波仔！」</span>
-                                                <h5 data-zh="張先生" data-en="Mr. Cheung">張先生</h5>
-                                                <span data-zh="電動車車主" data-en="Electric Vehicle Owner">電動車車主</span>
+                                                <span class="h3" data-zh="「捷昇師傅做嘢好認真，整完之前會俾我睇清楚問題所在，令我好放心。收費公道，服務態度一流，強烈推薦！」" data-en="&ldquo;The Jit Sing technicians are very thorough — before finishing they showed me exactly what the issue was, which gave me great confidence. Fair pricing and top-notch service attitude. Highly recommended!&rdquo;">「捷昇師傅做嘢好認真，整完之前會俾我睇清楚問題所在，令我好放心。收費公道，服務態度一流，強烈推薦！」</span>
+                                                <h5 data-zh="李先生" data-en="Mr. Li">李先生</h5>
+                                                <span data-zh="BMW 318i 車主" data-en="BMW 318i Owner">BMW 318i 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -444,18 +492,19 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#7f1d1d,#b91c1c,#991b1b,#7f1d1d'>
+            <section class="text-center imagebg" data-gradient-bg='#4c1d95,#7c3aed,#3b0764,#4c1d95'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-zh="車輛出事？波仔24小時為您出動！" data-en="Vehicle trouble? Bo Tsai is on call 24 hours for you!">車輛出事？波仔24小時為您出動！</h2>
-                                <a href="tel:+85254484488" class="btn btn--primary type--uppercase"
-                                    style="background-color:#fff; border-color:#fff; color:#b91c1c;">
-                                    <span class="btn__text" data-zh="🚨 立即致電 5448 4488" data-en="🚨 Call Now 5448 4488">🚨 立即致電 5448 4488</span>
+                                <h2 data-zh="愛車需要保養或維修？立即聯絡捷昇！" data-en="Car needs servicing or repair? Contact Jit Sing now!">愛車需要保養或維修？立即聯絡捷昇！</h2>
+                                <a href="tel:+85260362337"
+                                    class="btn btn--primary type--uppercase"
+                                    style="background-color:#fde68a; border-color:#fde68a; color:#4c1d95;">
+                                    <span class="btn__text" data-zh="📞 立即致電 6036 2337" data-en="📞 Call Now 6036 2337">📞 立即致電 6036 2337</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-zh="24小時緊急拖車 · 道路救援 · 全港各區 · 快速到場 · 價格透明 · 各類車型均可" data-en="24-Hour Emergency Towing · Roadside Rescue · HK-Wide · Fast Response · Transparent Pricing · All Vehicle Types">24小時緊急拖車 · 道路救援 · 全港各區 · 快速到場 · 價格透明 · 各類車型均可</span>
+                                    <span data-zh="荃灣沙咀道 · 每日上午10時至下午6時 · 收費透明 · 技術精湛" data-en="Sha Tsui Road, Tsuen Wan · Daily 10am–6pm · Transparent pricing · Expert technicians">荃灣沙咀道 · 每日上午10時至下午6時 · 收費透明 · 技術精湛</span>
                                 </p>
                             </div>
                         </div>
@@ -468,37 +517,36 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="聯絡我們 / 位置" data-en="Contact Us / Location">聯絡我們 / 位置</h2>
-                            <p class="lead" data-zh="緊急情況請直接致電，我們即刻出發。" data-en="In an emergency, call us directly — we dispatch immediately." style="margin-bottom:24px;">
-                                緊急情況請直接致電，我們即刻出發。
+                            <h2 data-zh="聯絡我們 / 店舖位置" data-en="Contact Us / Shop Location">聯絡我們 / 店舖位置</h2>
+                            <p class="lead" data-zh="歡迎親臨本店，或致電查詢及預約服務。" data-en="Visit our shop, or call us for enquiries and to book a service." style="margin-bottom:24px;">
+                                歡迎親臨本店，或致電查詢及預約服務。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-4 col-lg-3">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-zh="地址" data-en="Address">地址</h5>
+                                <h5 data-zh="店舖地址" data-en="Shop Address">店舖地址</h5>
                                 <p>
-                                    荃灣河背街46號3樓前座<br/>
-                                    46 Ho Pui Street, 3/F Front<br/>
+                                    荃灣沙咀道26至38號2號鋪<br/>
+                                    Shop 2, 26-38 Sha Tsui Road<br/>
                                     Tsuen Wan, Hong Kong
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="服務時間" data-en="Service Hours">服務時間</h5>
+                                <h5 data-zh="營業時間" data-en="Opening Hours">營業時間</h5>
                                 <p>
-                                    <span data-zh="緊急拖車：24小時全日候" data-en="Emergency Towing: 24 Hours">緊急拖車：24小時全日候</span><br/>
-                                    <span data-zh="365天從不間斷" data-en="365 days non-stop">365天從不間斷</span>
+                                    <span data-zh="每日：上午10時 – 下午6時" data-en="Daily: 10:00am – 6:00pm">每日：上午10時 – 下午6時</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="緊急聯絡" data-en="Emergency Contact">緊急聯絡</h5>
+                                <h5 data-zh="聯絡電話" data-en="Contact Number">聯絡電話</h5>
                                 <p>
-                                    <a href="tel:+85254484488" style="font-size:1.2em; font-weight:700; color:#b91c1c;">5448 4488</a><br/>
-                                    <span class="type--fine-print" data-zh="24小時均可致電" data-en="Available to call 24 hours">24小時均可致電</span>
+                                    <a href="tel:+85260362337" style="font-size:1.2em; font-weight:700; color:#7c3aed;">6036 2337</a><br/>
+                                    <span class="type--fine-print" data-zh="歡迎致電查詢及預約" data-en="Call to enquire and book">歡迎致電查詢及預約</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="服務範圍" data-en="Service Area">服務範圍</h5>
-                                <p data-zh="全港各區：港島、九龍、新界" data-en="All areas: HK Island, Kowloon, New Territories">
-                                    全港各區：港島、九龍、新界
+                                <h5 data-zh="交通" data-en="Getting Here">交通</h5>
+                                <p data-zh="鄰近荃灣港鐵站 · 荃灣沙咀道 · 附近有泊車設施" data-en="Near Tsuen Wan MTR Station · Sha Tsui Road, Tsuen Wan · Nearby parking available">
+                                    鄰近荃灣港鐵站 · 荃灣沙咀道 · 附近有泊車設施
                                 </p>
                             </div>
                         </div>
@@ -507,7 +555,7 @@
                                 <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4093.1469440420683!2d114.1125341112728!3d22.368831479552583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f9ee9bf71223%3A0xc02af96b21526fd!2z5rOi5LuU5ouW6LuK!5e1!3m2!1sen!2sca!4v1775937003328!5m2!1sen!2sca"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16371.894975468644!2d114.0918717871582!3d22.374722000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8eff96319b9%3A0x5d2fde44c3f994f5!2z5o235piH5rG96LuK5pyJ6ZmQ5YWs5Y-4!5e1!3m2!1sen!2shk!4v1775339990286!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -536,16 +584,16 @@
                         <div class="col-md-5 text-right text-center-xs">
                             <ul class="social-list list-inline list--hover">
                                 <li><a href="#"><i class="socicon socicon-facebook icon icon--xs"></i></a></li>
-                                <li><a href="#"><i class="socicon socicon-instagram icon icon--xs"></i></a></li>
+                                <li><a href="#"><i class="socicon socicon-whatsapp icon icon--xs"></i></a></li>
                             </ul>
                         </div>
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> 波仔拖車. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 捷昇汽車有限公司 Jit Sing Motor Co. Ltd. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85254484488">5448 4488</a>
+                            <a class="type--fine-print" href="tel:+85260362337">6036 2337</a>
                         </div>
                     </div>
                 </div>
